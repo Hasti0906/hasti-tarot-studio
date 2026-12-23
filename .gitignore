@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw unmastered card renders & intermediate test decks (mastered 78 cards are in deck/cards_mastered/)
+deck/cards/
+deck/cards_mastered_test/
+deck/cards_mastered_test_v2/
+
+# Large local ML models & caches (custom fine-tuned weights are packaged for GitHub Releases)
+tarot-game/models/
+*.gguf
+*.safetensors
+*.onnx
+*.bin
+
+# GitHub Release export archives (attach these manually to a GitHub Release, do not commit)
+github_release_assets/
+
+# OS / Editor / Machine-specific shortcuts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.lnk

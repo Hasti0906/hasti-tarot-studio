@@ -1,0 +1,50 @@
+{
+  "tarotoo": [
+    [
+      "README.md",
+      8671
+    ],
+    [
+      "cards.csv",
+      70086
+    ],
+    [
+      "cards.json",
+      111711
+    ],
+    [
+      "cards.jsonl",
+      98682
+    ]
+  ],
+  "tarostarot": [
+    [
+      "README.md",
+      3221
+    ],
+    [
+      "tarot-cards.csv",
+      40383
+    ],
+    [
+      "tarot-cards.json",
+      83710
+    ]
+  ],
+  "dendory_tarot": [
+    [
+      "README.md",
+      805
+    ],
+    [
+      "tarot_readings.csv",
+      3017158
+    ]
+  ],
+  "waite_tarotapi": [
+    [
+      "card_data.json",
+      80041
+    ]
+  ]
+}

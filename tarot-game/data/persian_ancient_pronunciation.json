@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Pre-Islamic Iranian, Avestan, Shahnameh & Tarot Homograph Pronunciation Dictionary (Diacritics + Unicode IPA) for Phase 4 Local Offline Persian TTS.",
+  "entry_count": 76,
+  "entries": [
+    {
+      "word": "فرنبغ",
+      "diacritized": "فَرنبَغ",
+      "ipa": "fæɾænbæɣ",
+      "category": "sacred_fire",
+      "note_fa": "آتشکده‌ی موبدان و خرد (آذرِ فَرنبَغ)",
+      "corpus_hits": 2
+    },
+    {
+      "word": "فَرَنبَغ",
+      "diacritized": "فَرنبَغ",
+      "ipa": "fæɾænbæɣ",
+      "category": "sacred_fire",
+      "note_fa": "شکل اعراب‌گذاری‌شده‌ی فرنبغ",
+      "corpus_hits": 2
+    },
+    {
+      "word": "گشنسب",
+      "diacritized": "گُشنَسپ",
+      "ipa": "ɡoʃnæsp",
+      "category": "sacred_fire",
+      "note_fa": "آتشکده‌ی دلیران و شجاعت (آذرِ گُشنَسپ)",
+      "corpus_hits": 0
+    },
+    {
+      "word": "گشنَسپ",
+      "diacritized": "گُشنَسپ",
+      "ipa": "ɡoʃnæsp",
+      "category": "sacred_fire",
+      "note_fa": "شکل اعراب‌گذاری‌شده‌ی گشنسب",
+      "corpus_hits": 2
+    },
+    {
+      "word": "گُشَنسپ",
+      "diacritized": "گُشنَسپ",
+      "ipa": "ɡoʃnæsp",
+      "category": "sacred_fire",
+      "note_fa": "آذرِ گُشنَسپ",
+      "corpus_hits": 2
+    },
+    {
+      "word": "برزین‌مهر",
+      "diacritized": "بُرزین‌مِهر",
+      "ipa": "boɾzinmehɾ",
+      "category": "sacred_fire",
+      "note_fa": "آتشکده‌ی کشاورزان و پیشه‌وران (آذرِ بُرزین‌مِهر)",
+      "corpus_hits": 2
+    },
+    {
+      "word": "بُرزین‌مهر",
+      "diacritized": "بُرزین‌مِهر",
+      "ipa": "boɾzinmehɾ",
+      "category": "sacred_fire",
+      "note_fa": "آذرِ بُرزین‌مِهر",
+      "corpus_hits": 2
+    },
+    {
+      "word": "آذر",
+      "diacritized": "آذَر",
+      "ipa": "ʔɒːzæɾ",
+      "category": "sacred_fire",
+      "note_fa": "آتشِ مقدس و ایزدِ آتش",
+      "corpus_hits": 252
+    },
+    {
+      "word": "آتشدان",
+      "diacritized": "آتَشدان",
+      "ipa": "ʔɒːtæʃdɒːn",
+      "category": "sacred_fire",
+      "note_fa": "مجمر و جایگاهِ آتشِ سپنتا",
+      "corpus_hits": 24
+    },
+    {
+      "word": "سپنتا",
+      "diacritized": "سِپَنتا",
+      "ipa": "sepæntɒː",
+      "category": "avestan",
+      "note_fa": "پاک، بالنده و اهورایی",
+      "corpus_hits": 0
+    },
+    {
+      "word": "سپندارمذ",
+      "diacritized": "سِپَندارمَذ",
+      "ipa": "sepændɒːɾmæz",
+      "category": "avestan",
+      "note_fa": "امشاسپندِ زمین، عشق و فروتنی",
+      "corpus_hits": 15
+    },
+    {
+      "word": "اشا",
+      "diacritized": "اَشا",
+      "ipa": "ʔæʃɒː",
+      "category": "avestan",
+      "note_fa": "راستی و نظمِ کیهانی",
+      "corpus_hits": 4
+    },
+    {
+      "word": "اشه",
+      "diacritized": "اَشَه",
+      "ipa": "ʔæʃæ",
+      "category": "avestan",
+      "note_fa": "راستی و هنجارِ هستی",
+      "corpus_hits": 21
+    },
+    {
+      "word": "فروهر",
+      "diacritized": "فَرَوَهَر",
+      "ipa": "fæɾævæhæɾ",
+      "category": "avestan",
+      "note_fa": "گوهرِ راهنما و نیرویِ نگهبان",
+      "corpus_hits": 3
+    },
+    {
+      "word": "فرّه",
+      "diacritized": "فَرّه",
+      "ipa": "fæɾɾe",
+      "category": "avestan",
+      "note_fa": "شکوه و نورِ ایزدی",
+      "corpus_hits": 33
+    },
+    {
+      "word": "فرّ",
+      "diacritized": "فَرّ",
+      "ipa": "fæɾ",
+      "category": "avestan",
+      "note_fa": "فَرّ ایزدی",
+      "corpus_hits": 336
+    },
+    {
+      "word": "اهورامزدا",
+      "diacritized": "اَهورامَزدا",
+      "ipa": "ʔæhuːɾɒːmæzdɒː",
+      "category": "avestan",
+      "note_fa": "خداوندِ جان و خرد",
+      "corpus_hits": 0
+    },
+    {
+      "word": "آناهیتا",
+      "diacritized": "آناهیتا",
+      "ipa": "ʔɒːnɒːhitɒː",
+      "category": "avestan",
+      "note_fa": "ایزدبانویِ آب‌ها، پاکی و باروری",
+      "corpus_hits": 36
+    },
+    {
+      "word": "میترا",
+      "diacritized": "میترا",
+      "ipa": "mitɾɒː",
+      "category": "avestan",
+      "note_fa": "ایزدِ پیمان، روشنایی و خورشید",
+      "corpus_hits": 0
+    },
+    {
+      "word": "زروان",
+      "diacritized": "زُروان",
+      "ipa": "zoɾvɒːn",
+      "category": "avestan",
+      "note_fa": "زمانِ بی‌کران و چرخه‌ی روزگار",
+      "corpus_hits": 6
+    },
+    {
+      "word": "تیشتر",
+      "diacritized": "تیشتَر",
+      "ipa": "tiʃtæɾ",
+      "category": "avestan",
+      "note_fa": "ایزدِ باران و ستاره‌ی شباهنگ",
+      "corpus_hits": 14
+    },
+    {
+      "word": "چینود",
+      "diacritized": "چینوَد",
+      "ipa": "tʃinvæd",
+      "category": "avestan",
+      "note_fa": "پلِ چینوَد (گذار و داوری)",
+      "corpus_hits": 8
+    },
+    {
+      "word": "دئنا",
+      "diacritized": "دَئِنا",
+      "ipa": "dæʔenɒː",
+      "category": "avestan",
+      "note_fa": "بینش و وجدانِ درونی",
+      "corpus_hits": 7
+    },
+    {
+      "word": "فرشکرد",
+      "diacritized": "فَرَشکَرد",
+      "ipa": "fæɾæʃkæɾd",
+      "category": "avestan",
+      "note_fa": "نوسازی و کمالِ جهان",
+      "corpus_hits": 5
+    },
+    {
+      "word": "رشن",
+      "diacritized": "رَشن",
+      "ipa": "ɾæʃn",
+      "category": "avestan",
+      "note_fa": "ایزدِ دادگری و ترازویِ راستی",
+      "corpus_hits": 10
+    },
+    {
+      "word": "سروش",
+      "diacritized": "سُروش",
+      "ipa": "soɾuːʃ",
+      "category": "avestan",
+      "note_fa": "ایزدِ شنوایی، الهام و نگهبانی",
+      "corpus_hits": 7
+    },
+    {
+      "word": "بهرام",
+      "diacritized": "بَهرام",
+      "ipa": "bæhɾɒːm",
+      "category": "avestan",
+      "note_fa": "ایزدِ پیروزی و سیاره‌ی مریخ",
+      "corpus_hits": 1
+    },
+    {
+      "word": "اردویسور",
+      "diacritized": "اَردویسور",
+      "ipa": "ʔæɾdvisuːɾ",
+      "category": "avestan",
+      "note_fa": "لقبِ آناهیتا (نیرومند و بی‌آلایش)",
+      "corpus_hits": 0
+    },
+    {
+      "word": "امرداد",
+      "diacritized": "اَمُرداد",
+      "ipa": "ʔæmoɾdɒːd",
+      "category": "avestan",
+      "note_fa": "جاودانگی و روییدنی‌ها",
+      "corpus_hits": 1
+    },
+    {
+      "word": "خرداد",
+      "diacritized": "خُرداد",
+      "ipa": "xoɾdɒːd",
+      "category": "avestan",
+      "note_fa": "رسایی و کمال",
+      "corpus_hits": 3
+    },
+    {
+      "word": "اردیبهشت",
+      "diacritized": "اُردیبِهِشت",
+      "ipa": "ʔoɾdibeheʃt",
+      "category": "avestan",
+      "note_fa": "بهترین راستی",
+      "corpus_hits": 0
+    },
+    {
+      "word": "بهمن",
+      "diacritized": "بَهمَن",
+      "ipa": "bæhmæn",
+      "category": "avestan",
+      "note_fa": "نیک‌اندیشی",
+      "corpus_hits": 0
+    },
+    {
+      "word": "مغ",
+      "diacritized": "مُغ",
+      "ipa": "moɣ",
+      "category": "homograph",
+      "note_fa": "خردمند و نگهبانِ آذر (مُغِ آذر)",
+      "corpus_hits": 10
+    },
+    {
+      "word": "موبد",
+      "diacritized": "موبَد",
+      "ipa": "muːbæd",
+      "category": "avestan",
+      "note_fa": "پیرِ خردمند و راهنمای آیینی",
+      "corpus_hits": 7
+    },
+    {
+      "word": "سیمرغ",
+      "diacritized": "سیمُرغ",
+      "ipa": "simoɾɣ",
+      "category": "shahnameh",
+      "note_fa": "پرنده‌ی افسانه‌ای خرد و التیام",
+      "corpus_hits": 18
+    },
+    {
+      "word": "شاهنامه",
+      "diacritized": "شاهنامه",
+      "ipa": "ʃɒːhnɒːme",
+      "category": "shahnameh",
+      "note_fa": "حماسه‌ی ملی ایران",
+      "corpus_hits": 4
+    },
+    {
+      "word": "زال",
+      "diacritized": "زال",
+      "ipa": "zɒːl",
+      "category": "shahnameh",
+      "note_fa": "جوانِ سپیدمو پرورده‌ی سیمرغ",
+      "corpus_hits": 11
+    },
+    {
+      "word": "رودابه",
+      "diacritized": "رودابه",
+      "ipa": "ɾuːdɒːbe",
+      "category": "shahnameh",
+      "note_fa": "شاهدختِ کابل و مادرِ رستم",
+      "corpus_hits": 0
+    },
+    {
+      "word": "رستم",
+      "diacritized": "رُستَم",
+      "ipa": "ɾostæm",
+      "category": "shahnameh",
+      "note_fa": "پهلوانِ نامدارِ سیستان",
+      "corpus_hits": 4
+    },
+    {
+      "word": "سهراب",
+      "diacritized": "سُهراب",
+      "ipa": "sohɾɒːb",
+      "category": "shahnameh",
+      "note_fa": "پسرِ رستم",
+      "corpus_hits": 0
+    },
+    {
+      "word": "سیاوش",
+      "diacritized": "سیاوَش",
+      "ipa": "sijɒːvæʃ",
+      "category": "shahnameh",
+      "note_fa": "نمادِ پاکی و گذر از آتش",
+      "corpus_hits": 7
+    },
+    {
+      "word": "جمشید",
+      "diacritized": "جَمشید",
+      "ipa": "dʒæmʃid",
+      "category": "shahnameh",
+      "note_fa": "پادشاهِ هنرآفرین و بنیان‌گذار نوروز",
+      "corpus_hits": 44
+    },
+    {
+      "word": "کیخسرو",
+      "diacritized": "کِی‌خُسرُو",
+      "ipa": "keɪxosɾoʊ",
+      "category": "shahnameh",
+      "note_fa": "پادشاهِ دادگر و صاحبِ جامِ جهان‌نما",
+      "corpus_hits": 8
+    },
+    {
+      "word": "فریدون",
+      "diacritized": "فِریدون",
+      "ipa": "feɾeɪduːn",
+      "category": "shahnameh",
+      "note_fa": "پادشاهِ دادگر و پیروز بر ضحاک",
+      "corpus_hits": 1
+    },
+    {
+      "word": "کاوه",
+      "diacritized": "کاوه",
+      "ipa": "kɒːve",
+      "category": "shahnameh",
+      "note_fa": "کاوه‌ی آهنگر و درفشِ کاویانی",
+      "corpus_hits": 5
+    },
+    {
+      "word": "آرش",
+      "diacritized": "آرَش",
+      "ipa": "ʔɒːɾæʃ",
+      "category": "shahnameh",
+      "note_fa": "آرشِ کمانگیر",
+      "corpus_hits": 0
+    },
+    {
+      "word": "تهمینه",
+      "diacritized": "تَهمینه",
+      "ipa": "tæhmine",
+      "category": "shahnameh",
+      "note_fa": "بانویِ سمنگان",
+      "corpus_hits": 0
+    },
+    {
+      "word": "گردآفرید",
+      "diacritized": "گُردآفَرید",
+      "ipa": "ɡoɾdʔɒːfæɾid",
+      "category": "shahnameh",
+      "note_fa": "شیرزنِ جنگاورِ شاهنامه",
+      "corpus_hits": 0
+    },
+    {
+      "word": "درفش",
+      "diacritized": "دِرَفش",
+      "ipa": "deɾæfʃ",
+      "category": "archaeology",
+      "note_fa": "پرچم و نشانِ کاویانی",
+      "corpus_hits": 13
+    },
+    {
+      "word": "پتیو",
+      "diacritized": "پَتیو",
+      "ipa": "pætjuː",
+      "category": "archaeology",
+      "note_fa": "نوار و روبانِ زینتیِ ساسانی",
+      "corpus_hits": 15
+    },
+    {
+      "word": "دریک",
+      "diacritized": "دَریک",
+      "ipa": "dæɾik",
+      "category": "archaeology",
+      "note_fa": "سکه‌ی زرینِ هخامنشی",
+      "corpus_hits": 50
+    },
+    {
+      "word": "آکیناکس",
+      "diacritized": "آکیناکِس",
+      "ipa": "ʔɒːkinɒːkes",
+      "category": "archaeology",
+      "note_fa": "خنجر و شمشیرِ کوتاهِ هخامنشی",
+      "corpus_hits": 38
+    },
+    {
+      "word": "بته‌جقه",
+      "diacritized": "بُته‌جِقه",
+      "ipa": "botedʒeɣe",
+      "category": "archaeology",
+      "note_fa": "نقشِ سروِ خمیده و شعله‌ی آذر",
+      "corpus_hits": 24
+    },
+    {
+      "word": "پردیس",
+      "diacritized": "پَردیس",
+      "ipa": "pæɾdis",
+      "category": "archaeology",
+      "note_fa": "باغِ چهارگوشِ ایرانی (ریشه‌ی Paradise)",
+      "corpus_hits": 35
+    },
+    {
+      "word": "تخت جمشید",
+      "diacritized": "تَختِ جَمشید",
+      "ipa": "tæxte dʒæmʃid",
+      "category": "archaeology",
+      "note_fa": "پارسه، پایتختِ آیینیِ هخامنشی",
+      "corpus_hits": 40
+    },
+    {
+      "word": "هگمتانه",
+      "diacritized": "هِگمَتانه",
+      "ipa": "heɡmætɒːne",
+      "category": "archaeology",
+      "note_fa": "پایتختِ کهنِ مادها",
+      "corpus_hits": 3
+    },
+    {
+      "word": "دماوند",
+      "diacritized": "دَماوَند",
+      "ipa": "dæmɒːvænd",
+      "category": "archaeology",
+      "note_fa": "قله‌ی اسطوره‌ای البرز",
+      "corpus_hits": 18
+    },
+    {
+      "word": "البرز",
+      "diacritized": "اَلبُرز",
+      "ipa": "ʔælboɾz",
+      "category": "archaeology",
+      "note_fa": "رشته‌کوهِ اسطوره‌ای ایران",
+      "corpus_hits": 21
+    },
+    {
+      "word": "پاسارگاد",
+      "diacritized": "پاسارگاد",
+      "ipa": "pɒːsɒːɾɡɒːd",
+      "category": "archaeology",
+      "note_fa": "آرامگاهِ کوروش و نخستین باغِ پردیس",
+      "corpus_hits": 0
+    },
+    {
+      "word": "هخامنشی",
+      "diacritized": "هَخامَنِشی",
+      "ipa": "hæxɒːmæneʃi",
+      "category": "archaeology",
+      "note_fa": "دورانِ هخامنشیان",
+      "corpus_hits": 34
+    },
+    {
+      "word": "ساسانی",
+      "diacritized": "ساسانی",
+      "ipa": "sɒːsɒːni",
+      "category": "archaeology",
+      "note_fa": "دورانِ ساسانیان",
+      "corpus_hits": 35
+    },
+    {
+      "word": "اشکانی",
+      "diacritized": "اَشکانی",
+      "ipa": "ʔæʃkɒːni",
+      "category": "archaeology",
+      "note_fa": "دورانِ اشکانیان",
+      "corpus_hits": 0
+    },
+    {
+      "word": "نوروز",
+      "diacritized": "نُوروز",
+      "ipa": "noʊɾuːz",
+      "category": "archaeology",
+      "note_fa": "جشنِ آغازِ بهار و نوزایی",
+      "corpus_hits": 22
+    },
+    {
+      "word": "یلدا",
+      "diacritized": "یَلدا",
+      "ipa": "jældɒː",
+      "category": "archaeology",
+      "note_fa": "شبِ چله و زایشِ مهر",
+      "corpus_hits": 17
+    },
+    {
+      "word": "مشی و مشیانه",
+      "diacritized": "مَشی و مَشیانه",
+      "ipa": "mæʃi væ mæʃjɒːne",
+      "category": "avestan",
+      "note_fa": "نخستین زوجِ انسانی در اسطوره‌ی ایران",
+      "corpus_hits": 5
+    },
+    {
+      "word": "گوکرن",
+      "diacritized": "گوکَرن",
+      "ipa": "ɡuːkæɾn",
+      "category": "avestan",
+      "note_fa": "درختِ درمان‌بخشِ اسطوره‌ای",
+      "corpus_hits": 6
+    },
+    {
+      "word": "فراخ‌کرت",
+      "diacritized": "فَراخ‌کَرت",
+      "ipa": "fæɾɒːxkæɾt",
+      "category": "avestan",
+      "note_fa": "دریایِ کیهانی در اوستا",
+      "corpus_hits": 12
+    },
+    {
+      "word": "مهر",
+      "diacritized": "مِهر",
+      "ipa": "mehɾ",
+      "category": "homograph",
+      "note_fa": "در تاروت هستی به‌معنای عشق، خورشید و ایزد مِهر (نه مُهرِ اداری)",
+      "corpus_hits": 109
+    },
+    {
+      "word": "سرو",
+      "diacritized": "سَرو",
+      "ipa": "sæɾv",
+      "category": "homograph",
+      "note_fa": "درختِ سَرو (استواری و آزادگی، نه سِرو کردن)",
+      "corpus_hits": 98
+    },
+    {
+      "word": "دَه",
+      "diacritized": "دَه",
+      "ipa": "dæh",
+      "category": "homograph",
+      "note_fa": "عددِ ۱۰ (دَهِ جام، دَهِ سکه؛ نه دِه به معنای روستا)",
+      "corpus_hits": 679
+    },
+    {
+      "word": "دَهِ",
+      "diacritized": "دَهِ",
+      "ipa": "dæhe",
+      "category": "homograph",
+      "note_fa": "دَهِ جام / عصا / شمشیر / سکه",
+      "corpus_hits": 679
+    },
+    {
+      "word": "شیر",
+      "diacritized": "شیر",
+      "ipa": "ʃiːɾ",
+      "category": "homograph",
+      "note_fa": "شیرِ ایرانی در کارتِ قدرت",
+      "corpus_hits": 98
+    },
+    {
+      "word": "پیک",
+      "diacritized": "پِیک",
+      "ipa": "peɪk",
+      "category": "homograph",
+      "note_fa": "پِیک (پیام‌آور، کارت Page در تاروت هستی)",
+      "corpus_hits": 32
+    },
+    {
+      "word": "پیکِ",
+      "diacritized": "پِیکِ",
+      "ipa": "peɪke",
+      "category": "homograph",
+      "note_fa": "پِیکِ جام / عصا / شمشیر / سکه",
+      "corpus_hits": 32
+    },
+    {
+      "word": "آرکانای",
+      "diacritized": "آرکانایِ",
+      "ipa": "ʔɒːɾkɒːnɒːje",
+      "category": "tarot",
+      "note_fa": "آرکانای بزرگ و کوچک",
+      "corpus_hits": 4
+    },
+    {
+      "word": "تاروت",
+      "diacritized": "تاروت",
+      "ipa": "tɒːɾuːt",
+      "category": "tarot",
+      "note_fa": "تاروتِ هستی",
+      "corpus_hits": 93
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "project": "Hasti Tarot Game (تاروتِ هستی)",
+  "creator": {
+    "en": "Hasti Azarpour",
+    "fa": "هستی آذرپور"
+  },
+  "creative_direction": {
+    "era_and_culture": "Pre-Islamic Ancient Persia (Achaemenid, Sasanian, Zoroastrian/Avestan, Shahnameh) — strictly zero Islamic or Arabic calligraphic motifs",
+    "signature_element": "Azar (آذر — Sacred Fire)",
+    "visual_metaphor": "Midnight Persian candlelit reading parlor: illuminated Sasanian manuscript mineral pigments resting on deep lapis-lazuli velvet, kissed by warm burnished antique gold and Nishapur turquoise.",
+    "mood_keywords_en": [
+      "Candlelit",
+      "Ancient & Refined",
+      "Warm Velvet",
+      "Intimate",
+      "Mystical without cliché",
+      "Late-Night Tehran Jazz Lounge",
+      "Museum-Grade Manuscript"
+    ],
+    "mood_keywords_fa": [
+      "شمع‌افروز و گرم",
+      "باستانی و باوقار",
+      "مخملِ لاجوردی شب",
+      "صمیمی و رازآلود",
+      "نورِ آرامِ آذر",
+      "موزه‌ای و دست‌ساز"
+    ]
+  },
+  "palette": {
+    "source_note": "Extracted directly via k-means sampling from approved m01_the_magician_v1.jpeg, m08_strength_v1.png, and card_back_v1.png.",
+    "backgrounds": {
+      "abyss_obsidian": "#081020",
+      "midnight_lapis": "#0D182B",
+      "velvet_lapis": "#151F32",
+      "royal_dusk_indigo": "#1C3752",
+      "twilight_slate": "#253F5A"
+    },
+    "gold_metallics": {
+      "gold_highlight": "#F4D891",
+      "antique_gold_light": "#D6B67C",
+      "burnished_gold": "#B28E54",
+      "bronze_gold": "#896D44",
+      "aged_umber_gold": "#635036"
+    },
+    "accents": {
+      "nishapur_turquoise": "#467F81",
+      "turquoise_deep": "#2B6266",
+      "azar_flame_amber": "#D97A2B",
+      "azar_ember_orange": "#D94E28",
+      "pomegranate_crimson": "#6E2525"
+    },
+    "parchment_and_text": {
+      "parchment_ivory": "#FBF8F1",
+      "warm_cream": "#F3ECE0",
+      "text_on_dark_primary": "#F4E6C3",
+      "text_on_dark_muted": "#B8A98B",
+      "text_on_light_primary": "#182032",
+      "text_on_light_muted": "#6B5C43"
+    },
+    "suit_color_tokens": {
+      "major_arcana": { "color": "#D6B67C", "element_en": "Spirit / Farrah", "element_fa": "فَرّ ایزدی" },
+      "wands": { "color": "#D94E28", "element_en": "Fire (Azar)", "element_fa": "آتش (آذر)" },
+      "cups": { "color": "#467F81", "element_en": "Water (Anahita)", "element_fa": "آب (آناهیتا)" },
+      "swords": { "color": "#8EA8C3", "element_en": "Air (Vayu / Mehr)", "element_fa": "هوا (مهر و خرد)" },
+      "pentacles": { "color": "#B28E54", "element_en": "Earth (Spandarmaz)", "element_fa": "خاک (دریک و نیلوفر)" }
+    }
+  },
+  "typography": {
+    "english_display_and_serif": "\"Adobe Garamond Pro\", Georgia, \"Times New Roman\", serif",
+    "persian_ui_and_body": "\"IRAN Sans\", \"B Nazanin\", Tahoma, sans-serif",
+    "persian_poetic_accent": "\"IranNastaliq\", \"B Nazanin\", serif",
+    "rules": {
+      "en_headings": "Uppercase with wide antique letter-spacing (0.12em - 0.18em), gold #F4D891 on dark or lapis #0D182B on parchment.",
+      "fa_body": "dir=\"rtl\", line-height 1.8 to 1.95, crisp Persian numerals (۰-۹), never cramped."
+    }
+  },
+  "surfaces_and_lighting": {
+    "table_surface": "assets/table/tarot_table_mystical_v2.jpg",
+    "table_surface_alt_ornate": "assets/table/tarot_tablecloth_v1.jpg",
+    "animated_candle_anchors_pct": [
+      { "id": "candle_tl_upper", "x": 15.25, "y": 13.23, "radius_px": 170 },
+      { "id": "candle_tl_lower", "x": 10.04, "y": 24.21, "radius_px": 160 },
+      { "id": "candle_br", "x": 86.38, "y": 80.42, "radius_px": 185 }
+    ],
+    "incense_anchor_pct": { "x": 87.0, "y": 17.5 },
+    "personal_talisman_slot": {
+      "status": "ready",
+      "asset": "assets/table/personal_yin_pendant_v1.png",
+      "occluder_top_layer": "assets/table/pomegranate_overlay.png",
+      "default_pos_pct": { "x": 16.8, "y": 80.5, "height_pct": 22.0, "rotate_deg_css": -52.0 },
+      "note": "Hasti's sterling-silver black Yin-half pendant tucked realistically underneath the bottom-left ruby pomegranate."
+    },
+    "ui_panel_dark": "rgba(13, 24, 43, 0.86) with backdrop-filter: blur(10px) and 1px solid rgba(214, 182, 124, 0.35)",
+    "card_elevation_shadow": "0 14px 36px rgba(4, 8, 18, 0.65), 0 0 18px rgba(214, 182, 124, 0.16)",
+    "card_hover_glow": "0 0 24px rgba(217, 122, 43, 0.38), 0 18px 42px rgba(4, 8, 18, 0.78)",
+    "ambient_vignette": "Warm radial Azar candlelight falloff at outer corners; calm high-contrast midnight lapis in center so cards always pop."
+  },
+  "motion_and_tactile_feel": {
+    "card_flip_ms": 680,
+    "card_flip_easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "shuffle_rhythm": "Unhurried, weighty silk-cardboard glide (never arcade-fast or bouncy)",
+    "sound_effects_planned": [
+      "Soft linen card slide / shuffle",
+      "Gentle muted parchment card flip",
+      "Subtle low Tibetan/bronze chime on Major Arcana reveal"
+    ]
+  },
+  "audio_mood": {
+    "genre": "Smooth Comfort Lounge & Serene Persian Instrumental (22-60+ min non-looping real recordings)",
+    "tracks": [
+      { "id": "cozy_jazz", "role": "main_reading_bgm", "label_en": "Cozy Calm Jazz (60 min)", "label_fa": "جاز آرام و گرم (۶۰ دقیقه)", "path": "assets/audio/cozy_calm_jazz_60min.mp3" },
+      { "id": "persian_ney", "role": "loading_and_mystical_trigger", "label_en": "Persian Ney Meditation (22 min)", "label_fa": "نوای نی ایرانی (۲۲ دقیقه)", "path": "assets/audio/persian_ney_meditation_22min.mp3" }
+    ],
+    "volume_default": 0.32,
+    "ducking_for_tts": "Fade music smoothly to 0.08 when English or Persian TTS narrator begins speaking, restore over 1.2s when finished."
+  }
+}

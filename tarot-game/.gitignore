@@ -1,0 +1,24 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large local ML models, CUDA binaries, caches & scratch audio (see DISK_INVENTORY.md)
+models/
+data/seq2seq/*.jsonl
+data/static_cards_fa_cache.json
+research/tts_fa_samples/
+*.gguf
+*.safetensors
+*.onnx
+*.bin
+*.wav
+
+# Large background MP3 tracks (reproducible via scripts/fetch_bg_music.py)
+assets/audio/*.mp3
+
+# Machine-specific Windows shortcuts & OS clutter
+*.lnk
+.DS_Store
+Thumbs.db
+desktop.ini

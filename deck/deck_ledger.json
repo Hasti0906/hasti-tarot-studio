@@ -1,0 +1,3234 @@
+{
+  "deck_name": "Hasti Tarot",
+  "deck_name_fa": "تاروت هستی",
+  "creator": "Hasti Azarpour (هستی آذرپور)",
+  "core_motif": "Azar / Sacred Fire (آذر) + Pre-Islamic Iranian Symbolism",
+  "locked_style": {
+    "version": "v1",
+    "status": "approved",
+    "name": "Sasanian Gold-Foil & Illuminated Engraving",
+    "aspect_ratio": "2:3",
+    "resolution": "832x1248",
+    "palette": {
+      "lapis_lazuli": "#0F1F44",
+      "midnight_obsidian": "#0B0D14",
+      "burnished_gold": "#E5B95C",
+      "sacred_fire_crimson": "#D94E28",
+      "nishapur_turquoise": "#2EA7B0",
+      "warm_ivory": "#F2E6CC"
+    },
+    "border_signature": [
+      "Stepped Achaemenid Persepolis merlons",
+      "Four 12-petal Nishapur turquoise & gold Persepolis corner rosettes",
+      "Sasanian ivory-gold pearl inner roundel/arch",
+      "Top gold-and-lapis Roman numeral medallion",
+      "Bottom flowing Sasanian Pativ ivory ribbon title banner"
+    ]
+  },
+  "data_audit_notes": [
+    "tarot-images.json swaps Archetype, Elemental, Mythical/Spiritual, and Questions to Ask between VIII (Strength) and XI (Justice) due to Marseille vs. Rider-Waite-Smith numbering; records in deck/records/ apply the corrected RWS mapping."
+  ],
+  "suit_specs": {
+    "cups": {
+      "persian_name": "جام‌ها (Jam)",
+      "element": "Water (آناهیتا / آب‌های پاک)",
+      "signature_objects": [
+        "Engraved Marlik & Sasanian golden chalices",
+        "Nishapur turquoise flowing streams & lotus blossoms (نیلوفر)",
+        "Pomegranates (انار) & Pairidaeza garden pools",
+        "Subtle warm Azar fire accents unifying the deck"
+      ]
+    },
+    "swords": {
+      "persian_name": "شمشیر و تیر (Shamshir / Akinakes)",
+      "element": "Air (باد کوهستان / اندیشه و راستی)",
+      "signature_objects": [
+        "Achaemenid Akinakes ceremonial daggers & Persian blades",
+        "Arash's bow & arrow motifs",
+        "Shahbaz falcon feathers & Derafsh ribbons"
+      ]
+    },
+    "wands": {
+      "persian_name": "آتش و سرو (Atash / Sarv)",
+      "element": "Fire (آذر / اراده و اشتیاق)",
+      "signature_objects": [
+        "Living Persian Cypress staffs (سرو)",
+        "Carved stone Atashdan fire braziers & glowing Azar embers",
+        "Fereydun's Ox-Headed Mace (گرز گاوسر) accents"
+      ]
+    },
+    "pentacles": {
+      "persian_name": "دریک و نیلوفر (Daric / Niloufar)",
+      "element": "Earth (سپندارمذ / ثروت و آفرینش)",
+      "signature_objects": [
+        "Achaemenid Gold Daric coins & 12-petal Persepolis solar rosettes",
+        "Nishapur turquoise medallions & Sasanian pearl coins",
+        "Wheat sheaves, pomegranates & fertile Pairidaeza gardens"
+      ]
+    }
+  },
+  "assets": [
+    {
+      "id": "card_back",
+      "type": "card_back",
+      "name": "Hasti Tarot Card Back",
+      "name_fa": "پشت کارت تاروت هستی",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "generator": "antigravity-image-generator",
+      "reference_files": [],
+      "image_path": "deck/frames/card_back_v1.png",
+      "record_path": "deck/records/00_card_back.md",
+      "persian_motifs": [
+        "Azar sacred fire sunburst",
+        "Sasanian pearl roundel",
+        "Boteh Jegheh cypress-flames",
+        "12-petal Persepolis rosettes",
+        "Persepolis lotus buds",
+        "Simurgh feather filigree",
+        "Achaemenid stepped merlons",
+        "Nishapur turquoise & lapis lazuli"
+      ]
+    },
+    {
+      "id": "m00",
+      "type": "major_arcana",
+      "number": 0,
+      "roman": "0",
+      "name": "The Fool",
+      "name_fa": "ابله / جست‌وجوگر سپیده‌دم",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m00_the_fool_v1.jpeg",
+      "record_path": "deck/records/m00_the_fool.md",
+      "european_root": {
+        "keywords": [
+          "freedom",
+          "faith",
+          "inexperience",
+          "innocence"
+        ],
+        "element": "Air",
+        "archetype": "The Divine Madman",
+        "rws_scan": "data/raw/cards/m00.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Young Zal / The Dawn Seeker stepping from Mount Alborz with unseen Simurgh grace",
+        "motifs": [
+          "White-haired Persian youth (Young Zal of Shahnameh)",
+          "White Persepolis lotus flower (Niloufar)",
+          "Qashqai kilim bundle on living cypress staff with crimson-gold Simurgh feather",
+          "White Zoroastrian four-eyed guardian dog (Sag-e Chahar-chashm)",
+          "Alborz precipice, Mount Damavand peaks, Mithra/Azar sunrise & soaring Simurgh"
+        ]
+      }
+    },
+    {
+      "id": "m01",
+      "type": "major_arcana",
+      "number": 1,
+      "roman": "I",
+      "name": "The Magician",
+      "name_fa": "مُغِ آذر / کیمیاگر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg",
+        "deck/cards/m08_strength_v1.png"
+      ],
+      "image_path": "deck/cards/m01_the_magician_v1.jpeg",
+      "record_path": "deck/records/m01_the_magician.md",
+      "european_root": {
+        "keywords": [
+          "capability",
+          "empowerment",
+          "activity"
+        ],
+        "element": "The Sun / Mercury",
+        "archetype": "The Ego / The Self",
+        "rws_scan": "data/raw/cards/m01.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Ancient Persian Magus (Maguš) channeling Minoo into Getig with all four Persian tools",
+        "motifs": [
+          "Ancient Persian Magus / Jamshid in ivory Asha robe & crimson gold-Boteh mantle",
+          "Flaming gold Azar infinity symbol (∞) echoing VIII Strength",
+          "Golden Zurvanite Ouroboros serpent belt",
+          "Lapis altar holding all 4 Hasti Tarot suits: Marlik chalice, Akinakes dagger, Gold Daric, cypress Atashdan",
+          "Red wild Iranian tulips (Laleh) & white Persepolis lotuses (Niloufar)",
+          "Radiant Mithraic golden sunburst against starry lapis sky"
+        ]
+      }
+    },
+    {
+      "id": "m02",
+      "type": "major_arcana",
+      "number": 2,
+      "roman": "II",
+      "name": "The High Priestess",
+      "name_fa": "کاهنه اعظم / ایزدبانو آناهیتا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m02_the_high_priestess_v1.jpeg",
+      "record_path": "deck/records/m02_the_high_priestess.md",
+      "european_root": {
+        "keywords": [
+          "intuition",
+          "reflection",
+          "purity",
+          "initiation"
+        ],
+        "element": "The Moon",
+        "archetype": "The Virgin / The Maiden",
+        "rws_scan": "data/raw/cards/m02.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Goddess Anahita enthroned between obsidian & ivory Persepolis pillars veiling Lake Vourukasha",
+        "motifs": [
+          "Goddess Anahita in Nishapur turquoise, lapis & ivory silk",
+          "Obsidian (Night/Minoo) & Ivory (Day/Getig) fluted Persepolis bull-capital columns",
+          "Pomegranate & golden cypress woven silk veil hiding cosmic Lake Vourukasha",
+          "Lunar crescent-pearl crown beneath the 8-pointed star of Anahita",
+          "Half-concealed ancient wisdom scroll & reflective turquoise water with white lotus",
+          "Twin subtle bronze Azar flame wall sconces"
+        ]
+      }
+    },
+    {
+      "id": "m03",
+      "type": "major_arcana",
+      "number": 3,
+      "roman": "III",
+      "name": "The Empress",
+      "name_fa": "ملکه / ایزدبانو سپندارمذ",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m03_the_empress_v1.jpeg",
+      "record_path": "deck/records/m03_the_empress.md",
+      "european_root": {
+        "keywords": [
+          "fertility",
+          "productivity",
+          "ripeness",
+          "nurturing"
+        ],
+        "element": "Venus",
+        "archetype": "The Mother",
+        "rws_scan": "data/raw/cards/m03.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Goddess Spenta Armaiti sovereign of the living Earth & lush Persian Pairidaeza garden",
+        "motifs": [
+          "Spenta Armaiti in ivory silk gown embroidered with ruby pomegranates & gold Boteh flames",
+          "Crown of 12 golden stars with cypress/myrtle leaves",
+          "Golden lotus scepter crowned with glowing Azar solar orb",
+          "Crimson Persian brocade cushions & turquoise-gold heart Venus shield (♀)",
+          "Golden wheat field, pomegranates, wild tulips & peaceful white dove",
+          "Pairidaeza terraced garden, evergreen cypresses & turquoise waterfall"
+        ]
+      }
+    },
+    {
+      "id": "m04",
+      "type": "major_arcana",
+      "number": 4,
+      "roman": "IV",
+      "name": "The Emperor",
+      "name_fa": "امپراتور / شاهنشاهِ دادگر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m04_the_emperor_v1.jpeg",
+      "record_path": "deck/records/m04_the_emperor.md",
+      "european_root": {
+        "keywords": [
+          "authority",
+          "regulation",
+          "direction",
+          "structure"
+        ],
+        "element": "Mars / Aries (Fire)",
+        "archetype": "The Father",
+        "rws_scan": "data/raw/cards/m04.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "The Just Shahanshah (Cyrus / Key Khosrow) seated on the 4-Ram Persepolis throne of Khvarenah",
+        "motifs": [
+          "Persepolis stone throne carved with 4 golden-horned Rams of Khvarenah (bridging Aries)",
+          "Sasanian crenellated golden crown with korymbos globe & fluttering pativ ribbons",
+          "Scale armor beneath crimson gold-Boteh royal cloak",
+          "Rod-and-Ring covenant scepter & golden celestial orb",
+          "Twin steady Azar fire braziers, Zagros cliffs, narrow turquoise river & soaring Shahbaz falcon"
+        ]
+      }
+    },
+    {
+      "id": "m05",
+      "type": "major_arcana",
+      "number": 5,
+      "roman": "V",
+      "name": "The Hierophant",
+      "name_fa": "کاهن اعظم / پیرِ موبدِ آتشکده",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m05_the_hierophant_v1.jpeg",
+      "record_path": "deck/records/m05_the_hierophant.md",
+      "european_root": {
+        "keywords": [
+          "guidance",
+          "knowledge",
+          "revelation",
+          "belief"
+        ],
+        "element": "Taurus / Earth",
+        "archetype": "The Guardian / Living Lineage",
+        "rws_scan": "data/raw/cards/m05.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Elder Zoroastrian Mobed teaching beside the living Azar flame inside a Chahar-Tagh fire temple",
+        "motifs": [
+          "Elder Mobed in pure ivory Asha robe & crimson-gold triple-feather stole inside Chahar-Tagh",
+          "Engraved golden Faravahar in starry lapis dome",
+          "Three-tiered golden Asha staff & tied Barsom twigs",
+          "Glowing carved stone Atashdan fire altar with crossed gold (Minoo) & silver (Getig) keys",
+          "Two kneeling Persian initiates in red-tulip (Laleh) and white-lotus (Niloufar) tunics"
+        ]
+      }
+    },
+    {
+      "id": "m06",
+      "type": "major_arcana",
+      "number": 6,
+      "roman": "VI",
+      "name": "The Lovers",
+      "name_fa": "عشاق / مشی و مشیانه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m06_the_lovers_v1.jpeg",
+      "record_path": "deck/records/m06_the_lovers.md",
+      "european_root": {
+        "keywords": [
+          "love",
+          "passion",
+          "unity",
+          "choice"
+        ],
+        "element": "Gemini (Air)",
+        "archetype": "The Lover / Sacred Union & Choice",
+        "rws_scan": "data/raw/cards/m06.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Mashya & Mashyana emerging from twin Rhubarb (Rivas) stalks blessed by winged Mithra",
+        "motifs": [
+          "Winged Solar Yazata Mithra in golden clouds with crimson-gold wings",
+          "Mashya & Mashyana in graceful ivory silk standing amidst blooming Rivas (Rhubarb)",
+          "Fruiting pomegranate tree with engraved golden-turquoise Jiroft serpent",
+          "Sacred Persian Cypress tree blossoming into 12 glowing Azar flames",
+          "Mount Damavand peak rising between them"
+        ]
+      }
+    },
+    {
+      "id": "m07",
+      "type": "major_arcana",
+      "number": 7,
+      "roman": "VII",
+      "name": "The Chariot",
+      "name_fa": "ارابه / ارابه خورشیدی مهر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m07_the_chariot_v1.jpeg",
+      "record_path": "deck/records/m07_the_chariot.md",
+      "european_root": {
+        "keywords": [
+          "advancement",
+          "victory",
+          "triumph",
+          "success"
+        ],
+        "element": "Cancer (Water)",
+        "archetype": "The Victorious Hero",
+        "rws_scan": "data/raw/cards/m07.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Mithra's Solar Chariot harnessing Tishtrya (White Stallion) & Apaosha (Black Stallion) through pure will",
+        "motifs": [
+          "Armored Solar Charioteer with lunar shoulder pauldrons, 8-pointed star crown & Azar flame lance (no reins)",
+          "Starry lapis silk canopy with Derafsh Kaviani four-color streamers",
+          "Winged Solar Disc carved onto Persepolis stone chariot & ember-sparked solar wheels",
+          "White Stallion (Tishtrya) & Obsidian Black Stallion (Apaosha) pulling in unified balance",
+          "Ancient Persepolis citadel & turquoise river behind"
+        ]
+      }
+    },
+    {
+      "id": "m08",
+      "type": "major_arcana",
+      "number": 8,
+      "roman": "VIII",
+      "name": "Strength",
+      "name_fa": "قدرت",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "generator": "antigravity-image-generator",
+      "reference_files": [
+        "deck/frames/card_back_v1.png"
+      ],
+      "image_path": "deck/cards/m08_strength_v1.png",
+      "record_path": "deck/records/m08_strength.md",
+      "european_root": {
+        "keywords": [
+          "discipline",
+          "boldness",
+          "self-discipline",
+          "power",
+          "vitality"
+        ],
+        "element": "Fire / Leo",
+        "archetype": "The Id harmonized by higher consciousness",
+        "rws_scan": "data/raw/cards/m08.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Tended Sacred Fire (آذر در آتشدان) & Self-Mastery through Asha and Mehr",
+        "motifs": [
+          "Persian noblewoman in ivory Asha silk & crimson gold-Boteh mantle",
+          "Pativ royal ribbons (Khvarenah)",
+          "Flaming Azar infinity symbol (∞) beneath 8-pointed star",
+          "Persian Solar Lion (Persepolis / Bakhtiari Shir-e Sangi)",
+          "Carved stone Atashdan fire altar",
+          "Evergreen Persian Cypresses (Sarv)",
+          "Wild mountain Tulips (Laleh) & Pomegranates (Anar)",
+          "Mount Damavand peaks"
+        ]
+      }
+    },
+    {
+      "id": "m09",
+      "type": "major_arcana",
+      "number": 9,
+      "roman": "IX",
+      "name": "The Hermit",
+      "name_fa": "گوشه‌نشین / زالِ فرزانه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m09_the_hermit_v1.jpeg",
+      "record_path": "deck/records/m09_the_hermit.md",
+      "european_root": {
+        "keywords": [
+          "solitude",
+          "experience",
+          "stillness",
+          "withdrawal"
+        ],
+        "element": "Virgo (Earth)",
+        "archetype": "The Wise Elder / Holy Man",
+        "rws_scan": "data/raw/cards/m09.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Elder Sage Zal / Key Khosrow's retreat on snowy Mount Damavand holding a star-flame Azar lantern",
+        "motifs": [
+          "Elder white-haired Persian sage in slate-lapis hooded mountain cloak (bookend to Young Zal on Card 0)",
+          "Pierced antique Persian bronze lantern glowing with star-shaped Azar flame",
+          "Tall Persian cypress staff (Sarv) with golden Simurgh feather finial",
+          "Snow-capped Damavand & Alborz ridges under starry sky with silent gliding Simurgh"
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "type": "major_arcana",
+      "number": 10,
+      "roman": "X",
+      "name": "Wheel of Fortune",
+      "name_fa": "چرخ بخت / زروان و گردونه مهر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m10_wheel_of_fortune_v1.jpeg",
+      "record_path": "deck/records/m10_wheel_of_fortune.md",
+      "european_root": {
+        "keywords": [
+          "luck",
+          "randomness",
+          "cycles",
+          "karma",
+          "fate",
+          "revolution"
+        ],
+        "element": "Jupiter",
+        "archetype": "The Fates / Destiny",
+        "rws_scan": "data/raw/cards/m10.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Zurvan & Garduneh-ye Mehr turning the four ancient Iranian seasonal festivals around an unmoving Azar sun hub",
+        "motifs": [
+          "Engraved golden Garduneh-ye Mehr wheel with Sasanian pearl ring & 4 seasonal icons (Nowruz/Tirgan/Mehregan/Yalda)",
+          "Winged Persepolis Shirdal (Griffin) holding Akinakes sword atop wheel",
+          "Descending Jiroft serpent (left) & ascending Sasanian Ram of Khvarenah (right)",
+          "Four winged Persepolis corner guardians in clouds with Asha scrolls (Yazata Angel, Shahbaz Eagle, Winged Bull, Winged Lion)"
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "type": "major_arcana",
+      "number": 11,
+      "roman": "XI",
+      "name": "Justice",
+      "name_fa": "عدالت / ترازوی زرین ایزد رشن",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m11_justice_v1.jpeg",
+      "record_path": "deck/records/m11_justice.md",
+      "european_root": {
+        "keywords": [
+          "balance",
+          "law",
+          "fairness",
+          "objectivity"
+        ],
+        "element": "Libra (Air)",
+        "archetype": "The Law / Cosmic Equity",
+        "rws_scan": "data/raw/cards/m11.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Unblindfolded Yazata Rashnu weighing truth with the Golden Scales (Trazu) and upright blade of Asha",
+        "motifs": [
+          "Rashnu seated symmetrically between Persepolis columns with open clear-eyed gaze",
+          "Upright double-edged Persian blade of Asha & perfectly level Golden Scales (Trazu)",
+          "Achaemenid crenellated crown with square Nishapur turquoise stone & square brooch",
+          "Plum-crimson Mehregan silk veil & small vertical Azar fire brazier (Var-e Atash)"
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "type": "major_arcana",
+      "number": 12,
+      "roman": "XII",
+      "name": "The Hanged Man",
+      "name_fa": "درنگِ بیداری / مردِ آویخته",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m12_the_hanged_man_v1.jpeg",
+      "record_path": "deck/records/m12_the_hanged_man.md",
+      "european_root": {
+        "keywords": [
+          "enlightenment",
+          "sacrifice",
+          "perspective",
+          "suspension",
+          "reversals"
+        ],
+        "element": "Water",
+        "archetype": "The Suspended Seeker / Sacred Pause",
+        "rws_scan": "data/raw/cards/m12.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Voluntary awakened suspension from a living Persian Cypress above a star-reflecting turquoise pool",
+        "motifs": [
+          "Living sprouting ancient Persian Cypress bough (Sarv)",
+          "Peaceful upside-down figure-4 pose suspended by braided gold silk cord",
+          "Radiant golden halo of Khvarenah & Azar around inverted head",
+          "Turquoise/lapis star tunic, pomegranate-crimson trousers, gold boots",
+          "Mirror-like turquoise sanctuary pool reflecting the starry night upside down with white lotuses"
+        ]
+      }
+    },
+    {
+      "id": "m13",
+      "type": "major_arcana",
+      "number": 13,
+      "roman": "XIII",
+      "name": "Death",
+      "name_fa": "مرگ / گذر از پل چینود و طلوع یلدا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m13_death_v1.jpeg",
+      "record_path": "deck/records/m13_death.md",
+      "european_root": {
+        "keywords": [
+          "ending",
+          "conclusion",
+          "transition",
+          "passage",
+          "departure"
+        ],
+        "element": "Scorpio (Water)",
+        "archetype": "Transformation / Threshold",
+        "rws_scan": "data/raw/cards/m13.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Crossing Chinvat Bridge with the Four-Eyed Guardian Dog toward the Shab-e Yalda sunrise of rebirth",
+        "motifs": [
+          "Serene gold-masked obsidian-armored Persian Herald riding a pale white stallion across Chinvat Bridge",
+          "Black silk banner emblazoned with White 12-Petal Persepolis Lotus of rebirth",
+          "Zoroastrian Four-Eyed Guardian Dog (Sag-e Chahar-chashm) guiding the passage",
+          "Discarded crown & sprouting split Yalda pomegranates on the old shore",
+          "Golden Shab-e Yalda Mithra/Azar sunrise rising between twin Achaemenid stone watchtowers"
+        ]
+      }
+    },
+    {
+      "id": "m14",
+      "type": "major_arcana",
+      "number": 14,
+      "roman": "XIV",
+      "name": "Temperance",
+      "name_fa": "اعتدال / گوکرن و کیمیای آب و آتش",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m14_temperance_v1.jpeg",
+      "record_path": "deck/records/m14_temperance.md",
+      "european_root": {
+        "keywords": [
+          "blending",
+          "synthesis",
+          "mediation",
+          "combination",
+          "harmony"
+        ],
+        "element": "Sagittarius (Fire)",
+        "archetype": "The Mediator / Alchemist",
+        "rws_scan": "data/raw/cards/m14.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Winged Persian Yazata weaving turquoise Anahita Water & liquid golden Azar/Gaokerena elixir between Marlik chalices",
+        "motifs": [
+          "Crimson-gold winged Yazata in pure ivory Asha robe with Azar-triangle-in-square chest emblem",
+          "One foot in cosmic Lake Vourukasha, one foot on flowered mossy shore",
+          "Braided stream of cool turquoise water & liquid golden Azar/Haoma flowing between two Marlik chalices",
+          "Iranian irises (Susan), Gaokerena White Haoma sapling & golden path to crowned Mithraic sunrise"
+        ]
+      }
+    },
+    {
+      "id": "m15",
+      "type": "major_arcana",
+      "number": 15,
+      "roman": "XV",
+      "name": "The Devil",
+      "name_fa": "شیطان / ضحاکِ ماردوش در بندِ دماوند",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m15_the_devil_v1.jpeg",
+      "record_path": "deck/records/m15_the_devil.md",
+      "european_root": {
+        "keywords": [
+          "shadow",
+          "materialism",
+          "bondage",
+          "delusion"
+        ],
+        "element": "Capricorn (Earth)",
+        "archetype": "The Shadow / The Other",
+        "rws_scan": "data/raw/cards/m15.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Zahhak the serpent-shouldered tyrant bound in the black cave of Mount Damavand, with two loosely chained captives",
+        "motifs": [
+          "Zahhak seated on black basalt with two glossy black shoulder serpents and a false benediction hand",
+          "Two clothed captives in loose iron collars (chains are removable), lowered dying Azar torch & withered pomegranate bowl",
+          "Eclipsed black sun-disc with dim crimson corona (false Farr) replacing the inverted pentagram",
+          "Fereydun's ox-headed mace, tarnished gold heaps, lava-veined cave & distant dawn-lit Damavand"
+        ]
+      }
+    },
+    {
+      "id": "m16",
+      "type": "major_arcana",
+      "number": 16,
+      "roman": "XVI",
+      "name": "The Tower",
+      "name_fa": "برج / فروریختنِ فرّ دروغین و خیزش کاوه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m16_the_tower_v1.jpeg",
+      "record_path": "deck/records/m16_the_tower.md",
+      "european_root": {
+        "keywords": [
+          "demolition",
+          "upheaval",
+          "deconstruction",
+          "disaster",
+          "destruction"
+        ],
+        "element": "Mars",
+        "archetype": "The Shattered Ego",
+        "rws_scan": "data/raw/cards/m16.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Lightning of Azar/Verethragna toppling Zahhak's citadel while Kaveh raises the Derafsh Kaviani",
+        "motifs": [
+          "Obsidian-and-stone tyrant's citadel with Achaemenid merlons struck by white-gold lightning",
+          "False gold-and-obsidian crown blasted off; golden Varagna falcon of Khvarenah escaping into the storm",
+          "Two courtiers in crimson and lapis robes tumbling amid falling golden embers",
+          "Kaveh the blacksmith raising the jewelled leather-apron Derafsh Kaviani with hammer; thin dawn on horizon"
+        ]
+      }
+    },
+    {
+      "id": "m17",
+      "type": "major_arcana",
+      "number": 17,
+      "roman": "XVII",
+      "name": "The Star",
+      "name_fa": "ستاره / تیشتر و آب‌های کیهانی فراخ‌کرت",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m17_the_star_v1.jpeg",
+      "record_path": "deck/records/m17_the_star.md",
+      "european_root": {
+        "keywords": [
+          "hope",
+          "optimism",
+          "openness",
+          "certainty",
+          "faith",
+          "longing",
+          "truth"
+        ],
+        "element": "Aquarius (Air)",
+        "archetype": "The Heavenly Guide",
+        "rws_scan": "data/raw/cards/m17.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Tishtrya (Sirius) rain-star over a clothed Water-Spirit pouring turquoise starlight-water from two Marlik ewers into Lake Vourukasha",
+        "motifs": [
+          "Great eight-pointed golden Tishtrya star with seven small Haptoiring guardian stars",
+          "Clothed kneeling Water-Spirit (Haurvatat-inspired) pouring from two Marlik ewers into pool and onto land in five rivulets",
+          "Luminous white star-maned Tishtrya horse drinking from the pool under distant silver rain",
+          "Flowering almond tree with Iranian chukar partridge, Susan irises, tulips and white lotuses"
+        ]
+      }
+    },
+    {
+      "id": "m18",
+      "type": "major_arcana",
+      "number": 18,
+      "roman": "XVIII",
+      "name": "The Moon",
+      "name_fa": "ماه / بزِ ماه، دو برجِ آذر و آینه‌ی دئنا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m18_the_moon_v1.jpeg",
+      "record_path": "deck/records/m18_the_moon.md",
+      "european_root": {
+        "keywords": [
+          "mystery",
+          "fantasy",
+          "imagination",
+          "dreams",
+          "uncertainty"
+        ],
+        "element": "Pisces (Water)",
+        "archetype": "The Holy Feminine / The Crone",
+        "rws_scan": "data/raw/cards/m18.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Silver moon cradled by the horns of the Susa ibex above twin Azar-flame towers and a mirror pool reflecting Daena",
+        "motifs": [
+          "Moon with serene profile cradled in the golden constellation horns of a Susa-style ibex, with Haoma dew falling",
+          "Two stepped Achaemenid stone towers crowned with Azar flames",
+          "Four-Eyed Guardian Dog and grey Iranian wolf gazing and howling at the moon",
+          "Mirror pool reflecting luminous maiden Daena, with Jiroft golden scorpion & lotuses; misty path to Alborz and dawn hint"
+        ]
+      }
+    },
+    {
+      "id": "m19",
+      "type": "major_arcana",
+      "number": 19,
+      "roman": "XIX",
+      "name": "The Sun",
+      "name_fa": "خورشید / مهر و سپیده‌دم نوروز",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m19_the_sun_v1.jpeg",
+      "record_path": "deck/records/m19_the_sun.md",
+      "european_root": {
+        "keywords": [
+          "joy",
+          "brilliance",
+          "validation",
+          "attention",
+          "energy"
+        ],
+        "element": "The Sun",
+        "archetype": "The Holy Masculine",
+        "rws_scan": "data/raw/cards/m19.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Mithra's golden sun at the Nowruz spring-equinox dawn over a joyful clothed child on a white horse before the Persepolis Lion-and-Bull",
+        "motifs": [
+          "Mithraic sun disc with serene Sasanian face and alternating straight and wavy rays",
+          "Clothed laughing child with blossom crown on a white horse, raising a crimson-and-gold Nowruz banner",
+          "Pairidaeza garden wall with Persepolis Lion-attacking-Bull equinox relief",
+          "Yellow tulips, golden narcissus, chamomile, hyacinths and almond blossom replacing New-World sunflowers; sabzeh, painted egg and pomegranate"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "m20",
+      "type": "major_arcana",
+      "number": 20,
+      "roman": "XX",
+      "name": "Judgement",
+      "name_fa": "داوری / بانگ خروس سروش و فرشکرد",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m20_judgement_v1.jpeg",
+      "record_path": "deck/records/m20_judgement.md",
+      "european_root": {
+        "keywords": [
+          "revival",
+          "renewal",
+          "resurrection",
+          "evaluation",
+          "invitation"
+        ],
+        "element": "Fire",
+        "archetype": "Resurrection",
+        "rws_scan": "data/raw/cards/m20.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Winged Yazata Sraosha blowing a golden Karna horn with the dawn Rooster as souls in white rise from rock-cut tombs beside the river of gold of Frashokereti",
+        "motifs": [
+          "Winged Sraosha in gold scale armor with long golden Achaemenid horn and Azar-flame banner (no cross)",
+          "Crowing crimson-and-gold Rooster of Sraosha (Parodarsh) at dawn",
+          "Naqsh-e Rostam-style rock-cut tombs and ossuaries with fully clothed souls in white rising joyfully",
+          "River of molten gold of Frashokereti and snow-dusted Alborz at sunrise"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "m21",
+      "type": "major_arcana",
+      "number": 21,
+      "roman": "XXI",
+      "name": "The World",
+      "name_fa": "جهان / سیمرغ گوهرنشان و باغ پردیس",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/m21_the_world_v1.jpeg",
+      "record_path": "deck/records/m21_the_world.md",
+      "european_root": {
+        "keywords": [
+          "wholeness",
+          "integration",
+          "totality",
+          "completeness",
+          "fullness"
+        ],
+        "element": "Saturn",
+        "archetype": "Enlightenment",
+        "rws_scan": "data/raw/cards/m21.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Jeweled Simurgh and Chahar Bagh Pairidaeza within a Sasanian pearl roundel around a dancing clothed Soul of the World",
+        "motifs": [
+          "Sasanian oval pearl roundel with cypress, pomegranate and white-lotus wreath tied by crimson-turquoise Pativ ribbons",
+          "Clothed dancing Soul of the World holding a golden rod with Azar flame and a golden rod with an Anahita water drop",
+          "Jeweled Simurgh (Senmurv) spreading wings above the roundel with cascading tail-feathers",
+          "Chahar Bagh Pairidaeza garden with four water channels and central fountain beneath her feet",
+          "Four Persepolis corner guardians: winged human-headed sage, Shahbaz eagle, bull and lion"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c01",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 1,
+      "roman": "A",
+      "name": "Ace of Cups",
+      "name_fa": "تکِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c01_ace_of_cups_v1.jpeg",
+      "record_path": "deck/records/c01_ace_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "intuition",
+          "spirituality",
+          "affection",
+          "motivation"
+        ],
+        "element": "Water",
+        "rws_scan": "data/raw/cards/c01.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Overflowing Marlik chalice of Anahita blessed by white dove carrying a golden Persepolis Azar disc",
+        "motifs": [
+          "Hand from Minoo clouds with engraved Marlik chalice",
+          "5 turquoise water streams (5 senses & 5 Gahs)",
+          "White Dove of Anahita with 12-petal golden Azar disc",
+          "Lake Vourukasha & blooming white Persepolis lotuses"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c02",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 2,
+      "roman": "II",
+      "name": "Two of Cups",
+      "name_fa": "دوِ جام",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/m08_strength_v1.png"
+      ],
+      "image_path": "deck/cards/c02_two_of_cups_v1.jpeg",
+      "record_path": "deck/records/c02_two_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "union",
+          "attraction",
+          "combination",
+          "affection"
+        ],
+        "element": "Water",
+        "astrology": "Venus in Cancer",
+        "rws_scan": "data/raw/cards/c02.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Covenant of Mehr (پیمانِ مهر) — Water of Anahita warmed by Azar Sacred Fire",
+        "motifs": [
+          "Two equal Persian figures (Anahita ivory/turquoise vs. Mehr crimson/gold Boteh)",
+          "Twin engraved Marlik/Sasanian golden chalices",
+          "Ancient Jiroft & Elamite intertwined healing serpents on lotus staff",
+          "Winged Persian Solar Lion crowned with soft Azar flame",
+          "8-pointed star of Anahita / Nahid (Venus)",
+          "Pairidaeza garden, turquoise lotus stream, cypresses, pomegranates, distant Chahar-Tagh"
+        ]
+      }
+    },
+    {
+      "id": "c03",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 3,
+      "roman": "III",
+      "name": "Three of Cups",
+      "name_fa": "سه‌جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c03_three_of_cups_v1.jpeg",
+      "record_path": "deck/records/c03_three_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "celebration",
+          "expression",
+          "community",
+          "friendliness"
+        ],
+        "element": "Water",
+        "astrology": "Mercury in Cancer",
+        "rws_scan": "data/raw/cards/c03.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Mehregan harvest celebration & circle of friendship warmed by an Azar festival brazier",
+        "motifs": [
+          "Three dancing Persian maidens in crimson, ivory & turquoise raising 3 Marlik chalices",
+          "Mehregan autumn harvest of pomegranates, Shiraz grapes, wheat & tulips",
+          "Warm festive Azar fire brazier & turquoise lotus fountain in Pairidaeza garden"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c04",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 4,
+      "roman": "IV",
+      "name": "Four of Cups",
+      "name_fa": "چهارِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c04_four_of_cups_v1.jpeg",
+      "record_path": "deck/records/c04_four_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "boredom",
+          "listlessness",
+          "lethargy",
+          "stability",
+          "ingratitude"
+        ],
+        "element": "Water",
+        "astrology": "Moon in Cancer",
+        "rws_scan": "data/raw/cards/c04.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Brooding beneath the Persian Cypress overlooking 3 Marlik chalices while Minoo offers a 4th cup warmed by Azar",
+        "motifs": [
+          "Seated youth with folded arms beneath Cypress & pomegranate bough",
+          "Three standing Marlik chalices on grass",
+          "Celestial hand from cloud extending a 4th Azar-sparked chalice",
+          "Silver crescent moon in starry lapis sky"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c05",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 5,
+      "roman": "V",
+      "name": "Five of Cups",
+      "name_fa": "پنجِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c05_five_of_cups_v1.jpeg",
+      "record_path": "deck/records/c05_five_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "loss",
+          "despair",
+          "re-evaluation",
+          "regret",
+          "uncertainty"
+        ],
+        "element": "Water",
+        "astrology": "Mars in Scorpio",
+        "rws_scan": "data/raw/cards/c05.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Siyavash mourning over 3 spilled chalices while 2 upright chalices, Siyavashan tulips & bridge to Azar hearth wait behind",
+        "motifs": [
+          "Indigo-cloaked Persian mourner with bowed head",
+          "Three overturned Marlik chalices spilling pomegranate wine & turquoise water",
+          "Two upright glowing chalices behind back + blooming red Siyavashan tulips",
+          "Arched stone bridge crossing river to warm Azar-lit Persian citadel"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c06",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 6,
+      "roman": "VI",
+      "name": "Six of Cups",
+      "name_fa": "ششِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c06_six_of_cups_v1.jpeg",
+      "record_path": "deck/records/c06_six_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "nostalgia",
+          "innocence",
+          "charity",
+          "sharing",
+          "kindness"
+        ],
+        "element": "Water",
+        "astrology": "Sun in Scorpio",
+        "rws_scan": "data/raw/cards/c06.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Ancestral Pairidaeza courtyard of childhood memories & unconditional giving with 6 lotus-filled Marlik chalices",
+        "motifs": [
+          "Persian boy offering flower-filled Marlik chalice to smiling girl",
+          "Six Marlik chalices brimming with 6-petal white Persepolis star-lotuses",
+          "Persepolis stone pedestal, blooming almond/pomegranate boughs & warm Azar courtyard sconce"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c07",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 7,
+      "roman": "VII",
+      "name": "Seven of Cups",
+      "name_fa": "هفتِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c07_seven_of_cups_v1.jpeg",
+      "record_path": "deck/records/c07_seven_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "imagination",
+          "dreams",
+          "illusions",
+          "goals"
+        ],
+        "element": "Water",
+        "astrology": "Venus in Scorpio",
+        "rws_scan": "data/raw/cards/c07.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Seven floating Marlik chalices in swirling night clouds holding 7 Persian mirages & visions tested by Azar discernment",
+        "motifs": [
+          "Silhouetted Persian seeker gazing upward",
+          "7 floating Marlik chalices: Persepolis palace, veiled Daena, Jiroft serpent, golden face, turquoise/Darics, Azar cypress wreath, winged Azhdaha dragon",
+          "Clear beam of Azar starlight piercing mirage"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c08",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 8,
+      "roman": "VIII",
+      "name": "Eight of Cups",
+      "name_fa": "هشتِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c08_eight_of_cups_v1.jpeg",
+      "record_path": "deck/records/c08_eight_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "longing",
+          "dissatisfaction",
+          "quest",
+          "departure",
+          "withdrawal"
+        ],
+        "element": "Water",
+        "astrology": "Saturn in Pisces",
+        "rws_scan": "data/raw/cards/c08.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Key Khosrow-inspired departure leaving 8 intact Marlik chalices beneath a lunar eclipse toward an Azar star over Alborz",
+        "motifs": [
+          "Crimson-cloaked Persian pilgrim ascending Alborz with cypress staff",
+          "Eight Marlik chalices neatly stacked 5+3 with telling gap",
+          "Silver-gold lunar eclipse over night waters & single golden Azar star over mountain pass"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c09",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 9,
+      "roman": "IX",
+      "name": "Nine of Cups",
+      "name_fa": "نُه‌جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c09_nine_of_cups_v1.jpeg",
+      "record_path": "deck/records/c09_nine_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "satisfaction",
+          "sensuality",
+          "luxury",
+          "pleasure"
+        ],
+        "element": "Water",
+        "astrology": "Jupiter in Pisces",
+        "rws_scan": "data/raw/cards/c09.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "The Wish Card — Ashi blessing & joyful Sasanian hospitality before a crescent arc of 9 gleaming Marlik chalices",
+        "motifs": [
+          "Smiling prosperous Persian host in crimson-gold Boteh vest on cedar bench",
+          "9 identical Marlik chalices in a glowing crescent arc on fringed turquoise brocade",
+          "Twin glowing Azar banquet lamps, pomegranates, figs & auspicious shooting stars"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c10",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 10,
+      "roman": "X",
+      "name": "Ten of Cups",
+      "name_fa": "دهِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c10_ten_of_cups_v1.jpeg",
+      "record_path": "deck/records/c10_ten_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "joy",
+          "fulfillment",
+          "harmony",
+          "home"
+        ],
+        "element": "Water",
+        "astrology": "Mars in Pisces",
+        "rws_scan": "data/raw/cards/c10.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Tirgan rainbow arching 10 Marlik chalices over a loving Persian family & Azar-lit Pairidaeza home",
+        "motifs": [
+          "Tirgan rainbow carrying 10 Marlik chalices",
+          "Embracing Persian couple & two dancing children among tulips & pomegranates",
+          "Winding turquoise river & garden house with glowing Azar hearth"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c11",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 11,
+      "roman": "Chalice Crest",
+      "name": "Page of Cups",
+      "name_fa": "پیکِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c11_page_of_cups_v1.jpeg",
+      "record_path": "deck/records/c11_page_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "enthusiasm",
+          "first impressions",
+          "romanticism",
+          "curiosity"
+        ],
+        "element": "Earth of Water",
+        "rws_scan": "data/raw/cards/c11.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Dreamy Persian youth in lotus-patterned silk greeting a crimson-gold Nowruz Goldfish (Mahi-ye Qermez) peeking from his Marlik chalice",
+        "motifs": [
+          "Top medallion miniature golden chalice crest (Cups Court Card lock)",
+          "Persian Page in turquoise white-lotus tunic & crimson Azar sash by Caspian waves",
+          "Nowruz Goldfish (Mahi-ye Qermez) emerging from Marlik chalice with Azar sparkles"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c12",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 12,
+      "roman": "Chalice Crest",
+      "name": "Knight of Cups",
+      "name_fa": "شهسوارِ جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c12_knight_of_cups_v1.jpeg",
+      "record_path": "deck/records/c12_knight_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "fervor",
+          "zeal",
+          "romanticism",
+          "illumination"
+        ],
+        "element": "Air of Water",
+        "rws_scan": "data/raw/cards/c12.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Chivalrous Persian noble rider in Sasanian falcon-winged helm offering an Azar-warmed Marlik chalice atop a pure-white steed",
+        "motifs": [
+          "Falcon-winged Sasanian royal helmet (Varaghna/Khvarenah)",
+          "Goldfish & Boteh embroidered ivory-turquoise surcoat over silver-gold armor",
+          "Pure-white Persian stallion trotting beside turquoise river",
+          "Extended Marlik chalice with warm Azar mist"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c13",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 13,
+      "roman": "Chalice Crest",
+      "name": "Queen of Cups",
+      "name_fa": "ملکه جام",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c13_queen_of_cups_v1.jpeg",
+      "record_path": "deck/records/c13_queen_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "insightfulness",
+          "spirituality",
+          "compassion",
+          "empathy",
+          "instinct"
+        ],
+        "element": "Water of Water",
+        "rws_scan": "data/raw/cards/c13.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Sovereign of Lake Vourukasha contemplating the lidded, seven-ringed Jam-e Jam glowing softly with hidden Azar light",
+        "motifs": [
+          "Unique lidded jewel-inlaid golden Jam-e Jam (World-Seeing Chalice)",
+          "Carved Persepolis water-spirit & pearl stone throne at shoreline",
+          "Rippling turquoise-ivory royal silk gown & pearl lotus crown",
+          "Moonlit Lake Vourukasha, smooth river pebbles & white lotuses"
+        ]
+      },
+      "approved_date": "2026-12-18",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "c14",
+      "type": "minor_arcana",
+      "suit": "Cups",
+      "suit_fa": "جام‌ها",
+      "number": 14,
+      "roman": "Chalice Crest",
+      "name": "King of Cups",
+      "name_fa": "شاهِ جام",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/c14_king_of_cups_v1.jpeg",
+      "record_path": "deck/records/c14_king_of_cups.md",
+      "european_root": {
+        "keywords": [
+          "wisdom",
+          "diplomacy",
+          "restraint",
+          "composure"
+        ],
+        "element": "Fire of Water",
+        "rws_scan": "data/raw/cards/c14.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Composed Persian King enthroned unshakeable atop surging waves holding steady Marlik chalice & Azar-tipped lotus scepter",
+        "motifs": [
+          "Persepolis stone sea-throne floating on choppy turquoise waves",
+          "Turquoise robe under crimson-gold Sasanian mantle + golden fish pendant",
+          "Level Marlik chalice & Azar-ember lotus scepter",
+          "Leaping crimson-gold fish & red-sailed ancient Persian ship"
+        ]
+      }
+    },
+    {
+      "id": "w01",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 1,
+      "roman": "A",
+      "name": "Ace of Wands",
+      "name_fa": "تکِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w01_ace_of_wands_v1.jpeg",
+      "record_path": "deck/records/w01_ace_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "desire",
+          "inspiration",
+          "vision",
+          "creation",
+          "invention"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w01.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Suit of Wands (Azar Fire) Launch — Celestial Minoo hand holding the sprouting Cypress Staff of Kashmar crowned with pure Azar Sacred Flame",
+        "motifs": [
+          "Living carved Cypress Staff of Kashmar with gold spiral rings & emerald shoots",
+          "Pure radiant golden-crimson Azar Sacred Flame crowning the wand tip",
+          "Drifting sprouting leaves & glowing golden embers",
+          "Sunlit Iranian valley, turquoise river & distant hilltop Chahar-Tagh fortress"
+        ]
+      }
+    },
+    {
+      "id": "w02",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 2,
+      "roman": "II",
+      "name": "Two of Wands",
+      "name_fa": "دوِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w02_two_of_wands_v1.jpeg",
+      "record_path": "deck/records/w02_two_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "conflict",
+          "decision",
+          "option",
+          "individuality"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w02.jpg",
+        "astrology": "Mars in Aries"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF TWO WANDS — Visionary Lord on Persepolis Battlement",
+        "motifs": [
+          "بزرگ‌زاده ایرانی بر فراز کنگره‌های تخت جمشید با گوی افلاک زرین (الگوی گردونه کیهان)",
+          "دقیقاً دو عصای زنده سروِ کاشمر با حلقه‌های زرین، جوانه سبز و شعله آذر",
+          "نقش‌برجسته نیلوفر سپید (آناهیتا) و لاله سرخ کوهستان (آذر و عشق) بر سنگ‌تراش هخامنشی"
+        ]
+      }
+    },
+    {
+      "id": "w03",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 3,
+      "roman": "III",
+      "name": "Three of Wands",
+      "name_fa": "سه‌عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w03_three_of_wands_v1.jpeg",
+      "record_path": "deck/records/w03_three_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "implementation",
+          "action",
+          "exploration"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w03.jpg",
+        "astrology": "Sun in Aries"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF THREE WANDS — Watching Persian Merchant Ships at Golden Dawn",
+        "motifs": [
+          "بازرگان و جهانگردِ ایرانی بر صخره زرین مشرف به دریای پارس",
+          "دقیقاً سه عصای زنده سروِ کاشمر با حلقه‌های زرین، جوانه سبز و شعله آذر",
+          "سه کشتی بازرگانی ایران باستان با بادبان‌های سرخ و عاجی بر امواج طلایی و فیروزه‌ای"
+        ]
+      }
+    },
+    {
+      "id": "w04",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 4,
+      "roman": "IV",
+      "name": "Four of Wands",
+      "name_fa": "چهارِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w04_four_of_wands_v1.jpeg",
+      "record_path": "deck/records/w04_four_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "celebration",
+          "jubilation",
+          "community",
+          "teamwork",
+          "completion"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w04.jpg",
+        "astrology": "Venus in Aries"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF FOUR WANDS — Festive Persian Canopy & Homecoming Celebration",
+        "motifs": [
+          "دقیقاً چهار عصای زنده سروِ کاشمر با الگوی چهارطاقِ جشن و آیین",
+          "آذینِ جشنِ باستانی از شاخه سرو، انار، خوشه گندم، نیلوفر، لاله و نوارهای پَتیو",
+          "دو بانوی ایرانی با دسته‌های گل و پیشینهِ دژِ آفتابی و آتشدان‌های روشنِ آذر"
+        ]
+      }
+    },
+    {
+      "id": "w05",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 5,
+      "roman": "V",
+      "name": "Five of Wands",
+      "name_fa": "پنجِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w05_five_of_wands_v1.jpeg",
+      "record_path": "deck/records/w05_five_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "confrontation",
+          "disruption",
+          "distinction",
+          "objection",
+          "strife"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w05.jpg",
+        "astrology": "Saturn in Leo"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF FIVE WANDS — Dynamic Friendly Sparring & Clashing Embers",
+        "motifs": [
+          "پنج جوان ایرانی در هماوردی و آزمونِ پهلوانی با جامه‌های پنج‌رنگ پالت دک",
+          "دقیقاً پنج عصای زنده سروِ کاشمر در هم‌تنیده در هوا با شعله‌های آذر",
+          "اخگرهای پراکنده آذر از برخوردِ عصاها در دلِ آسمانِ روشن و دشتِ زاگرس"
+        ]
+      }
+    },
+    {
+      "id": "w06",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 6,
+      "roman": "VI",
+      "name": "Six of Wands",
+      "name_fa": "ششِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w06_six_of_wands_v1.jpeg",
+      "record_path": "deck/records/w06_six_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "victory",
+          "achievement",
+          "success",
+          "triumph"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w06.jpg",
+        "astrology": "Jupiter in Leo"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF SIX WANDS — Victorious Persian Rider & Cheering Procession",
+        "motifs": [
+          "پهلوانِ پیروزمند بر اسبِ سپید با تاجِ شاخه سرو و موردِ سبز",
+          "دقیقاً شش عصای زنده سروِ کاشمر با شعله‌های آذر و نوارهای پَتیو",
+          "آرایش سرخ و زرینِ ساسانی و اخگرهای طلایی آذر در آسمانِ روشن"
+        ]
+      }
+    },
+    {
+      "id": "w07",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 7,
+      "roman": "VII",
+      "name": "Seven of Wands",
+      "name_fa": "هفتِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w07_seven_of_wands_v1.jpeg",
+      "record_path": "deck/records/w07_seven_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "bravery",
+          "resolve",
+          "determination"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w07.jpg",
+        "astrology": "Mars in Leo"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF SEVEN WANDS — Standing Firm on the Zagros High Ground",
+        "motifs": [
+          "مدافعِ تنها و دلیرِ ایرانی بر صخره بلندِ زاگرس (الگوی ایستادگیِ دژ سپید)",
+          "دقیقاً یک عصای دفاعی در دستِ پهلوان در برابرِ شش عصای زنده سروِ کاشمر از پایین",
+          "چکمه‌های ناهمسانِ پهلوان هنگامِ برخاستنِ شتاب‌زده برای دفاع از باور"
+        ]
+      }
+    },
+    {
+      "id": "w08",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 8,
+      "roman": "VIII",
+      "name": "Eight of Wands",
+      "name_fa": "هشتِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w08_eight_of_wands_v1.jpeg",
+      "record_path": "deck/records/w08_eight_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "speed",
+          "swiftness",
+          "responsiveness",
+          "change"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w08.jpg",
+        "astrology": "Mercury in Sagittarius"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF EIGHT WANDS — Swift Diagonal Flight Over Persian Valley",
+        "motifs": [
+          "دقیقاً هشت عصای زنده سروِ کاشمر در پروازِ موازی و پرشتاب با دنباله‌ای از اخگرهای آذر",
+          "آسمانِ صافِ لاجوردی و سپیده‌دم طلاییِ مهر با بادهای موافق",
+          "دشتِ سرسبز ایران باستان، رودِ فیروزه‌ای و دژِ سنگیِ چهارطاق بر فراز تپه"
+        ]
+      }
+    },
+    {
+      "id": "w09",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 9,
+      "roman": "IX",
+      "name": "Nine of Wands",
+      "name_fa": "نُهِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w09_nine_of_wands_v1.jpeg",
+      "record_path": "deck/records/w09_nine_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "toughness",
+          "persistence",
+          "stamina",
+          "loyalty",
+          "release"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w09.jpg",
+        "astrology": "Moon in Sagittarius"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF NINE WANDS — Weary Yet Unbroken Persian Sentinel",
+        "motifs": [
+          "پهلوانِ خسته اما بیدار با پیشانی‌بندِ سپید و نگاهِ هوشیار",
+          "دقیقاً هشت عصای سروِ کاشمرِ کاشته‌شده چونان حصارِ استوار + یک عصا در دست (مجموعاً نُه عصا)",
+          "شعله‌های آرام و پایدارِ آذر در آسمانِ روشنِ کوهستان"
+        ]
+      }
+    },
+    {
+      "id": "w10",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 10,
+      "roman": "X",
+      "name": "Ten of Wands",
+      "name_fa": "دَهِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w10_ten_of_wands_v1.jpeg",
+      "record_path": "deck/records/w10_ten_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "exhaustion",
+          "resistance",
+          "burden",
+          "oppression"
+        ],
+        "element": "Fire",
+        "rws_scan": "data/raw/cards/w10.jpg",
+        "astrology": "Saturn in Sagittarius"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF TEN WANDS — Bent Persian Traveler Approaching the Warm Citadel Gate",
+        "motifs": [
+          "مسافرِ خسته با قامتِ خمیده در حالِ حملِ دقیقاً دَه عصای زنده و شعله‌ورِ سروِ کاشمر",
+          "شاخه‌های سرو و شعله‌های متراکمِ آذر که پیشِ روی او را پوشانده‌اند",
+          "دروازه سنگیِ شهرِ باستانی با کنگره‌های هخامنشی و چراغ‌های گرمِ آذر در پس‌زمینه"
+        ]
+      }
+    },
+    {
+      "id": "w11",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 11,
+      "roman": "Flaming Cypress Crest",
+      "name": "Page of Wands",
+      "name_fa": "پیکِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w11_page_of_wands_v1.jpeg",
+      "record_path": "deck/records/w11_page_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "enthusiasm",
+          "eagerness",
+          "confidence",
+          "validation",
+          "affirmation"
+        ],
+        "element": "Earth of Fire.",
+        "rws_scan": "data/raw/cards/w11.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE WAND — Eager Young Persian Messenger in Golden Desert Hills",
+        "motifs": [
+          "پیکِ جوان ایرانی در حالِ نگاهِ مشتاقانه به شعله آذر بر نوکِ یک عصای زنده سروِ کاشمر",
+          "جامه زعفرانی-طلایی با نقشِ بته‌جقه و شعله + کلاه کهن ایرانی با پرِ سرخ و زرین",
+          "تپه‌های زرینِ فلات ایران و سه بنای پلکانیِ کهن (الهام از چغازنبیل)"
+        ]
+      }
+    },
+    {
+      "id": "w12",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 12,
+      "roman": "Flaming Cypress Crest",
+      "name": "Knight of Wands",
+      "name_fa": "شهسوارِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w12_knight_of_wands_v1.jpeg",
+      "record_path": "deck/records/w12_knight_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "boldness",
+          "bravado",
+          "passion",
+          "persuasion",
+          "advocacy"
+        ],
+        "element": "Air of Fire.",
+        "rws_scan": "data/raw/cards/w12.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE WAND — Bold Persian Rider Charging Across the Sunlit Plateau",
+        "motifs": [
+          "شهسوارِ ایرانی بر اسبِ کهرباییِ برخاسته بر دو پا در دشتِ آفتابی",
+          "کلاهخودِ پرکلاهِ ساسانی و قبای زعفرانی-سرخ با نقشِ بته‌جقه و زبانه‌های آذر",
+          "تپه‌های زرین و سازه‌های پلکانیِ کهنِ ایران (الگوی زیگورات چغازنبیل) + دقیقاً یک عصای شعله‌ور سروِ کاشمر"
+        ]
+      }
+    },
+    {
+      "id": "w13",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 13,
+      "roman": "Flaming Cypress Crest",
+      "name": "Queen of Wands",
+      "name_fa": "ملکه عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w13_queen_of_wands_v1.jpeg",
+      "record_path": "deck/records/w13_queen_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "attention",
+          "attraction",
+          "unification",
+          "collaboration"
+        ],
+        "element": "Water of Fire.",
+        "rws_scan": "data/raw/cards/w13.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE WAND — Radiant Persian Queen on Lion Throne",
+        "motifs": [
+          "بانوی درخشانِ ایرانی بر تختِ سنگی تخت جمشید با نقشِ شیرهای خورشیدیِ زرین",
+          "گربه سیاهِ ایرانی با چشمانِ کهربایی در کنار پای ملکه",
+          "گلِ نرگسِ زرین / لاله زردِ کوهستان در دست چپ + دقیقاً یک عصای شعله‌ور سروِ کاشمر"
+        ]
+      }
+    },
+    {
+      "id": "w14",
+      "type": "minor_arcana",
+      "suit": "Wands",
+      "suit_fa": "آتش و سرو",
+      "number": 14,
+      "roman": "Flaming Cypress Crest",
+      "name": "King of Wands",
+      "name_fa": "شاهِ عصا",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/w14_king_of_wands_v1.jpeg",
+      "record_path": "deck/records/w14_king_of_wands.md",
+      "european_root": {
+        "keywords": [
+          "creativity",
+          "ingenuity",
+          "achievement",
+          "direction"
+        ],
+        "element": "Fire of Fire",
+        "rws_scan": "data/raw/cards/w14.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE WAND — Visionary Persian King on Fire-Lion Throne",
+        "motifs": [
+          "شاهنشاهِ آینده‌نگر با جامه اناری و زرین با دقیقاً یک عصای شعله‌ور سروِ کاشمر",
+          "تاجِ ساسانی با کنگره‌های شعله‌گون و تختِ شیرهای خورشیدی تخت جمشید",
+          "نقشِ سمندرهای آتشین بر ردا و سمندرِ زمردی-زرین در حلقه زروانی پای تخت"
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 1,
+      "roman": "A",
+      "name": "Ace of Swords",
+      "name_fa": "تکِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s01_ace_of_swords_v1.jpeg",
+      "record_path": "deck/records/s01_ace_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "logic",
+          "objectivity",
+          "intellect",
+          "choice"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s01.jpg",
+        "astrology": "Libra, Aquarius, Gemini"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE SWORD — Celestial Hand Raising the Upright Akinakes Blade",
+        "motifs": [
+          "دستِ نورانی مینو با خنجر/تیغِ تشریفاتی آکیناکس هخامنشی",
+          "تاجِ کنگره‌دارِ ساسانی بر نوکِ تیغ همراه با شاخه زیتون و سروِ سبز + پرهای شهباز",
+          "قله‌های برفیِ البرز در هوای شفافِ سپیده‌دم + بازتابِ گرمِ آذر بر لبه تیغه"
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 2,
+      "roman": "II",
+      "name": "Two of Swords",
+      "name_fa": "دوِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s02_two_of_swords_v1.jpeg",
+      "record_path": "deck/records/s02_two_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "denial",
+          "debate",
+          "impasse",
+          "truce"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s02.jpg",
+        "astrology": "Moon in Libra"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF TWO SWORDS — Blindfolded Persian Seeker Before Moonlit Waters",
+        "motifs": [
+          "بانوی ایرانی با چشم‌بند ابریشمینِ سپید و دقیقاً دو تیغِ آکیناکسِ متقاطع بر سینه",
+          "دریای تاریک و مواجِ فیروزه‌ای در پشتِ سر و صخره‌های پراکنده",
+          "هلالِ نقره‌ای ماه در آسمان لاجوردی + پیه‌سوزِ کوچکِ آذر کنارِ تخت سنگی"
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 3,
+      "roman": "III",
+      "name": "Three of Swords",
+      "name_fa": "سه‌شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s03_three_of_swords_v1.jpeg",
+      "record_path": "deck/records/s03_three_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "variance",
+          "difference",
+          "dissatisfaction",
+          "heartache",
+          "rejection"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s03.jpg",
+        "astrology": "Saturn in Libra"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF THREE SWORDS — Symbolic Storm & Pierced Pomegranate Heart",
+        "motifs": [
+          "قلبِ یاقوتیِ انارگون با رگه‌های زرین، شکافته با دقیقاً سه تیغِ آکیناکس",
+          "ابرهای چرخانِ لاجوردی و بارانِ نقره‌ای-فیروزه‌ای",
+          "درخششِ آرام و طلاییِ آذر در شکاف‌های قلبِ انارگون"
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 4,
+      "roman": "IV",
+      "name": "Four of Swords",
+      "name_fa": "چهارِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s04_four_of_swords_v1.jpeg",
+      "record_path": "deck/records/s04_four_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "meditation",
+          "contemplation",
+          "perspective",
+          "mindset"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s04.jpg",
+        "astrology": "Jupiter in Libra"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF FOUR SWORDS — Resting Persian Hero in Sunlit Sanctuary",
+        "motifs": [
+          "تندیسِ آرامِ پهلوانِ ایرانی بر تختِ سنگیِ تخت جمشید در دلِ چهارطاق",
+          "دقیقاً چهار تیغِ آکیناکس هخامنشی (سه آویخته بر دیوار، یکی آرامیده در پایین)",
+          "پنجره سنگیِ مشبکِ هخامنشی با نگین‌های فیروزه، طلا و اناری + چراغِ آرامِ آذر"
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 5,
+      "roman": "V",
+      "name": "Five of Swords",
+      "name_fa": "پنجِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s05_five_of_swords_v1.jpeg",
+      "record_path": "deck/records/s05_five_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "selfishness",
+          "hostility",
+          "irrationality",
+          "self-preservation"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s05.jpg",
+        "astrology": "Venus in Aquarius"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF FIVE SWORDS — Hollow Victory Under Sweeping Wind Clouds",
+        "motifs": [
+          "جنگجوی پیروز با دقیقاً پنج تیغِ آکیناکس (سه در دست، دو بر زمین)",
+          "دو همراهِ دلسرد و آزرده که پشت به میدان به سوی دریای مواج می‌روند",
+          "ابرهای پرشتاب و بادآلود با پرتوی باریک و طلایی از آذر بر تیغه‌های افتاده"
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 6,
+      "roman": "VI",
+      "name": "Six of Swords",
+      "name_fa": "ششِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s06_six_of_swords_v1.jpeg",
+      "record_path": "deck/records/s06_six_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "adaptation",
+          "adjustments",
+          "science",
+          "travel"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s06.jpg",
+        "astrology": "Mercury in Aquarius"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF SIX SWORDS — Ferrying Across Turquoise Water Toward Dawn",
+        "motifs": [
+          "قایق‌رانِ ایرانی در حالِ گذر دادنِ مادر و کودک از آب‌های فیروزه‌ای به سوی ساحلِ امن",
+          "دقیقاً شش تیغِ آکیناکس هخامنشی کاشته‌شده در جلوی قایق",
+          "موج‌های ناآرام در راست، آبِ آرام و آینه‌ای در چپ + فانوسِ کوچکِ آذر بر سینه قایق"
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 7,
+      "roman": "VII",
+      "name": "Seven of Swords",
+      "name_fa": "هفتِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s07_seven_of_swords_v1.jpeg",
+      "record_path": "deck/records/s07_seven_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "dishonesty",
+          "presumption",
+          "sneakiness",
+          "assumptions"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s07.jpg",
+        "astrology": "Moon in Aquarius"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF SEVEN SWORDS — Quiet Stealth Beyond the Persian Camp",
+        "motifs": [
+          "دیده‌بانِ زیرکِ ایرانی با پنج تیغِ آکیناکس در آغوش و نگاهی به پشتِ سر",
+          "دقیقاً دو تیغِ آکیناکس بر جای مانده کنارِ خیمه‌های شاهیِ هخامنشی",
+          "اردوگاهِ رنگین با آتشدانِ روشنِ آذر در دوردست"
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 8,
+      "roman": "VIII",
+      "name": "Eight of Swords",
+      "name_fa": "هشتِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s08_eight_of_swords_v1.jpeg",
+      "record_path": "deck/records/s08_eight_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "restriction",
+          "limitation",
+          "confinement",
+          "helplessness"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s08.jpg",
+        "astrology": "Jupiter in Gemini"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF EIGHT SWORDS — Loosely Bound Persian Woman Amidst Open Escape",
+        "motifs": [
+          "بانوی ایرانی با جامه اناری، چشم‌بندِ سپید و بندِ شُلِ ابریشمی (با پاهای آزاد)",
+          "دقیقاً هشت تیغِ آکیناکس هخامنشی (چهار در چپ، چهار در راست، با راهِ باز در روبه‌رو)",
+          "آبگیرِ بازتاب‌دهنده، دژِ سنگیِ چهارطاق بر قله آفتابی + اخگرهای آرامِ آذر"
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 9,
+      "roman": "IX",
+      "name": "Nine of Swords",
+      "name_fa": "نُهِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s09_nine_of_swords_v1.jpeg",
+      "record_path": "deck/records/s09_nine_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "remorse",
+          "worry",
+          "distraught",
+          "conclusion"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s09.jpg",
+        "astrology": "Mars in Gemini"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF NINE SWORDS — Sleepless Persian Figure in Night Chamber",
+        "motifs": [
+          "پیکره بیدار در نیمه‌شب با جامه سپید که دست بر چهره گرفته است",
+          "دقیقاً نُه تیغِ آکیناکس هخامنشی آویخته به صورتِ افقی بر دیوارِ لاجوردی",
+          "رواندازِ ابریشمی با نقشِ لاله سرخ، گلِ دوازده‌پرِ تخت جمشید و چراغِ آرامِ آذر"
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 10,
+      "roman": "X",
+      "name": "Ten of Swords",
+      "name_fa": "دَهِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s10_ten_of_swords_v1.jpeg",
+      "record_path": "deck/records/s10_ten_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "exhaustion",
+          "ruin",
+          "disaster",
+          "stamina",
+          "obsession"
+        ],
+        "element": "Air",
+        "rws_scan": "data/raw/cards/s10.jpg",
+        "astrology": "Sun in Gemini"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF TEN SWORDS — Surrender at the Lowest Point Before Golden Dawn",
+        "motifs": [
+          "پیکره آرامیده در ساحلِ سنگی با دقیقاً دَه تیغِ آکیناکس هخامنشی",
+          "ردای اناری-زرینِ ساسانی با حاشیه بته‌جقه",
+          "آسمانِ تیره در بالا و طلوعِ زرینِ مهر و گرمای آذر بر افقِ دریای فیروزه‌ای"
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 11,
+      "roman": "Akinakes Crest",
+      "name": "Page of Swords",
+      "name_fa": "پیکِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s11_page_of_swords_v1.jpeg",
+      "record_path": "deck/records/s11_page_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "student",
+          "apprentice",
+          "scholarship",
+          "information"
+        ],
+        "element": "Earth of Air.",
+        "rws_scan": "data/raw/cards/s11.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE SWORD — Alert Persian Youth Against Brisk Mountain Winds",
+        "motifs": [
+          "پیکِ جوان و هوشیارِ ایرانی با دقیقاً یک تیغِ آکیناکس در دست در برابر باد",
+          "ابرهای پرشتابِ کوهستان و پروازِ شهبازها در آسمانِ لاجوردی",
+          "فلاتِ بادخیزِ البرز + بازتابِ گرمِ آذر بر لبه تیغه آکیناکس"
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 12,
+      "roman": "Akinakes Crest",
+      "name": "Knight of Swords",
+      "name_fa": "شهسوارِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s12_knight_of_swords_v1.jpeg",
+      "record_path": "deck/records/s12_knight_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "bluntness",
+          "intelligence",
+          "incisiveness",
+          "investigation"
+        ],
+        "element": "Air of Air.",
+        "rws_scan": "data/raw/cards/s12.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE SWORD — Charging Persian Knight Through High-Altitude Wind",
+        "motifs": [
+          "شهسوارِ ایرانی بر اسبِ سپید در چهارنعلِ تند با دقیقاً یک تیغِ آکیناکس",
+          "سروهای خمیده در تندباد و ابرهای شکافته با پروازِ شهبازها",
+          "کلاهخودِ بالدارِ ساسانی + بازتابِ گرمِ آذر بر لبه تیغه آکیناکس"
+        ]
+      }
+    },
+    {
+      "id": "s13",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 13,
+      "roman": "Akinakes Crest",
+      "name": "Queen of Swords",
+      "name_fa": "ملکه شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s13_queen_of_swords_v1.jpeg",
+      "record_path": "deck/records/s13_queen_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "grace",
+          "skill",
+          "wit",
+          "charm",
+          "aptitude"
+        ],
+        "element": "Water of Air.",
+        "rws_scan": "data/raw/cards/s13.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE SWORD — Dignified Persian Queen Enthroned Above the Clouds",
+        "motifs": [
+          "ملکه ایرانی بر تختِ سنگیِ ابرها با دقیقاً یک تیغِ آکیناکس عمودی و دستِ گشوده",
+          "نقشِ پروانه‌های زرین بر تاج و ردا + یک شهبازِ تنها در اوجِ آسمان",
+          "آسمانِ صافِ لاجوردی و ابرهای سپید + ظرفِ کوچکِ اخگرِ آذر کنار تخت"
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "type": "minor_arcana",
+      "suit": "Swords",
+      "suit_fa": "شمشیر و تیر",
+      "number": 14,
+      "roman": "Akinakes Crest",
+      "name": "King of Swords",
+      "name_fa": "شاهِ شمشیر",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/s14_king_of_swords_v1.jpeg",
+      "record_path": "deck/records/s14_king_of_swords.md",
+      "european_root": {
+        "keywords": [
+          "genius",
+          "expertise",
+          "decision",
+          "verdict"
+        ],
+        "element": "Fire of Air.",
+        "rws_scan": "data/raw/cards/s14.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE SWORD — Just Persian Sovereign Enthroned in High Mountain Air",
+        "motifs": [
+          "شاهنشاهِ دادگرِ ایرانی بر تختِ سنگیِ تخت جمشید با دقیقاً یک تیغِ آکیناکس",
+          "نقش‌برجسته پروانه‌ها و بز کوهی/قوچ بر پشتی تخت + دو شهباز در آسمان",
+          "آسمانِ شفافِ لاجوردی و قله‌های البرز + آتشدانِ کوچک و آرامِ آذر کنارِ تخت"
+        ]
+      }
+    },
+    {
+      "id": "p01",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 1,
+      "roman": "A",
+      "name": "Ace of Pentacles",
+      "name_fa": "تکِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p01_ace_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p01_ace_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "health",
+          "wealth",
+          "practicality",
+          "receiving"
+        ],
+        "element": "Earth",
+        "astrology": "Capricorn, Taurus, Virgo",
+        "rws_scan": "data/raw/cards/p01.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Golden 12-petal Daric offered by the hand of Minoo at the open gate of a Pairidaeza garden",
+        "motifs": [
+          "Celestial hand of Minoo presenting a burnished-gold Achaemenid Daric engraved with a 12-petal Persepolis rosette, pearl ring and turquoise inlay (no pentagram)",
+          "Jasmine, white-lotus and pomegranate-flower garden arch over a golden path",
+          "Chahar Bagh Pairidaeza with cypress hedges, wheat, tulips, irises and turquoise water channel",
+          "Twin snow-dusted Alborz peaks at golden dawn; drifting wheat grains and jasmine petals"
+        ]
+      }
+    },
+    {
+      "id": "p02",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 2,
+      "roman": "II",
+      "name": "Two of Pentacles",
+      "name_fa": "دوِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p02_two_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p02_two_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "evaluation",
+          "decision",
+          "budgeting",
+          "diagnosis"
+        ],
+        "element": "Earth",
+        "astrology": "Jupiter in Capricorn",
+        "rws_scan": "data/raw/cards/p02.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Silk-Road merchant balancing two Darics with a turquoise-gold infinity ribbon above the Persian Sea waves",
+        "motifs": [
+          "Sogdian-Sasanian merchant in crimson-gold Boteh tunic and tall ivory cap in a light dancing balance",
+          "Two engraved Daric coins linked by a glowing turquoise-and-gold figure-eight pativ ribbon",
+          "Two striped-sail Persian merchant ships, one on the crest and one in the trough of the Persian Sea",
+          "Brass balance scale, ledger scroll, silk bale, sea lotuses and a Sasanian harbor with a fire lantern"
+        ]
+      }
+    },
+    {
+      "id": "p03",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 3,
+      "roman": "III",
+      "name": "Three of Pentacles",
+      "name_fa": "سه سکه",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p03_three_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p03_three_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "expression",
+          "production",
+          "work",
+          "contribution"
+        ],
+        "element": "Earth",
+        "astrology": "Mars in Capricorn",
+        "rws_scan": "data/raw/cards/p03.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Master stonemason of Parsa with the royal architect and treasury scribe under three Daric medallions on a palace lintel",
+        "motifs": [
+          "Young stonemason with chisel and mallet carving a lotus-rosette relief on a bench in an Achaemenid columned hall",
+          "Three golden 12-petal Daric medallions set in the carved lintel (no pentagram)",
+          "Sasanian royal architect and noble scribe studying a rolled geometric plan",
+          "Plumb-line, set-square, calipers, water jar, pomegranates; Persepolis terrace stairway and Marvdasht hills"
+        ]
+      },
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "p04",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 4,
+      "roman": "IV",
+      "name": "Four of Pentacles",
+      "name_fa": "چهار سکه",
+      "version": "v1",
+      "status": "approved",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p04_four_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p04_four_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "protection",
+          "conservation",
+          "preservation",
+          "safety"
+        ],
+        "element": "Earth",
+        "astrology": "Sun in Capricorn",
+        "rws_scan": "data/raw/cards/p04.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "Guarded royal treasurer holding four Darics before the seven-colored ramparts of Ecbatana",
+        "motifs": [
+          "Stiff Persian ganjvar seated on a plain stone block in crimson-ochre Sasanian robe",
+          "One Daric on his cap, one clutched to his chest, two pinned beneath his boots",
+          "Padlocked iron-banded chest, sacks and an untouched pomegranate",
+          "Seven concentric multicolored ramparts of Hagmatana with Azar lanterns, a turquoise water channel and a stiff cypress"
+        ]
+      },
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496"
+    },
+    {
+      "id": "p05",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 5,
+      "roman": "V",
+      "name": "Five of Pentacles",
+      "name_fa": "پنجِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p05_five_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p05_five_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "poverty",
+          "destitution",
+          "need",
+          "crisis"
+        ],
+        "element": "Earth",
+        "rws_scan": "data/raw/cards/p05.jpg",
+        "astrology": "Mercury in Taurus"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF FIVE PENTACLES — Winter Travellers Passing the Lit Chahar-Tagh Window",
+        "motifs": [
+          "دو مسافرِ خسته در برفِ زمستان که سر به زیر از کنارِ دیوارِ چهارطاق می‌گذرند",
+          "دقیقاً پنج دریکِ زرینِ دوازده‌پرِ تخت جمشید در پنجره مشبکِ نورانی",
+          "فروغِ گرم و اناریِ آذر از درونِ پنجره در برابر برفِ شبانه"
+        ]
+      }
+    },
+    {
+      "id": "p06",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 6,
+      "roman": "VI",
+      "name": "Six of Pentacles",
+      "name_fa": "ششِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p06_six_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p06_six_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "charity",
+          "fairness",
+          "cooperation",
+          "sharing"
+        ],
+        "element": "Earth",
+        "rws_scan": "data/raw/cards/p06.jpg",
+        "astrology": "Moon in Taurus"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF SIX PENTACLES — Generous Persian Patron & Balanced Scales",
+        "motifs": [
+          "بزرگ‌زادهِ بخشنده ایرانی در حیاطِ پردیس در حالِ یاری به دو نیازمند",
+          "ترازوی زرینِ ترازو (الگوی ایزد رشن) در تعادلِ کامل",
+          "دقیقاً شش دریکِ زرینِ دوازده‌پرِ تخت جمشید + چراغ‌های گرمِ آذر در درگاه"
+        ]
+      }
+    },
+    {
+      "id": "p07",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 7,
+      "roman": "VII",
+      "name": "Seven of Pentacles",
+      "name_fa": "هفتِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p07_seven_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p07_seven_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "assessment",
+          "evaluation",
+          "re-evaluation",
+          "reflection"
+        ],
+        "element": "Earth",
+        "rws_scan": "data/raw/cards/p07.jpg",
+        "astrology": "Saturn in Taurus"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF SEVEN PENTACLES — Patient Persian Gardener Assessing His Harvest",
+        "motifs": [
+          "باغبانِ صبورِ ایرانی در باغِ پردیس با دست بر بیلچه، درنگ‌کنان بر محصول",
+          "دقیقاً هفت دریکِ زرینِ دوازده‌پر (شش بر بوته سبزِ انار، یکی بر خاک)",
+          "نورِ طلایی و کهرباییِ غروبِ مهر و گرمای آرامِ آذر بر برگ‌ها"
+        ]
+      }
+    },
+    {
+      "id": "p08",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 8,
+      "roman": "VIII",
+      "name": "Eight of Pentacles",
+      "name_fa": "هشتِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p08_eight_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p08_eight_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "effort",
+          "work diligence",
+          "skill"
+        ],
+        "element": "Earth",
+        "rws_scan": "data/raw/cards/p08.jpg",
+        "astrology": "Sun in Virgo"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF EIGHT PENTACLES — Focused Persian Master Metalsmith",
+        "motifs": [
+          "استادکارِ قلم‌زنِ ایرانی در حالِ حکاکیِ دریک‌های زرین با چکش و قلم",
+          "دقیقاً هشت دریکِ زرینِ دوازده‌پر (شش آویخته، یکی زیرِ قلم، یکی کنارِ میز)",
+          "شهرِ باستانی در دوردست + آتشدانِ کوچکِ زرگریِ آذر کنارِ میز"
+        ]
+      }
+    },
+    {
+      "id": "p09",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 9,
+      "roman": "IX",
+      "name": "Nine of Pentacles",
+      "name_fa": "نُهِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p09_nine_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p09_nine_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "training",
+          "discipline",
+          "confidence",
+          "enough"
+        ],
+        "element": "Earth",
+        "rws_scan": "data/raw/cards/p09.jpg",
+        "astrology": "Venus in Virgo"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF NINE PENTACLES — Graceful Persian Lady & Royal Shahbaz Falcon",
+        "motifs": [
+          "بانوی باوقار و مستقلِ ایرانی در باغِ پردیس با شاهینِ شهباز بر دست",
+          "دقیقاً نُه دریکِ زرینِ دوازده‌پر در میانِ تاکستانِ شیراز",
+          "کوشکِ باستانی در افقِ گرمِ مهر و آذر + حلزونِ کوچک بر سنگفرش"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 10,
+      "roman": "X",
+      "name": "Ten of Pentacles",
+      "name_fa": "دَهِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p10_ten_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p10_ten_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "wealth",
+          "abundance",
+          "acquisition",
+          "greed"
+        ],
+        "element": "Earth",
+        "rws_scan": "data/raw/cards/p10.jpg",
+        "astrology": "Mercury in Virgo"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF TEN PENTACLES — Multi-Generational Persian Family Beneath the Persepolis Arch",
+        "motifs": [
+          "پدر‌بزرگِ فرزانه با ردای سرخ و زرین در کنارِ دو سگِ سپیدِ چهارچشم زیر طاقِ هخامنشی",
+          "زوجِ ایرانی و کودکِ شادمان در حیاطِ پردیس",
+          "دقیقاً دَه دریکِ زرینِ دوازده‌پر در آرایشِ کیهانی + چراغ‌های گرمِ آذر در کاخ"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 11,
+      "roman": "Daric Rosette Crest",
+      "name": "Page of Pentacles",
+      "name_fa": "پیکِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p11_page_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p11_page_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "practicality",
+          "prosperity",
+          "learning",
+          "growth",
+          "adolescence"
+        ],
+        "element": "Earth of Earth.",
+        "rws_scan": "data/raw/cards/p11.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE PENTACLE — Studious Persian Youth Contemplating the Golden Daric",
+        "motifs": [
+          "پیکِ جوان و مشتاقِ ایرانی با دقیقاً یک دریکِ زرینِ دوازده‌پر در دو دست",
+          "چمنزارِ لاله‌های وحشی و کشتزارِ تازه شخم‌خورده ایران",
+          "تابشِ گرمِ مهر و درخششِ اخگرهای آرامِ آذر بر سکه دریک"
+        ]
+      }
+    },
+    {
+      "id": "p12",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 12,
+      "roman": "Daric Rosette Crest",
+      "name": "Knight of Pentacles",
+      "name_fa": "شهسوارِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p12_knight_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p12_knight_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "caution",
+          "focus",
+          "realism",
+          "invention"
+        ],
+        "element": "Air of Earth.",
+        "rws_scan": "data/raw/cards/p12.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE PENTACLE — Patient Persian Knight Upon a Heavy Dark Steed",
+        "motifs": [
+          "شهسوارِ استوار و آرامِ ایرانی بر اسبِ سیاهِ سنگین در دلِ کشتزار",
+          "شیارهای تازه شخم‌خورده زمینِ بارورِ ایران (سپندارمذ)",
+          "دقیقاً یک دریکِ زرینِ دوازده‌پر در دستِ راست + پرتوِ آرامِ آذر بر افق"
+        ]
+      }
+    },
+    {
+      "id": "p13",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 13,
+      "roman": "Daric Rosette Crest",
+      "name": "Queen of Pentacles",
+      "name_fa": "ملکه سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p13_queen_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p13_queen_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "luxury",
+          "comfort",
+          "resourcefulness",
+          "generosity",
+          "prosperity"
+        ],
+        "element": "Water of Earth.",
+        "rws_scan": "data/raw/cards/p13.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE PENTACLE — Nurturing Persian Queen in Abundant Pairidaeza",
+        "motifs": [
+          "ملکه مهربانِ ایرانی بر تختِ سنگی زیر طاقِ انار و لاله با دقیقاً یک دریکِ زرین",
+          "نقش‌برجسته قوچِ فرّ کیانی، انار و خرگوشِ کوچکِ ایرانی در پای تخت",
+          "باغِ پردیس با جوی فیروزه‌ای + پرتوِ گرمِ آذر بر دریکِ در دستش"
+        ]
+      }
+    },
+    {
+      "id": "p14",
+      "type": "minor_arcana",
+      "suit": "Pentacles",
+      "suit_fa": "دریک و نیلوفر",
+      "number": 14,
+      "roman": "Daric Rosette Crest",
+      "name": "King of Pentacles",
+      "name_fa": "شاهِ سکه",
+      "version": "v1",
+      "status": "approved",
+      "approved_date": "2026-12-19",
+      "resolution": "1664x2496",
+      "generator": "gemini-web-app-browser",
+      "reference_files": [
+        "deck/frames/card_back_v1.png",
+        "deck/cards/c02_two_of_cups_v1.jpeg"
+      ],
+      "image_path": "deck/cards/p14_king_of_pentacles_v1.jpeg",
+      "record_path": "deck/records/p14_king_of_pentacles.md",
+      "european_root": {
+        "keywords": [
+          "stability",
+          "dependability",
+          "confidence",
+          "intervention"
+        ],
+        "element": "Fire of Earth.",
+        "rws_scan": "data/raw/cards/p14.jpg"
+      },
+      "persian_bridge": {
+        "core_concept": "EXACT COUNT OF ONE PENTACLE — Sovereign Persian King Amidst Abundant Shiraz Vineyards",
+        "motifs": [
+          "شاهنشاهِ استوارِ ایرانی بر تختِ گاوهای زرین در میانِ تاکستانِ شیراز",
+          "ردای زمردین با نقشِ خوشه انگور، انار و بته‌جقه + تاجِ ساسانی آراسته به لاله",
+          "دقیقاً یک دریکِ زرینِ دوازده‌پر در دستِ چپ + عصای نیلوفری با گویِ گرمِ آذر در دستِ راست"
+        ]
+      }
+    }
+  ],
+  "deck_status": "COMPLETE — 78/78 Cards + Card Back (79/79 Assets Approved)",
+  "completed_date": "2026-12-19"
+}

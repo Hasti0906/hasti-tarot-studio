@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0.0",
+  "table_safe_zone_pct": {
+    "x_min": 18,
+    "x_max": 82,
+    "y_min": 16,
+    "y_max": 80,
+    "note": "Avoids all 4 corner props on tarot_table_mystical_v2.jpg (candles, incense, pomegranate + silver Yin pendant)."
+  },
+  "spreads": [
+    {
+      "id": "daily_one",
+      "tier": 1,
+      "card_count": 1,
+      "default_domain": "general",
+      "name_en": "Card of the Day",
+      "name_fa": "کارتِ روز",
+      "tagline_en": "One focused beacon of energy and guidance for today.",
+      "tagline_fa": "یک مشعلِ متمرکز برای انرژی و راهنماییِ امروز تو.",
+      "card_scale": 1.25,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "Today's Guiding Flame",
+          "label_fa": "شعله‌ی راهنمای امروز",
+          "prompt_en": "The core theme, lesson, or energy to carry consciously through your day.",
+          "prompt_fa": "مضمون اصلی، درس یا انرژی‌ای که امروز بهتر است با آگاهی همراه خود داشته باشی.",
+          "x": 50.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "yes_no_one",
+      "tier": 1,
+      "card_count": 1,
+      "default_domain": "yes_no",
+      "name_en": "Yes / No Oracle",
+      "name_fa": "پیشگوی بله یا خیر",
+      "tagline_en": "A direct answer with nuance on why the path leans Yes, No, or Maybe.",
+      "tagline_fa": "پاسخی روشن همراه با دلیلِ اینکه مسیر به سوی «بله»، «خیر» یا «شاید» متمایل است.",
+      "card_scale": 1.25,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "The Oracle's Answer",
+          "label_fa": "پاسخِ فال",
+          "prompt_en": "Direct indication of whether current energies support or caution against your question.",
+          "prompt_fa": "نشانه‌ی مستقیم از اینکه انرژی‌های فعلی با پرسش تو همسو هستند یا هشدار می‌دهند.",
+          "x": 50.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "three_timeline",
+      "tier": 1,
+      "card_count": 3,
+      "default_domain": "general",
+      "name_en": "Past · Present · Future",
+      "name_fa": "گذشته · حال · آینده",
+      "tagline_en": "The classic three-card arc revealing how your story unfolds across time.",
+      "tagline_fa": "چیدمان کلاسیکِ سه‌کارتی برای دیدنِ پیوندِ دیروز، امروز و فردای مسیرت.",
+      "card_scale": 1.05,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "Past",
+          "label_fa": "گذشته",
+          "prompt_en": "Roots, recent events, or choices that shaped where you stand now.",
+          "prompt_fa": "ریشه‌ها، رویدادهای اخیر یا انتخاب‌هایی که وضعیت امروز را ساخته‌اند.",
+          "x": 32.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 2,
+          "label_en": "Present",
+          "label_fa": "حال",
+          "prompt_en": "The living energy and focal point surrounding you right now.",
+          "prompt_fa": "انرژی زنده و کانونِ اصلیِ لحظه‌ی اکنونِ تو.",
+          "x": 50.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 3,
+          "label_en": "Future",
+          "label_fa": "آینده",
+          "prompt_en": "Where the current momentum naturally leads if you continue on this path.",
+          "prompt_fa": "جایی که جریان فعلی به‌طور طبیعی تو را به آن می‌رساند.",
+          "x": 68.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "three_guidance",
+      "tier": 1,
+      "card_count": 3,
+      "default_domain": "general",
+      "name_en": "Situation · Obstacle · Advice",
+      "name_fa": "موقعیت · مانع · راهنمایی",
+      "tagline_en": "Practical clarity when you feel stuck and want an actionable next step.",
+      "tagline_fa": "شفافیتِ عملی برای وقت‌هایی که گره‌ای پیش آمده و دنبال قدمِ بعدی هستی.",
+      "card_scale": 1.05,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "Situation",
+          "label_fa": "موقعیت",
+          "prompt_en": "What is truly happening at the heart of the matter.",
+          "prompt_fa": "آنچه واقعاً در مرکزِ این ماجرا در جریان است.",
+          "x": 32.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 2,
+          "label_en": "Obstacle",
+          "label_fa": "مانع",
+          "prompt_en": "The resistance, blind spot, or tension testing you.",
+          "prompt_fa": "مقاومت، نقطه‌ی کور یا تنشی که راه را سنگین کرده است.",
+          "x": 50.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 3,
+          "label_en": "Advice",
+          "label_fa": "راهنمایی",
+          "prompt_en": "The wisest stance or concrete step to move forward.",
+          "prompt_fa": "خردمندانه‌ترین موضع یا قدمِ عملی برای عبور از این مرحله.",
+          "x": 68.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "three_holistic",
+      "tier": 1,
+      "card_count": 3,
+      "default_domain": "spiritual",
+      "name_en": "Mind · Body · Spirit",
+      "name_fa": "ذهن · تن · روان",
+      "tagline_en": "A gentle inner check-in across your thoughts, vitality, and deeper soul.",
+      "tagline_fa": "نگاهی آرام و درونی به هماهنگیِ اندیشه، جسم و جانِ تو.",
+      "card_scale": 1.05,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "Mind",
+          "label_fa": "ذهن",
+          "prompt_en": "Your current thoughts, stories, and mental focus.",
+          "prompt_fa": "اندیشه‌ها، دغدغه‌ها و الگوی ذهنیِ کنونی تو.",
+          "x": 32.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 2,
+          "label_en": "Body",
+          "label_fa": "تن و زندگی روزمره",
+          "prompt_en": "Your physical energy, rest, grounding, and material needs.",
+          "prompt_fa": "انرژی بدنی، آرامش، ریشه‌داری و نیازهای ملموسِ روزمره.",
+          "x": 50.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 3,
+          "label_en": "Spirit",
+          "label_fa": "روان و شهود",
+          "prompt_en": "What your deeper intuition and inner flame are calling toward.",
+          "prompt_fa": "آنچه شهودِ ژرف و آذرِ درونی تو به سویش می‌خواند.",
+          "x": 68.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "three_sacred_fires",
+      "tier": 1,
+      "is_signature": true,
+      "card_count": 3,
+      "default_domain": "spiritual",
+      "name_en": "The Three Sacred Fires (Hasti Signature)",
+      "name_fa": "آتش‌های سه‌گانه‌ی ایران باستان (امضای تاروت هستی)",
+      "tagline_en": "Inspired by ancient Iran's three royal Atashkadeh flames: Wisdom, Courage, and Abundance.",
+      "tagline_fa": "برگرفته از سه آتشکده‌ی بزرگ ایران کهن: خرد (فَرَنبَغ)، شجاعت (گُشَنسپ) و مهر و فراوانی (بُرزین‌مهر).",
+      "card_scale": 1.05,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "Adur Farnbag — Wisdom & Calling",
+          "label_fa": "آذرِ فَرَنبَغ — خرد و رسالت",
+          "prompt_en": "The fire of sages: inner truth, insight, and higher alignment.",
+          "prompt_fa": "آتشِ خردمندان: حقیقتِ درونی، بینش و همسوییِ معنوی.",
+          "x": 32.0,
+          "y": 51.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 2,
+          "label_en": "Adur Gushnasp — Courage & Will",
+          "label_fa": "آذرِ گُشَنسپ — اراده و شجاعت",
+          "prompt_en": "The fire of guardians: bold action, boundaries, and creative drive.",
+          "prompt_fa": "آتشِ پهلوانان: شجاعت، مرزبندی و حرکتِ مصمم در عمل.",
+          "x": 50.0,
+          "y": 42.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 3,
+          "label_en": "Adur Burzen-Mihr — Heart & Harvest",
+          "label_fa": "آذرِ بُرزین‌مهر — دل، مهر و فراوانی",
+          "prompt_en": "The fire of cultivators: warmth, relationships, and lasting earthly blessing.",
+          "prompt_fa": "آتشِ آبادگران: پیوندهای قلبی، مهر و برکتِ پایدار در زندگی.",
+          "x": 68.0,
+          "y": 51.0,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "five_crossroads",
+      "tier": 2,
+      "card_count": 5,
+      "default_domain": "career",
+      "name_en": "Crossroads Decision",
+      "name_fa": "دوراهیِ انتخاب",
+      "tagline_en": "Compare Path A and Path B side by side with hidden context and guiding advice.",
+      "tagline_fa": "مقایسه‌ی روشنِ مسیر اول و مسیر دوم در کنارِ عاملِ پنهان و راهنماییِ نهایی.",
+      "card_scale": 0.86,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "Current Crossroads",
+          "label_fa": "نقطه‌ی دوراهی",
+          "prompt_en": "Where you stand right now as you weigh this choice.",
+          "prompt_fa": "جایگاهِ کنونیِ تو در برابرِ این تصمیم.",
+          "x": 50.0,
+          "y": 48.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 2,
+          "label_en": "Path A",
+          "label_fa": "مسیرِ نخست",
+          "prompt_en": "The energy, experience, and likely unfolding of your first option.",
+          "prompt_fa": "حال‌وهوا و پیامدِ محتملِ انتخابِ اول.",
+          "x": 32.0,
+          "y": 33.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 3,
+          "label_en": "Path B",
+          "label_fa": "مسیرِ دوم",
+          "prompt_en": "The energy, experience, and likely unfolding of your second option.",
+          "prompt_fa": "حال‌وهوا و پیامدِ محتملِ انتخابِ دوم.",
+          "x": 68.0,
+          "y": 33.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 4,
+          "label_en": "Hidden Factor",
+          "label_fa": "عاملِ پنهان",
+          "prompt_en": "An unseen detail or quiet desire influencing this decision.",
+          "prompt_fa": "نکته‌ی نادیده یا خواسته‌ی پنهانی که بر این انتخاب اثر می‌گذارد.",
+          "x": 36.0,
+          "y": 67.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 5,
+          "label_en": "Guiding Advice",
+          "label_fa": "راهنماییِ نهایی",
+          "prompt_en": "What wisdom helps you choose with clarity and peace.",
+          "prompt_fa": "خردی که به تو کمک می‌کند با آرامش و روشنی انتخاب کنی.",
+          "x": 64.0,
+          "y": 67.0,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "five_relationship",
+      "tier": 2,
+      "card_count": 5,
+      "default_domain": "love",
+      "name_en": "Relationship Mirror",
+      "name_fa": "آینه‌ی پیوند",
+      "tagline_en": "Understand both hearts, the shared bond, the friction, and where the connection flows.",
+      "tagline_fa": "شناختِ احساسِ هر دو طرف، جوهره‌ی رابطه، چالش و جهتِ حرکتِ این پیوند.",
+      "card_scale": 0.86,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "What You Bring",
+          "label_fa": "سهم و احساسِ تو",
+          "prompt_en": "Your heart, expectations, and energy in this connection.",
+          "prompt_fa": "احساس، نگاه و انرژی‌ای که تو به این رابطه می‌آوری.",
+          "x": 31.0,
+          "y": 46.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 2,
+          "label_en": "What They Bring",
+          "label_fa": "سهم و احساسِ طرف مقابل",
+          "prompt_en": "The other person's energy, perspective, and inner state.",
+          "prompt_fa": "نگرش، احساس و انرژیِ طرفِ مقابل در این پیوند.",
+          "x": 69.0,
+          "y": 46.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 3,
+          "label_en": "The Shared Bond",
+          "label_fa": "جوهره‌ی پیوند",
+          "prompt_en": "What unites you at the center of this relationship.",
+          "prompt_fa": "آنچه شما دو نفر را در مرکزِ این پیوند به هم می‌رساند.",
+          "x": 50.0,
+          "y": 32.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 4,
+          "label_en": "Friction / Lesson",
+          "label_fa": "چالش یا درسِ رابطه",
+          "prompt_en": "Where misunderstanding, fear, or growth is asking for care.",
+          "prompt_fa": "نقطه‌ای که نیاز به گفت‌وگو، درک متقابل یا التیام دارد.",
+          "x": 50.0,
+          "y": 65.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 5,
+          "label_en": "Direction Forward",
+          "label_fa": "مسیرِ پیشِ رو",
+          "prompt_en": "How this bond wants to evolve next.",
+          "prompt_fa": "جهتی که این پیوند در گامِ بعدی به سوی آن حرکت می‌کند.",
+          "x": 50.0,
+          "y": 48.5,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "five_shadow_altar",
+      "tier": 2,
+      "card_count": 5,
+      "default_domain": "spiritual",
+      "name_en": "Inner Altar · Shadow Work",
+      "name_fa": "آتشدانِ درون و کار با سایه",
+      "tagline_en": "Meet what hides beneath the surface and transform quiet tension into strength.",
+      "tagline_fa": "روبه‌روییِ مهربانانه با لایه‌های پنهانِ درون و تبدیلِ تنش به قدرت.",
+      "card_scale": 0.86,
+      "positions": [
+        {
+          "index": 1,
+          "label_en": "What Is Hidden",
+          "label_fa": "حقیقتِ پنهان",
+          "prompt_en": "A subtle truth waiting gently for your awareness.",
+          "prompt_fa": "حقیقتی آرام که منتظرِ دیده شدن در نورِ آگاهیِ توست.",
+          "x": 50.0,
+          "y": 29.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 2,
+          "label_en": "Quiet Fear",
+          "label_fa": "ترس یا گره‌ی خاموش",
+          "prompt_en": "The protective fear or hesitation shaping your reactions.",
+          "prompt_fa": "ترس یا تردیدی که ناخودآگاه بر واکنش‌هایت اثر می‌گذارد.",
+          "x": 32.0,
+          "y": 49.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 3,
+          "label_en": "Pattern to Release",
+          "label_fa": "الگوی رهاشدنی",
+          "prompt_en": "An old habit or weight you no longer need to carry.",
+          "prompt_fa": "عادت یا بارِ کهنه‌ای که دیگر وقتِ زمین گذاشتنش رسیده.",
+          "x": 68.0,
+          "y": 49.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 4,
+          "label_en": "Unclaimed Gift",
+          "label_fa": "گوهرِ نادیده‌ی درون",
+          "prompt_en": "A latent strength inside this very shadow.",
+          "prompt_fa": "تواناییِ ارزشمندی که دقیقاً در دلِ همین سایه پنهان شده است.",
+          "x": 38.0,
+          "y": 69.0,
+          "rotate_deg": 0
+        },
+        {
+          "index": 5,
+          "label_en": "How to Integrate",
+          "label_fa": "راهِ التیام و یکپارچگی",
+          "prompt_en": "A compassionate practice to bring this energy into harmony.",
+          "prompt_fa": "قدمی مهربانانه برای آشتی و همسویی با این انرژی.",
+          "x": 62.0,
+          "y": 69.0,
+          "rotate_deg": 0
+        }
+      ]
+    },
+    {
+      "id": "seven_horseshoe",
+      "tier": 3,
+      "card_count": 7,
+      "default_domain": "general",
+      "name_en": "Horseshoe · Rostam's Seven Trials",
+      "name_fa": "نعل اسب · هفت‌خوانِ رستم",
+      "tagline_en": "A seven-step arc for layered situations with hidden currents and turning points.",
+      "tagline_fa": "چیدمانِ هفت‌مرحله‌ای برای موقعیت‌های پیچیده با لایه‌های پنهان و نقطه‌های عطف.",
+      "card_scale": 0.72,
+      "positions": [
+        { "index": 1, "label_en": "1. Past Foundation", "label_fa": "۱. بنیانِ گذشته", "prompt_en": "What laid the groundwork for this chapter.", "prompt_fa": "آنچه زمینه‌ی این فصل از داستان را چیده است.", "x": 24.0, "y": 32.0, "rotate_deg": 0 },
+        { "index": 2, "label_en": "2. Present State", "label_fa": "۲. وضعیتِ اکنون", "prompt_en": "The active reality surrounding you today.", "prompt_fa": "واقعیتِ زنده‌ای که امروز در میانش هستی.", "x": 30.0, "y": 54.0, "rotate_deg": 0 },
+        { "index": 3, "label_en": "3. Hidden Currents", "label_fa": "۳. جریان‌های پنهان", "prompt_en": "Unseen influences moving beneath the surface.", "prompt_fa": "نیروهای نادیده‌ای که در پسِ پرده در حرکتند.", "x": 39.0, "y": 71.0, "rotate_deg": 0 },
+        { "index": 4, "label_en": "4. The Trial / Obstacle", "label_fa": "۴. خوانِ دشوار (مانع)", "prompt_en": "The core challenge asking for skill and heart.", "prompt_fa": "آزمونِ اصلی که هوشیاری و شجاعت تو را می‌طلبد.", "x": 50.0, "y": 75.0, "rotate_deg": 0 },
+        { "index": 5, "label_en": "5. Outer Influences", "label_fa": "۵. اثرِ محیط و دیگران", "prompt_en": "How people or circumstances around you shape the scene.", "prompt_fa": "نقشِ اطرافیان و شرایطِ بیرونی در این ماجرا.", "x": 61.0, "y": 71.0, "rotate_deg": 0 },
+        { "index": 6, "label_en": "6. Wise Action", "label_fa": "۶. تدبیر و اقدام", "prompt_en": "The most effective move or mindset to adopt.", "prompt_fa": "بهترین تدبیر یا اقدامی که راه را باز می‌کند.", "x": 70.0, "y": 54.0, "rotate_deg": 0 },
+        { "index": 7, "label_en": "7. Likely Horizon", "label_fa": "۷. افقِ پیشِ رو", "prompt_en": "Where this seven-step journey converges.", "prompt_fa": "جایی که این مسیرِ هفت‌گانه به ثمر می‌نشیند.", "x": 76.0, "y": 32.0, "rotate_deg": 0 }
+      ]
+    },
+    {
+      "id": "ten_celtic_cross",
+      "tier": 3,
+      "card_count": 10,
+      "default_domain": "general",
+      "name_en": "The Celtic Cross",
+      "name_fa": "صلیبِ سلتیک (۱۰ کارتی)",
+      "tagline_en": "The classic comprehensive 10-card ritual for major milestones and deep inquiry.",
+      "tagline_fa": "کامل‌ترین چیدمانِ سنتیِ ده‌کارتی برای پرسش‌های بزرگ و بزنگاه‌های مهمِ زندگی.",
+      "card_scale": 0.62,
+      "positions": [
+        { "index": 1, "label_en": "1. Heart of the Matter", "label_fa": "۱. قلبِ ماجرا", "prompt_en": "Your present core situation.", "prompt_fa": "هسته‌ی اصلیِ موقعیتِ کنونی.", "x": 42.0, "y": 50.0, "rotate_deg": 0 },
+        { "index": 2, "label_en": "2. Crossing Influence", "label_fa": "۲. نیروی متقاطع", "prompt_en": "What crosses, challenges, or intensifies the present.", "prompt_fa": "آنچه در برابر یا کنارِ موقعیتِ فعلی قرار گرفته است.", "x": 42.0, "y": 50.0, "rotate_deg": 90 },
+        { "index": 3, "label_en": "3. Conscious Crown", "label_fa": "۳. هدف و آگاهی", "prompt_en": "Your highest aim or what you consciously focus on.", "prompt_fa": "آرمان، هدف یا چیزی که آگاهانه دنبالش هستی.", "x": 42.0, "y": 24.0, "rotate_deg": 0 },
+        { "index": 4, "label_en": "4. Subconscious Root", "label_fa": "۴. ریشه‌ی ناخودآگاه", "prompt_en": "Deep foundations and hidden emotional roots.", "prompt_fa": "بنیانِ عمیق و ریشه‌های ناخودآگاهِ موضوع.", "x": 42.0, "y": 76.0, "rotate_deg": 0 },
+        { "index": 5, "label_en": "5. Recent Past", "label_fa": "۵. گذشته‌ی نزدیک", "prompt_en": "Energies just receding behind you.", "prompt_fa": "انرژی‌هایی که به‌تازگی پشتِ سر گذاشته‌ای.", "x": 27.0, "y": 50.0, "rotate_deg": 0 },
+        { "index": 6, "label_en": "6. Near Future", "label_fa": "۶. آینده‌ی نزدیک", "prompt_en": "What is stepping into view next.", "prompt_fa": "آنچه به‌زودی واردِ میدانِ زندگی‌ات می‌شود.", "x": 57.0, "y": 50.0, "rotate_deg": 0 },
+        { "index": 7, "label_en": "7. Your Stance", "label_fa": "۷. جایگاهِ تو", "prompt_en": "How you see yourself and carry your power here.", "prompt_fa": "نگاه و موضعِ درونیِ خودت در این شرایط.", "x": 73.0, "y": 76.0, "rotate_deg": 0 },
+        { "index": 8, "label_en": "8. Environment", "label_fa": "۸. محیط و اطرافیان", "prompt_en": "External energies, people, and atmosphere around you.", "prompt_fa": "شرایطِ بیرونی و نقشِ افرادِ پیرامون.", "x": 73.0, "y": 59.0, "rotate_deg": 0 },
+        { "index": 9, "label_en": "9. Hopes & Fears", "label_fa": "۹. امیدها و بیم‌ها", "prompt_en": "Your deepest longing intertwined with quiet apprehension.", "prompt_fa": "ژرف‌ترین امید و نگرانیِ هم‌زمانِ دلِ تو.", "x": 73.0, "y": 41.0, "rotate_deg": 0 },
+        { "index": 10, "label_en": "10. Culminating Outcome", "label_fa": "۱۰. فرجام و برآیند", "prompt_en": "The synthesis toward which all ten cards converge.", "prompt_fa": "برآیند و چشم‌اندازِ نهاییِ کلِ این چیدمان.", "x": 73.0, "y": 24.0, "rotate_deg": 0 }
+      ]
+    }
+  ]
+}

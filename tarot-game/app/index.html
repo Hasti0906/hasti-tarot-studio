@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hasti Tarot — Interactive Reading Table</title>
+  <link rel="icon" type="image/png" href="../assets/hasti_tarot_icon.png" />
+  <link rel="stylesheet" href="style.css?v=20261221b" />
+</head>
+<body>
+  <!-- TOP MINIMAL NAVIGATION & AUDIO BAR -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-sigil">✦</span>
+      <div>
+        <div id="brandTitle" class="brand-title">HASTI TAROT</div>
+        <div id="brandSub" class="brand-sub">Pre-Islamic Persian · Azar Sacred Fire Edition</div>
+      </div>
+    </div>
+
+    <div class="topbar-center">
+      <span id="activeSpreadPill" class="status-pill hidden"></span>
+    </div>
+
+    <div class="topbar-controls">
+      <button id="btnNewReading" class="pill-btn hidden" title="Start a new spread">↺ New Reading</button>
+      <button id="btnToggleHand" class="pill-btn active" title="Toggle illustrated hand flip animation">✋ Hand: On</button>
+      <button id="btnModels" class="pill-btn models-pill-btn" title="Manage local AI models (Warm Up / Cool Down)">
+        <span id="modelsBtnDot" class="model-dot is-cold"></span>
+        <span id="modelsBtnText">Models</span>
+        <span id="modelsWarmBadge" class="models-count-badge">0/4</span>
+      </button>
+      <button id="btnJournal" class="pill-btn" title="Open saved readings"><span id="journalBtnText">📖 Journal</span> (<span id="journalCount">0</span>)</button>
+      <button id="btnLangToggle" class="pill-btn lang-toggle-btn" title="Switch interface and reading language">فارسی</button>
+
+      <div class="audio-pill" dir="ltr">
+        <button id="btnMusicPlay" class="icon-btn" title="Play / Pause ambient music">▶</button>
+        <span id="musicTrackLabel" class="music-label">Music Off</span>
+        <input id="musicVolume" type="range" min="0" max="1" step="0.02" value="0.34" title="Music Volume" />
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE: TABLE STAGE + SLIDE-IN READING PANEL -->
+  <main class="workspace" id="workspace">
+    <section class="table-viewport">
+      <div class="table-stage" id="tableStage" dir="ltr">
+        <!-- Living Candlelight & Drifting Incense Smoke -->
+        <div class="vignette"></div>
+        <div class="candle-glow c1-glow"></div>
+        <div class="candle-core c1-core"></div>
+        <div class="candle-glow c2-glow"></div>
+        <div class="candle-core c2-core"></div>
+        <div class="candle-glow c3-glow"></div>
+        <div class="candle-core c3-core"></div>
+        <div class="smoke"></div>
+        <div class="smoke s2"></div>
+
+        <!-- Hasti's Sterling-Silver Black Yin Pendant tucked naturally UNDER the Ruby Pomegranate -->
+        <img
+          id="personalTalisman"
+          class="talisman"
+          src="../assets/table/personal_yin_pendant_v1.png"
+          alt="Hasti Personal Yin Pendant"
+          title="Your personal Yin pendant (drag gently to adjust, scroll to rotate)"
+        />
+        <img
+          class="pomegranate-top"
+          src="../assets/table/pomegranate_overlay.png"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <!-- Spread Card Slots Layer -->
+        <div id="spreadBoard" class="spread-board"></div>
+
+        <!-- Animated Shuffle Stack (brief visual ritual) -->
+        <div id="shuffleOverlay" class="shuffle-overlay hidden">
+          <div class="shuffle-deck">
+            <img src="../../deck/frames/card_back_v1.png" class="shuf-card sc1" alt="" />
+            <img src="../../deck/frames/card_back_v1.png" class="shuf-card sc2" alt="" />
+            <img src="../../deck/frames/card_back_v1.png" class="shuf-card sc3" alt="" />
+          </div>
+          <div id="shuffleCaption" class="shuffle-caption">Shuffling the 78 cards · Hold your question softly in mind…</div>
+        </div>
+
+        <!-- Fanned Face-Down Deck for Intuitive Picking -->
+        <div id="fanTray" class="fan-tray hidden">
+          <div class="fan-header">
+            <span id="fanPrompt">Choose card 1 of 3 intuitively from the deck</span>
+            <button id="btnQuickDraw" class="gold-btn-sm">✦ Quick Draw Remaining</button>
+          </div>
+          <div id="fanArc" class="fan-arc"></div>
+        </div>
+
+        <!-- Illustrated Candlelit Reader Hand Overlay -->
+        <img
+          id="readerHand"
+          class="reader-hand hidden"
+          src="../assets/hand/persian_hand_flip.png"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <!-- Ritual Setup Modal Overlay (Centered over the Velvet Table) -->
+        <div id="setupOverlay" class="setup-overlay">
+          <div class="setup-card">
+            <div class="setup-top-row">
+              <div id="setupEyebrow" class="setup-eyebrow">ENTER THE CANDLELIT SANCTUARY</div>
+              <button id="btnHomeModels" type="button" class="pill-btn models-pill-btn home-models-btn" title="Manage local AI models (Warm Up / Cool Down)">
+                <span id="homeModelsDot" class="model-dot is-cold"></span>
+                <span id="homeModelsText">AI Models</span>
+                <span id="homeModelsBadge" class="models-count-badge">0/4</span>
+              </button>
+            </div>
+            <h1 id="setupTitle" class="setup-title">Begin a Hasti Tarot Reading</h1>
+            <p id="setupDesc" class="setup-desc">
+              Set a quiet intention, choose your spread, and draw intuitively from your 78-card Pre-Islamic Persian deck.
+            </p>
+
+            <div class="form-row">
+              <label for="questionInput"><span id="lblQuestion">Your Question or Intention</span> <span id="lblOptional" class="muted">(optional)</span></label>
+              <input
+                id="questionInput"
+                type="text"
+                maxlength="220"
+                placeholder="e.g., What energy should I welcome into my next chapter?"
+              />
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label id="lblFocusLens">Focus Lens</label>
+                <div class="chip-group" id="domainChips">
+                  <button type="button" class="chip active" data-val="auto">Auto (Spread Default)</button>
+                  <button type="button" class="chip" data-val="general">General</button>
+                  <button type="button" class="chip" data-val="love">Love</button>
+                  <button type="button" class="chip" data-val="career">Career</button>
+                  <button type="button" class="chip" data-val="spiritual">Spiritual</button>
+                  <button type="button" class="chip" data-val="yes_no">Yes / No</button>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label id="lblReversal">Reversal Philosophy</label>
+                <div class="chip-group" id="reversalChips">
+                  <button type="button" class="chip active" data-val="classic">Classic (~30% Reversed)</button>
+                  <button type="button" class="chip" data-val="upright_only">Upright Only</button>
+                  <button type="button" class="chip" data-val="elemental_dignity">Elemental Dignity</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label id="lblChooseSpread">Choose Your Spread</label>
+              <div id="spreadGrid" class="spread-grid"></div>
+            </div>
+
+            <div class="setup-actions">
+              <button id="btnStartRitual" class="primary-gold-btn">
+                ✦ Shuffle &amp; Begin Reading
+              </button>
+              <label class="music-check">
+                <input id="chkAutoMusic" type="checkbox" checked />
+                <span id="lblAutoMusic">Play ambient music (<em>Persian Ney</em> on shuffle → <em>Cozy Calm Jazz</em> during reading)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flip-All Helper Bar docked cleanly BELOW the table picture so the personal totem is never covered -->
+      <div id="revealBar" class="reveal-bar hidden">
+        <span id="revealHint">Click any face-down card to reveal it with the reader's hand</span>
+        <button id="btnRevealAll" class="gold-btn-sm">✦ Reveal Remaining</button>
+        <button id="btnOpenPanel" class="pill-btn hidden">Read Synthesis →</button>
+      </div>
+    </section>
+
+    <!-- RIGHT READING SYNTHESIS & CARD INSPECTOR PANEL -->
+    <aside id="readingPanel" class="reading-panel collapsed">
+      <div class="panel-header">
+        <div class="panel-tabs">
+          <button id="tabBtnSynthesis" class="tab-btn active" data-tab="synthesis">Full Reading</button>
+          <button id="tabBtnInspector" class="tab-btn" data-tab="inspector">Card Details</button>
+        </div>
+        <div class="panel-header-actions">
+          <button id="btnSaveJournal" class="gold-btn-sm" title="Save this reading to your local journal">★ Save</button>
+          <button id="btnClosePanel" class="icon-btn" title="Collapse panel">✕</button>
+        </div>
+      </div>
+
+      <div id="tabSynthesis" class="panel-body"></div>
+      <div id="tabInspector" class="panel-body hidden"></div>
+    </aside>
+  </main>
+
+  <!-- LOCAL READING JOURNAL MODAL -->
+  <div id="journalModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div id="journalEyebrow" class="setup-eyebrow">LOCAL ARCHIVE</div>
+          <h2 id="journalHeading">Reading Journal</h2>
+        </div>
+        <div class="modal-actions">
+          <button id="btnExportJournal" class="pill-btn">⬇ Export JSON</button>
+          <button id="btnCloseJournal" class="icon-btn">✕</button>
+        </div>
+      </div>
+      <div id="journalList" class="journal-list"></div>
+    </div>
+  </div>
+
+  <!-- LOCAL AI MODELS WARM-UP / COOL-DOWN MODAL -->
+  <div id="modelsModal" class="modal-backdrop hidden">
+    <div class="modal-card models-modal-card">
+      <div class="modal-header">
+        <div>
+          <div id="modelsEyebrow" class="setup-eyebrow">LOCAL AI ENGINES</div>
+          <h2 id="modelsHeading">Models &amp; Warm-Up</h2>
+        </div>
+        <div class="modal-actions">
+          <button id="btnRefreshModels" class="icon-btn" title="Refresh status">↻</button>
+          <button id="btnCloseModels" class="icon-btn" title="Close">✕</button>
+        </div>
+      </div>
+
+      <div class="models-toolbar">
+        <div class="models-toolbar-btns">
+          <button id="btnWarmAll" class="gold-btn-sm models-warm-all-btn">🔥 Warm Up All</button>
+          <button id="btnCoolAll" class="pill-btn models-cool-all-btn">❄ Cool Down All</button>
+        </div>
+        <span id="modelsSummaryText" class="models-summary-text"></span>
+      </div>
+
+      <div id="modelsProgressWrap" class="models-progress-wrap hidden"></div>
+      <div id="modelsError" class="models-error hidden"></div>
+      <div id="modelsList" class="models-list"></div>
+      <div id="modelsFooterNote" class="models-footer-note"></div>
+    </div>
+  </div>
+
+  <!-- FULL-RESOLUTION CARD ARTWORK LIGHTBOX -->
+  <div id="cardLightbox" class="modal-backdrop lightbox-backdrop hidden">
+    <div class="lightbox-card">
+      <div class="lightbox-header">
+        <div class="lightbox-titles">
+          <div id="lightboxTitle" class="lightbox-title"></div>
+          <div id="lightboxSub" class="lightbox-sub"></div>
+        </div>
+        <div class="modal-actions">
+          <button id="btnLightboxFlip" type="button" class="pill-btn">↻ Rotate Upright</button>
+          <button id="btnCloseLightbox" type="button" class="icon-btn" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- DUAL AMBIENT AUDIO PLAYERS FOR SMOOTH CROSS-FADING -->
+  <audio id="audioNey" loop preload="metadata">
+    <source src="../assets/audio/persian_ney_meditation_22min.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="audioJazz" loop preload="metadata">
+    <source src="../assets/audio/cozy_calm_jazz_60min.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script type="module" src="app.js?v=20261221b"></script>
+</body>
+</html>

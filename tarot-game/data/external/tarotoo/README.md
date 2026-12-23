@@ -1,0 +1,167 @@
+---
+license: mit
+language:
+  - en
+task_categories:
+  - text-generation
+  - question-answering
+  - text-retrieval
+annotations_creators:
+  - expert-generated
+language_creators:
+  - expert-generated
+multilinguality:
+  - monolingual
+source_datasets:
+  - original
+tags:
+  - tarot
+  - tarot-cards
+  - card-meanings
+  - rider-waite-smith
+  - divination
+  - symbolism
+  - esoteric
+  - rag
+pretty_name: Tarotoo Tarot Card Meanings
+size_categories:
+  - n<1K
+configs:
+  - config_name: default
+    data_files:
+      - split: train
+        path: cards.jsonl
+---
+
+# Tarotoo Tarot Card Meanings
+
+A complete, structured dataset of all **78 tarot cards** (22 Major Arcana + 56 Minor Arcana) in the Rider–Waite–Smith tradition. Published by [Tarotoo](https://tarotoo.com). These are the card meanings that ground the AI-generated readings on Tarotoo.com.
+
+## Dataset details
+
+- **Curated by:** Tarotoo (tarotoo.com)
+- **Language:** English
+- **License:** [MIT](https://github.com/Tarotoo-com/tarotoo-tarot-dataset/blob/main/LICENSE)
+- **Rows:** 78 (one per card) · **Fields:** 22
+- **DOI (Zenodo, cite this):** [10.5281/zenodo.21514483](https://doi.org/10.5281/zenodo.21514483)
+- **Concept DOI (Zenodo, always resolves to the latest version):** [10.5281/zenodo.21285777](https://doi.org/10.5281/zenodo.21285777)
+- **Source repository:** [github.com/Tarotoo-com/tarotoo-tarot-dataset](https://github.com/Tarotoo-com/tarotoo-tarot-dataset)
+- **Dataset homepage:** [tarotoo.com/open-data](https://tarotoo.com/open-data)
+- **Interactive version:** [tarotoo.com/tarot-card-meanings-list](https://tarotoo.com/tarot-card-meanings-list)
+- **Research paper:** [ssrn.com/abstract=7217458](https://ssrn.com/abstract=7217458)
+
+## Uses
+
+- **Retrieval-augmented generation:** ground AI tarot readings in published meanings (this is how Tarotoo.com uses it)
+- **Lookup / API backends:** card-meaning services, bots, and apps
+- **Analysis:** symbolism, keyword, and correspondence studies across the full deck
+- **Live querying from AI assistants** via the [MCP server](https://github.com/Tarotoo-com/tarotoo-mcp-server)
+
+## Dataset structure
+
+One record per card:
+
+| Field | Type | Description |
+|---|---|---|
+| `id` | int | Stable identifier, 0–77 (0–21 Major Arcana, then Wands, Cups, Swords, Pentacles) |
+| `name` | string | Card name, e.g. `"The Fool"`, `"Ace of Cups"` |
+| `arcana` | string | `"major"` or `"minor"` |
+| `suit` | string/null | `null` for Major Arcana; `"wands"`, `"cups"`, `"swords"`, `"pentacles"` |
+| `number_numerology` | int | Card number for numerology (courts: Page=11, Knight=12, Queen=13, King=14) |
+| `element` | string | Classical element: Fire, Water, Air, Earth |
+| `planet` | string/null | Planetary association (`null` where not applicable, e.g. Aces) |
+| `zodiac` | string/null | Zodiac sign(s); the element's three signs for Aces and Pages |
+| `yes_no` | string | `"yes"`, `"no"`, or `"maybe"` — for yes/no readings |
+| `yes_no_reversed` | string | `"yes"`, `"no"`, or `"maybe"` for a reversed card |
+| `keywords_upright` | list[string] | Upright keywords |
+| `keywords_reversed` | list[string] | Reversed keywords |
+| `meaning_upright` | string | Upright meaning as concise keyword phrases |
+| `meaning_reversed` | string | Reversed meaning as concise keyword phrases |
+| `love` | string | Love/relationships context (short phrase) |
+| `love_reversed` | string | Reversed love/relationships context (keyword phrases) |
+| `career` | string | Career/work context (short phrase) |
+| `career_reversed` | string | Reversed career/work context (keyword phrases) |
+| `mood` | string | Mood/emotional tone (short phrase) |
+| `mood_reversed` | string | Reversed mood/emotional tone (keyword phrases) |
+| `spiritual` | string | Spiritual-growth context (short phrase) |
+| `spiritual_reversed` | string | Reversed spiritual-growth context (keyword phrases) |
+
+### Example instance
+
+```json
+{
+  "id": 0,
+  "name": "The Fool",
+  "arcana": "major",
+  "suit": null,
+  "number_numerology": 0,
+  "element": "Air",
+  "planet": "Uranus",
+  "zodiac": "Aquarius",
+  "yes_no": "maybe",
+  "keywords_upright": ["new beginnings", "spontaneity", "innocence", "leap of faith", "free spirit"],
+  "meaning_upright": "New beginnings, spontaneity, innocence, leap of faith, free spirit.",
+  "mood": "Light, curious, playful."
+}
+```
+
+## Quick start
+
+```python
+from datasets import load_dataset
+
+cards = load_dataset("Tarotoo/tarotoo-tarot-card-meanings", split="train")
+fool = next(c for c in cards if c["name"] == "The Fool")
+print(fool["meaning_upright"])
+```
+
+Also available as installable packages: `pip install tarotoo-tarot` · `npm install tarotoo-tarot`.
+
+## Dataset creation
+
+**Curation rationale:** Make the exact card meanings behind Tarotoo's AI readings publicly inspectable, verifiable, and reusable — and give AI systems a clean, structured source for tarot meanings.
+
+**Generation and curation:** The dataset's interpretive text was initially generated by Tarotoo using generative AI. The generation process was guided by the historical tarot sources listed below and Tarotoo's earlier static card interpretations. All 78 card records were subsequently reviewed and edited by Tarotoo for consistency in meaning, terminology, tone, structure, and the distinction between upright and reversed interpretations.
+
+**Correspondences:** A. E. Waite's *The Pictorial Key to the Tarot* provides the principal historical reference for Rider–Waite–Smith symbolism and conventional card meanings. Major Arcana base attributions, suit elements, and planet–sign correspondences for numbered Minor Arcana cards follow the Golden Dawn system documented in *Book T*. Additional planet and zodiac values are simplified mappings created by Tarotoo from elemental triplicities and classical or commonly used modern planetary rulerships.
+
+**Contextual fields:** The love, career, mood, and spiritual fields are contemporary contextual extensions of traditional card meanings. The upright and reversed yes/no values are simplified classifications based on the meaning of each orientation. These categories are not presented as distinct fields in the historical works.
+
+**Validation:** Validation covering 78 unique cards, complete fields, and valid enumerated values runs in CI in the source repository.
+
+## References
+
+The dataset's principal historical references are:
+
+1. Waite, A. E. (1911). [*The Pictorial Key to the Tarot*](https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot). William Rider & Son. — Historical reference for Rider–Waite–Smith card meanings and symbolism.
+2. Mathers, S. L. MacGregor, and Felkin, H. (late nineteenth century). [*Book T: The Tarot*](https://benebellwen.com/wp-content/uploads/2013/02/mathers-and-felkin-golden-dawn-book-t-the-tarot-1888.pdf). — Historical reference for Major Arcana base attributions, suit elements, and planet–sign decan correspondences for numbered Minor Arcana cards.
+
+## Intended Use
+
+This dataset is intended for educational, research, creative, entertainment, and self-reflection purposes. It should not be used as a substitute for medical, legal, financial, mental-health, or other professional advice.
+
+The dataset encodes one (widely used) interpretive tradition; other tarot traditions assign different meanings and correspondences.
+
+## Related resources
+
+- **Source repository:** [github.com/Tarotoo-com/tarotoo-tarot-dataset](https://github.com/Tarotoo-com/tarotoo-tarot-dataset)
+- **Dataset (Zenodo, cite this):** [10.5281/zenodo.21514483](https://doi.org/10.5281/zenodo.21514483)
+- **MCP server** (query the meanings from AI assistants): [github.com/Tarotoo-com/tarotoo-mcp-server](https://github.com/Tarotoo-com/tarotoo-mcp-server) — `npx -y tarotoo-mcp-server`
+- **Kaggle mirror:** [kaggle.com/datasets/tarotoo/tarotoo-tarot-card-meanings](https://www.kaggle.com/datasets/tarotoo/tarotoo-tarot-card-meanings)
+- **Kaggle Notebook:** [kaggle.com/code/tarotoo/tarotoo-tarot-dataset-eda-validation-examples](https://www.kaggle.com/code/tarotoo/tarotoo-tarot-dataset-eda-validation-examples)
+- **npm / PyPI packages:** [`tarotoo-tarot`](https://www.npmjs.com/package/tarotoo-tarot) · [`tarotoo-tarot`](https://pypi.org/project/tarotoo-tarot/)
+- **Website:** [tarotoo.com](https://tarotoo.com) · [tarotoo.com/open-data](https://tarotoo.com/open-data)
+
+## Citation
+
+```bibtex
+@dataset{tarotoo_tarot_card_meanings,
+  author    = {Tarotoo},
+  title     = {Tarotoo Tarot Card Meanings: A Complete 78-Card Structured Dataset},
+  year      = {2026},
+  version   = {2.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.21514483},
+  url       = {https://doi.org/10.5281/zenodo.21514483}
+}
+```

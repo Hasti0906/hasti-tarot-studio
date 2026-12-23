@@ -1,0 +1,30 @@
+{
+  "project": "tarot-studio",
+  "parent_workspace": "ai-drama-studio",
+  "dataset": {
+    "source": "https://www.kaggle.com/datasets/lsind18/tarot-json",
+    "metadata_json": "data/raw/tarot-images.json",
+    "reference_images_dir": "data/raw/cards",
+    "card_count": 78,
+    "reference_resolution": "350x600"
+  },
+  "deck": {
+    "name": "Hasti Tarot",
+    "name_fa": "تاروت هستی",
+    "creator": "Hasti Azarpour (هستی آذرپور)",
+    "core_motif": "Azar / Sacred Fire (آذر) woven through Pre-Islamic Iranian Symbolism",
+    "art_style": "Testing v1: Sasanian Gold-Foil & Illuminated Engraving (Lapis Lazuli, Nishapur Turquoise, Ember Crimson, Burnished Gold)",
+    "card_aspect_ratio": "2:3",
+    "card_back": "deck/frames/card_back_v1.png",
+    "border_frame": "deck/frames/card_frame.png",
+    "custom_cards_dir": "deck/cards"
+  },
+  "video_defaults": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "animation_style": "minimal-ken-burns-and-card-reveals",
+    "tts_engine": "gemini-3.8-flash-tts",
+    "tts_fallback": "kokoro-local"
+  }
+}

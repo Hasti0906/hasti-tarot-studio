@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>پیش‌نمایش فونت‌های فارسی — تاروت هستی</title>
+  <style>
+    :root {
+      --lapis-deep: #070e1d;
+      --lapis: #0d182b;
+      --lapis-card: #151f32;
+      --gold: #a57a36;
+      --gold-lt: #d6b67c;
+      --gold-hi: #f4d891;
+      --azar-orange: #d97a2b;
+      --turquoise: #467f81;
+      --ivory: #f4ecda;
+      --muted: #b6ab96;
+
+      --font-display: "B Titr", "Mikhak-FD Bold", "Vazirmatn RD ExtraBold", sans-serif;
+      --font-heading: "B Mehr", "B Tasnim", "Vazirmatn RD SemiBold", sans-serif;
+      --font-story: "Vazirmatn RD FD", "IRANSansWeb", "IRANSans", sans-serif;
+      --font-hand: "Dast Nevis", "Far.Khodkar", "B Kamran", sans-serif;
+      --font-ui: "Vazirmatn RD FD", "IRANSansWeb", "IRANSans", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: radial-gradient(circle at 50% 15%, #162440 0%, #070e1d 70%);
+      color: var(--ivory);
+      font-family: var(--font-ui);
+      line-height: 1.85;
+      min-height: 100vh;
+      padding: 20px 24px 48px;
+      letter-spacing: 0;
+    }
+
+    .wrap {
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    /* INTERACTIVE MIXER BAR */
+    .mixer {
+      background: linear-gradient(145deg, rgba(16, 28, 52, 0.96), rgba(9, 16, 30, 0.98));
+      border: 1px solid rgba(214, 182, 124, 0.42);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    .mixer-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .mixer-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      color: var(--gold-hi);
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(214, 182, 124, 0.42);
+      background: rgba(13, 24, 43, 0.85);
+      color: var(--gold-hi);
+      font-family: var(--font-ui);
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .btn:hover, .btn.active {
+      background: rgba(214, 182, 124, 0.22);
+      border-color: var(--gold-hi);
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #c99c4c, #b56528);
+      color: #0b1324;
+      font-weight: 700;
+      border-color: var(--gold-hi);
+    }
+    .btn-gold:hover {
+      background: linear-gradient(135deg, #dfb362, #c97330);
+    }
+
+    .mixer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 10px;
+    }
+    .ctrl {
+      background: rgba(8, 15, 29, 0.72);
+      border: 1px solid rgba(214, 182, 124, 0.24);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+    .ctrl label {
+      display: block;
+      font-size: 11.5px;
+      color: var(--gold-lt);
+      margin-bottom: 5px;
+    }
+    .ctrl select {
+      width: 100%;
+      background: #0d182b;
+      color: var(--ivory);
+      border: 1px solid rgba(214, 182, 124, 0.36);
+      border-radius: 6px;
+      padding: 5px 8px;
+      font-family: "Vazirmatn RD FD", "IRANSans", Tahoma, sans-serif;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    /* MOCK HASTI TAROT TOPBAR */
+    .mock-topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background: rgba(13, 24, 43, 0.94);
+      border: 1px solid rgba(214, 182, 124, 0.38);
+      border-radius: 10px;
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .brand-sigil {
+      font-size: 24px;
+      color: var(--gold-hi);
+      text-shadow: 0 0 12px rgba(217, 122, 43, 0.6);
+    }
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      color: var(--gold-hi);
+      line-height: 1.3;
+    }
+    .brand-sub {
+      font-family: var(--font-hand);
+      font-size: 15px;
+      color: var(--gold-lt);
+      line-height: 1.4;
+    }
+    .top-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(214, 182, 124, 0.35);
+      background: rgba(21, 31, 50, 0.85);
+      color: var(--ivory);
+      font-family: var(--font-ui);
+      font-size: 12.5px;
+    }
+    .audio-pill {
+      direction: ltr; /* Media controls stay LTR per Material/Apple RTL spec! */
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(214, 182, 124, 0.38);
+      background: rgba(8, 16, 32, 0.88);
+      font-family: var(--font-ui);
+      font-size: 12px;
+      color: var(--gold-lt);
+    }
+
+    /* TWO-COLUMN LIVE SANCTUARY PREVIEW */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+    @media (max-width: 900px) {
+      .preview-grid { grid-template-columns: 1fr; }
+    }
+
+    .panel-card {
+      background: linear-gradient(180deg, rgba(13, 24, 43, 0.96), rgba(9, 16, 30, 0.98));
+      border: 1px solid rgba(214, 182, 124, 0.36);
+      border-radius: 10px;
+      padding: 18px 20px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .eyebrow {
+      font-family: var(--font-heading);
+      font-size: 12px;
+      color: var(--gold-lt);
+      margin-bottom: 4px;
+    }
+    .big-title {
+      font-family: var(--font-display);
+      font-size: 24px;
+      color: var(--gold-hi);
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+    .sub-desc {
+      font-family: var(--font-ui);
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .quote-whisper {
+      font-family: var(--font-hand);
+      font-size: 18px;
+      color: var(--gold-hi);
+      margin-bottom: 14px;
+      line-height: 1.7;
+    }
+
+    .ai-box {
+      padding: 14px 16px;
+      border-radius: 9px;
+      background: linear-gradient(145deg, rgba(24, 38, 66, 0.9), rgba(14, 22, 42, 0.92));
+      border: 1px solid rgba(244, 216, 145, 0.45);
+      margin-bottom: 14px;
+    }
+    .ai-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .ai-badge {
+      font-family: var(--font-heading);
+      font-size: 13px;
+      color: var(--gold-hi);
+    }
+    .story-p {
+      font-family: var(--font-story);
+      font-size: 15px;
+      line-height: 1.95;
+      color: #f9efd4;
+      margin-bottom: 10px;
+    }
+    .story-p:last-child { margin-bottom: 0; }
+
+    /* Progress Bar (RTL fill!) + Scrubber (LTR!) */
+    .prog-box {
+      padding: 8px 10px;
+      border-radius: 7px;
+      background: rgba(6, 12, 26, 0.72);
+      border: 1px solid rgba(214, 182, 124, 0.28);
+      margin-bottom: 10px;
+    }
+    .prog-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--gold-hi);
+      margin-bottom: 6px;
+    }
+    .prog-track {
+      height: 7px;
+      border-radius: 999px;
+      background: #0d182b;
+      border: 1px solid rgba(214, 182, 124, 0.34);
+      overflow: hidden;
+    }
+    .prog-fill {
+      width: 72%;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(270deg, #8c481c 0%, #d97a2b 45%, #e8c475 88%, #fff1c2 100%);
+      box-shadow: 0 0 10px rgba(244, 216, 145, 0.65);
+    }
+    .scrubber-ltr {
+      direction: ltr;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 10px;
+      border-radius: 7px;
+      background: rgba(6, 12, 26, 0.68);
+      border: 1px solid rgba(214, 182, 124, 0.26);
+      margin-bottom: 12px;
+      font-size: 12px;
+      color: var(--gold-lt);
+    }
+    .scrubber-bar {
+      flex: 1;
+      height: 5px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #d97a2b 0%, #f0d494 38%, rgba(214, 182, 124, 0.2) 38%);
+    }
+
+    .el-bars {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .el-pill {
+      text-align: center;
+      padding: 6px;
+      border-radius: 6px;
+      background: rgba(8, 16, 32, 0.72);
+      border: 1px solid rgba(214, 182, 124, 0.24);
+      font-size: 12.5px;
+    }
+    .el-pill strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 16px;
+      color: var(--gold-hi);
+    }
+
+    .spread-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+    .spread-opt {
+      text-align: start;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: rgba(8, 16, 32, 0.74);
+      border: 1px solid rgba(214, 182, 124, 0.3);
+    }
+    .spread-opt.active {
+      border-color: var(--gold-hi);
+      background: rgba(214, 182, 124, 0.16);
+      box-shadow: 0 0 14px rgba(217, 122, 43, 0.22);
+    }
+    .spread-name {
+      font-family: var(--font-heading);
+      font-size: 14.5px;
+      color: var(--gold-hi);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3px;
+    }
+    .spread-count {
+      font-family: var(--font-ui);
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(70, 127, 129, 0.3);
+      color: #bce4e6;
+    }
+    .spread-tag {
+      font-family: var(--font-ui);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .pair-item {
+      padding: 9px 12px;
+      border-radius: 6px;
+      background: rgba(8, 16, 32, 0.65);
+      border-inline-start: 3px solid var(--azar-orange);
+      margin-bottom: 12px;
+      font-size: 13px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .primary-cta {
+      padding: 9px 24px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #c99c4c, #b56528);
+      border: 1px solid var(--gold-hi);
+      color: #0b1324;
+      font-family: var(--font-heading);
+      font-size: 15.5px;
+      font-weight: 700;
+      box-shadow: 0 6px 20px rgba(217, 122, 43, 0.38);
+    }
+
+    /* FULL SPECIMEN WALL OF HASTI'S INSTALLED FONTS */
+    .specimen-box {
+      background: rgba(13, 24, 43, 0.94);
+      border: 1px solid rgba(214, 182, 124, 0.36);
+      border-radius: 10px;
+      padding: 18px 22px;
+    }
+    .spec-row {
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      align-items: baseline;
+      gap: 14px;
+      padding: 11px 0;
+      border-bottom: 1px dashed rgba(214, 182, 124, 0.2);
+    }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-name {
+      direction: ltr;
+      text-align: left;
+      font-family: "Consolas", monospace;
+      font-size: 12px;
+      color: var(--gold-lt);
+    }
+    .spec-sample {
+      font-size: 19px;
+      color: var(--ivory);
+      line-height: 1.75;
+    }
+    .spec-tag {
+      font-family: var(--font-ui);
+      font-size: 11px;
+      color: #9ed4d6;
+      margin-inline-start: 8px;
+    }
+    .copy-toast {
+      font-size: 12px;
+      color: #a9e6c3;
+      margin-inline-start: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- INTERACTIVE FONT MIXER -->
+    <section class="mixer">
+      <div class="mixer-top">
+        <div class="mixer-title">✦ اتاقِ آزمونِ فونت‌های فارسی «تاروت هستی»</div>
+        <div class="preset-row">
+          <button class="btn active" data-preset="balanced">۱. پیشنهادی متعادل (B Titr + B Mehr + وزیرمتن + دست‌نویس)</button>
+          <button class="btn" data-preset="classic">۲. شاعرانه و کتابی (B Titr + B Koodak + B Mehr + خودکار)</button>
+          <button class="btn" data-preset="modern">۳. مدرن و مینیمال (میخک + وزیرمتن + کامران)</button>
+          <button class="btn btn-gold" id="btnCopy">کپی ترکیب انتخابی</button>
+          <span class="copy-toast" id="copyToast"></span>
+        </div>
+      </div>
+
+      <div class="mixer-grid">
+        <div class="ctrl">
+          <label for="selDisplay">۱. تیترهای باشکوه (نام اپ و کارت‌ها)</label>
+          <select id="selDisplay">
+            <option value='"B Titr", "Vazirmatn RD ExtraBold"' selected>B Titr (پیشنهادی)</option>
+            <option value='"Mikhak-FD Bold", "Vazirmatn RD ExtraBold"'>Mikhak-FD Bold</option>
+            <option value='"B Mehr", "Vazirmatn RD ExtraBold"'>B Mehr</option>
+            <option value='"B Koodak", "Vazirmatn RD ExtraBold"'>B Koodak</option>
+            <option value='"B Kourosh", "Vazirmatn RD ExtraBold"'>B Kourosh</option>
+            <option value='"B Ferdosi", "Vazirmatn RD ExtraBold"'>B Ferdosi</option>
+            <option value='"B Homa", "Vazirmatn RD ExtraBold"'>B Homa</option>
+            <option value='"IranNastaliq", "B Titr"'>IranNastaliq</option>
+            <option value='"Vazirmatn RD ExtraBold"'>Vazirmatn RD ExtraBold</option>
+          </select>
+        </div>
+
+        <div class="ctrl">
+          <label for="selHeading">۲. عناوین چیدمان‌ها، بخش‌ها و دکمهٔ اصلی</label>
+          <select id="selHeading">
+            <option value='"B Mehr", "Vazirmatn RD SemiBold"' selected>B Mehr (پیشنهادی)</option>
+            <option value='"B Koodak", "Vazirmatn RD SemiBold"'>B Koodak</option>
+            <option value='"B Titr", "Vazirmatn RD SemiBold"'>B Titr</option>
+            <option value='"B Kamran", "Vazirmatn RD SemiBold"'>B Kamran</option>
+            <option value='"Vazirmatn RD SemiBold", "IRANSans"'>Vazirmatn RD SemiBold</option>
+            <option value='"IRANSansWeb", "IRANSans"'>IRANSans</option>
+          </select>
+        </div>
+
+        <div class="ctrl">
+          <label for="selStory">۳. متن اصلی تفسیر فال (پاراگراف‌ها)</label>
+          <select id="selStory">
+            <option value='"Vazirmatn RD FD", "IRANSansWeb"' selected>Vazirmatn RD FD (فوق‌خوانا)</option>
+            <option value='"B Mehr", "Vazirmatn RD FD"'>B Mehr (گرم و کتابی)</option>
+            <option value='"IRANSansWeb", "IRANSans"'>IRANSans</option>
+            <option value='"B Koodak", "Vazirmatn RD FD"'>B Koodak</option>
+            <option value='"B Mitra", "Vazirmatn RD FD"'>B Mitra</option>
+            <option value='"B Roya", "Vazirmatn RD FD"'>B Roya</option>
+          </select>
+        </div>
+
+        <div class="ctrl">
+          <label for="selHand">۴. زمزمه‌ها، پرسش کاربر و یادداشت هنری</label>
+          <select id="selHand">
+            <option value='"Dast Nevis", "Far.Khodkar"' selected>Dast Nevis (پیشنهادی)</option>
+            <option value='"Far.Khodkar", "Dast Nevis"'>Far.Khodkar</option>
+            <option value='"pHalls Khodkar", "Dast Nevis"'>pHalls Khodkar</option>
+            <option value='"B Kamran", "Dast Nevis"'>B Kamran</option>
+            <option value='"IranNastaliq", "Dast Nevis"'>IranNastaliq</option>
+            <option value='"B Mehr", "Vazirmatn RD FD"'>B Mehr</option>
+          </select>
+        </div>
+
+        <div class="ctrl">
+          <label for="selUi">۵. دکمه‌ها، چیپ‌ها، منوها و جزئیات ریز</label>
+          <select id="selUi">
+            <option value='"Vazirmatn RD FD", "IRANSansWeb"' selected>Vazirmatn RD FD (ارقام فارسی)</option>
+            <option value='"IRANSansWeb", "IRANSans"'>IRANSans</option>
+            <option value='"B Koodak", "Vazirmatn RD FD"'>B Koodak</option>
+            <option value='"B Yekan", "Vazirmatn RD FD"'>B Yekan</option>
+            <option value='"B Mehr", "Vazirmatn RD FD"'>B Mehr</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOCK TOPBAR (RTL) -->
+    <header class="mock-topbar">
+      <div class="brand">
+        <span class="brand-sigil">✦</span>
+        <div>
+          <div class="brand-title">تاروت هستی</div>
+          <div class="brand-sub">ایرانِ پیش از اسلام · ویرایش آتشِ سپندِ آذر</div>
+        </div>
+      </div>
+      <div class="top-controls">
+        <span class="pill">↺ فال تازه</span>
+        <span class="pill">✋ دست ورق‌زن: روشن</span>
+        <span class="pill">📖 دفترچهٔ فال (۳)</span>
+        <span class="pill" style="border-color:var(--gold-hi);color:var(--gold-hi)">EN | فارسی</span>
+        <div class="audio-pill">
+          <span>❚❚</span>
+          <span>جاز آرام</span>
+          <span style="width:52px;height:4px;border-radius:99px;background:linear-gradient(90deg,#f0d494 45%,rgba(214,182,124,.25) 45%);display:inline-block"></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- LIVE TWO-COLUMN SANCTUARY PREVIEW -->
+    <div class="preview-grid">
+      <!-- PANEL 1: READING PANEL -->
+      <section class="panel-card">
+        <div class="eyebrow">چیدمان سه آتش سپند · خوانش عمومی · ۲۹ آذر ۱۴۰۵</div>
+        <h2 class="big-title">قدرت · دو جام · خورشید</h2>
+        <div class="quote-whisper">«این هفته به کدام نیروی درونی‌ام بیشتر اعتماد کنم؟»</div>
+
+        <div class="ai-box">
+          <div class="ai-head">
+            <span class="ai-badge">✦ تفسیر شخصی · ۱۰۰٪ آفلاین</span>
+            <span class="pill" style="font-size:11px;padding:2px 9px">↻ ترجمهٔ دوباره</span>
+          </div>
+
+          <div class="prog-box">
+            <div class="prog-head">
+              <span>در حال برگردانِ فال با <bdi dir="ltr">TranslateGemma-4B</bdi>…</span>
+              <span>۷۲٪ · ۱.۲ ثانیه</span>
+            </div>
+            <div class="prog-track"><div class="prog-fill"></div></div>
+          </div>
+
+          <div class="scrubber-ltr">
+            <span>❚❚</span>
+            <div class="scrubber-bar"></div>
+            <span>0:08 / 0:22</span>
+          </div>
+
+          <p class="story-p">
+            کارت <strong>دو جام</strong> در گذشتهٔ تو نشسته و یادآور پیوندی عمیق و دوطرفه است که بر پایهٔ اعتماد و دلی گشوده شکل گرفته. در حال حاضر، کارت <strong>قدرت</strong> تو را دعوت می‌کند که به جای زور و فشار، با شجاعتی آرام و صبری مهربان به استقبال احساساتت بروی.
+          </p>
+          <p class="story-p">
+            و پیشِ رویت، <strong>خورشید</strong> نوید گرما، روشنی و جانی تازه می‌دهد — بی‌هراس بگذار قلبت قدم در نور بگذارد.
+          </p>
+        </div>
+
+        <div class="eyebrow">توازن چهار عنصر</div>
+        <div class="el-bars">
+          <div class="el-pill"><strong>۲</strong><span>آتش</span></div>
+          <div class="el-pill"><strong>۱</strong><span>آب</span></div>
+          <div class="el-pill"><strong>۰</strong><span>باد</span></div>
+          <div class="el-pill"><strong>۰</strong><span>خاک</span></div>
+        </div>
+
+        <div class="pair-item">
+          <strong>قدرت</strong> (آتش) و <strong>خورشید</strong> (آتش) — <span style="color:var(--gold-hi)">هم‌افزاییِ پرقدرت</span><br />
+          <span style="color:var(--muted)">دو آتشِ سپند در کنار هم گرما، شجاعت و وضوحِ تصمیم را دوچندان می‌کنند.</span>
+        </div>
+      </section>
+
+      <!-- PANEL 2: SETUP & CARD INSPECTOR SAMPLE -->
+      <section class="panel-card">
+        <div class="eyebrow">ورود به تالارِ شمع‌افروخته</div>
+        <h2 class="big-title">آغازِ یک فالِ تاروت هستی</h2>
+        <p class="sub-desc">
+          نیتِ آرامی در دل نگه دار، چیدمانت را برگزین و با شهود از میان ۷۸ کارتِ ایرانیِ خودت بردار.
+        </p>
+
+        <div class="eyebrow" style="margin-bottom:8px">انتخاب چیدمان</div>
+        <div class="spread-grid">
+          <div class="spread-opt active">
+            <div class="spread-name">
+              <span>سه آتش سپند</span>
+              <span class="spread-count">۳ کارت</span>
+            </div>
+            <div class="spread-tag">آذر فرنبغ (گذشته)، گشنسب (حال)، برزین‌مهر (آینده)</div>
+          </div>
+          <div class="spread-opt">
+            <div class="spread-name">
+              <span>کارتِ امروز</span>
+              <span class="spread-count">۱ کارت</span>
+            </div>
+            <div class="spread-tag">یک پیامِ روشن و سریع برای آغاز روز</div>
+          </div>
+          <div class="spread-opt">
+            <div class="spread-name">
+              <span>چهارراهِ انتخاب</span>
+              <span class="spread-count">۵ کارت</span>
+            </div>
+            <div class="spread-tag">سنجشِ مسیرها، موانع پنهان و نتیجهٔ روشن</div>
+          </div>
+          <div class="spread-opt">
+            <div class="spread-name">
+              <span>آینهٔ پیوند و مهر</span>
+              <span class="spread-count">۵ کارت</span>
+            </div>
+            <div class="spread-tag">نگاهی ژرف به دل‌ها، نیازها و آیندهٔ رابطه</div>
+          </div>
+        </div>
+
+        <div class="ai-box" style="margin-bottom:14px">
+          <div class="eyebrow">پرسشِ تأمل برای کارت «قدرت»</div>
+          <div class="quote-whisper" style="margin-bottom:0">
+            «در کجای زندگی‌ام مهربانی و خویشتن‌داری از زور و شتاب کارسازتر است؟»
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <span class="primary-cta">✦ بُر زدن و آغازِ فال</span>
+          <span class="pill" style="color:var(--gold-hi)">مشاهدهٔ تفسیر ←</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- SIDE-BY-SIDE SPECIMEN GALLERY OF EVERY INSTALLED FAVORITE FONT -->
+    <section class="specimen-box">
+      <div class="eyebrow">مقایسهٔ مستقیمِ تمام فونت‌های نصب‌شده روی سیستمِ خودت (با یک جملهٔ یکسان)</div>
+      <h2 class="big-title" style="font-size:20px;margin-bottom:10px">نمونه‌نگارِ فونت‌های محبوبِ هستی</h2>
+      <div id="specimenWall"></div>
+    </section>
+  </div>
+
+  <script>
+    const root = document.documentElement;
+    const selDisplay = document.getElementById("selDisplay");
+    const selHeading = document.getElementById("selHeading");
+    const selStory = document.getElementById("selStory");
+    const selHand = document.getElementById("selHand");
+    const selUi = document.getElementById("selUi");
+
+    function applyFonts() {
+      root.style.setProperty("--font-display", selDisplay.value);
+      root.style.setProperty("--font-heading", selHeading.value);
+      root.style.setProperty("--font-story", selStory.value);
+      root.style.setProperty("--font-hand", selHand.value);
+      root.style.setProperty("--font-ui", selUi.value);
+    }
+
+    [selDisplay, selHeading, selStory, selHand, selUi].forEach((s) =>
+      s.addEventListener("change", () => {
+        document.querySelectorAll("[data-preset]").forEach((b) => b.classList.remove("active"));
+        applyFonts();
+      })
+    );
+
+    const PRESETS = {
+      balanced: {
+        display: '"B Titr", "Vazirmatn RD ExtraBold"',
+        heading: '"B Mehr", "Vazirmatn RD SemiBold"',
+        story: '"Vazirmatn RD FD", "IRANSansWeb"',
+        hand: '"Dast Nevis", "Far.Khodkar"',
+        ui: '"Vazirmatn RD FD", "IRANSansWeb"',
+      },
+      classic: {
+        display: '"B Titr", "Vazirmatn RD ExtraBold"',
+        heading: '"B Koodak", "Vazirmatn RD SemiBold"',
+        story: '"B Mehr", "Vazirmatn RD FD"',
+        hand: '"Far.Khodkar", "Dast Nevis"',
+        ui: '"IRANSansWeb", "IRANSans"',
+      },
+      modern: {
+        display: '"Mikhak-FD Bold", "Vazirmatn RD ExtraBold"',
+        heading: '"Vazirmatn RD SemiBold", "IRANSans"',
+        story: '"Vazirmatn RD FD", "IRANSansWeb"',
+        hand: '"B Kamran", "Dast Nevis"',
+        ui: '"Vazirmatn RD FD", "IRANSansWeb"',
+      },
+    };
+
+    document.querySelectorAll("[data-preset]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = PRESETS[btn.dataset.preset];
+        if (!p) return;
+        selDisplay.value = p.display;
+        selHeading.value = p.heading;
+        selStory.value = p.story;
+        selHand.value = p.hand;
+        selUi.value = p.ui;
+        document.querySelectorAll("[data-preset]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        applyFonts();
+      });
+    });
+
+    document.getElementById("btnCopy").addEventListener("click", async () => {
+      const summary = [
+        `Display: ${selDisplay.options[selDisplay.selectedIndex].text}`,
+        `Heading: ${selHeading.options[selHeading.selectedIndex].text}`,
+        `Story: ${selStory.options[selStory.selectedIndex].text}`,
+        `Handwritten: ${selHand.options[selHand.selectedIndex].text}`,
+        `UI: ${selUi.options[selUi.selectedIndex].text}`,
+      ].join(" | ");
+      try {
+        await navigator.clipboard.writeText(summary);
+      } catch (_) {}
+      const toast = document.getElementById("copyToast");
+      toast.textContent = "✓ کپی شد: " + summary;
+      setTimeout(() => (toast.textContent = ""), 5000);
+    });
+
+    const SPECIMENS = [
+      ["B Titr", "تیترهای باشکوه", "تاروت هستی · آتشِ سپندِ آذر — کارت قدرت، دو جام و خورشید (۱۲۳۴۵۶۷۸۹۰)"],
+      ["B Mehr", "عناوین گرم / متن کتابی", "کارت قدرت تو را دعوت می‌کند با شجاعتی آرام به استقبال احساساتت بروی. (۱۲۳۴۵۶۷۸۹۰)"],
+      ["B Koodak", "برچسب و دکمه‌های دنج", "سه آتش سپند · کارت ۱ از ۳ — بُر زدن و آغاز فالِ تاروت هستی (۱۲۳۴۵۶۷۸۹۰)"],
+      ["Dast Nevis", "دست‌نویسِ هنری", "«این هفته به کدام نیروی درونی‌ام بیشتر اعتماد کنم؟» — شمعِ آذر روشن است"],
+      ["Far.Khodkar", "خودکاریِ لطیف", "«این هفته به کدام نیروی درونی‌ام بیشتر اعتماد کنم؟» — شمعِ آذر روشن است"],
+      ["pHalls Khodkar", "خودکاریِ دوم", "«این هفته به کدام نیروی درونی‌ام بیشتر اعتماد کنم؟» — شمعِ آذر روشن است"],
+      ["B Kamran", "تحریری و خوش‌خوان", "«در کجای زندگی‌ام مهربانی و خویشتن‌داری از زور و شتاب کارسازتر است؟»"],
+      ["Vazirmatn RD FD", "متن بدنه و UI استاندارد", "کارت دو جام در گذشتهٔ تو نشسته و یادآور پیوندی عمیق بر پایهٔ اعتماد است. (۱۲۳۴۵۶۷۸۹۰)"],
+      ["IRANSansWeb", "متن و پل نمادین", "کارت دو جام در گذشتهٔ تو نشسته و یادآور پیوندی عمیق بر پایهٔ اعتماد است. (۱۲۳۴۵۶۷۸۹۰)"],
+      ["Mikhak-FD Bold", "تیترِ مدرن ایرانی", "تاروت هستی · تالارِ شمع‌افروخته — چیدمانِ سه آتش سپند (۱۲۳۴۵۶۷۸۹۰)"],
+      ["B Kourosh", "تزیینیِ هخامنشی", "تاروت هستی · ویرایش آتشِ سپندِ آذر — سیمرغ و تخت جمشید"],
+      ["B Ferdosi", "حماسیِ شاهنامه", "تاروت هستی · ویرایش آتشِ سپندِ آذر — سیمرغ و تخت جمشید"],
+      ["IranNastaliq", "نستعلیقِ خوشنویسی", "تاروت هستی — آتشِ سپندِ آذر، مهر و روشنایی"],
+    ];
+
+    const wall = document.getElementById("specimenWall");
+    wall.innerHTML = SPECIMENS.map(
+      ([fam, role, text]) => `
+      <div class="spec-row">
+        <div class="spec-name">${fam}</div>
+        <div class="spec-sample" style="font-family: '${fam}', 'Vazirmatn RD FD', sans-serif">
+          ${text} <span class="spec-tag">(${role})</span>
+        </div>
+      </div>`
+    ).join("");
+
+    applyFonts();
+  </script>
+</body>
+</html>

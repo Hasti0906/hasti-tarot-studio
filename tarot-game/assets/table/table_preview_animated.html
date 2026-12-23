@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Hasti Tarot — Animated Mystical Table &amp; Music Preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%;
+    background: #070B14;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Adobe Garamond Pro", Georgia, serif;
+    color: #F4E6C3;
+  }
+
+  .stage {
+    position: relative;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    background: url("tarot_table_mystical_v2.jpg") center / cover no-repeat;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.85);
+    overflow: hidden;
+  }
+
+  /* Soft atmospheric candlelight vignette breathing gently */
+  .vignette {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(13, 24, 43, 0.04) 45%, rgba(5, 8, 16, 0.42) 100%);
+    pointer-events: none;
+  }
+
+  /* Living flickering candle glow halos locked to exact flame coordinates */
+  .candle-glow {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    pointer-events: none;
+    mix-blend-mode: screen;
+    background: radial-gradient(
+      circle,
+      rgba(255, 224, 150, 0.52) 0%,
+      rgba(235, 148, 52, 0.26) 28%,
+      rgba(195, 88, 25, 0.09) 58%,
+      rgba(0, 0, 0, 0) 76%
+    );
+  }
+  .candle-core {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 1.4%;
+    height: 2.5%;
+    border-radius: 50%;
+    pointer-events: none;
+    mix-blend-mode: screen;
+    background: radial-gradient(circle, rgba(255, 252, 225, 0.92) 0%, rgba(255, 196, 90, 0.4) 55%, transparent 100%);
+  }
+
+  .c1-glow { left: 15.25%; top: 13.23%; width: 26%; height: 46%; animation: flickerA 3.7s infinite ease-in-out; }
+  .c1-core { left: 15.25%; top: 13.23%; animation: coreA 2.1s infinite ease-in-out; }
+
+  .c2-glow { left: 10.04%; top: 24.21%; width: 24%; height: 42%; animation: flickerB 4.3s infinite ease-in-out; }
+  .c2-core { left: 10.04%; top: 24.21%; animation: coreB 2.6s infinite ease-in-out; }
+
+  .c3-glow { left: 86.38%; top: 80.42%; width: 28%; height: 50%; animation: flickerC 3.9s infinite ease-in-out; }
+  .c3-core { left: 86.38%; top: 80.42%; animation: coreC 2.4s infinite ease-in-out; }
+
+  @keyframes flickerA {
+    0%, 100% { opacity: 0.78; transform: translate(-50%, -50%) scale(1.00); }
+    22% { opacity: 0.94; transform: translate(-49.5%, -50.4%) scale(1.06); }
+    48% { opacity: 0.72; transform: translate(-50.5%, -49.6%) scale(0.96); }
+    74% { opacity: 0.89; transform: translate(-49.8%, -50.2%) scale(1.04); }
+  }
+  @keyframes flickerB {
+    0%, 100% { opacity: 0.84; transform: translate(-50%, -50%) scale(1.02); }
+    31% { opacity: 0.70; transform: translate(-50.4%, -49.5%) scale(0.95); }
+    63% { opacity: 0.95; transform: translate(-49.6%, -50.5%) scale(1.07); }
+  }
+  @keyframes flickerC {
+    0%, 100% { opacity: 0.80; transform: translate(-50%, -50%) scale(1.00); }
+    27% { opacity: 0.96; transform: translate(-50.4%, -50.3%) scale(1.08); }
+    58% { opacity: 0.74; transform: translate(-49.7%, -49.7%) scale(0.96); }
+    82% { opacity: 0.88; transform: translate(-50.2%, -50.1%) scale(1.03); }
+  }
+  @keyframes coreA {
+    0%, 100% { opacity: 0.65; transform: translate(-50%, -50%) scale(1.0); }
+    50% { opacity: 0.95; transform: translate(-49%, -52%) scale(1.18); }
+  }
+  @keyframes coreB {
+    0%, 100% { opacity: 0.80; transform: translate(-50%, -50%) scale(1.05); }
+    45% { opacity: 0.55; transform: translate(-51%, -48%) scale(0.92); }
+  }
+  @keyframes coreC {
+    0%, 100% { opacity: 0.70; transform: translate(-50%, -50%) scale(1.0); }
+    55% { opacity: 0.96; transform: translate(-51%, -52%) scale(1.15); }
+  }
+
+  /* Subtle drifting incense smoke from top-right bronze burner */
+  .smoke {
+    position: absolute;
+    left: 87.2%;
+    top: 17.5%;
+    width: 6%;
+    height: 18%;
+    pointer-events: none;
+    background: radial-gradient(ellipse at 50% 80%, rgba(220, 224, 235, 0.18), rgba(210, 215, 230, 0.06) 45%, transparent 72%);
+    filter: blur(8px);
+    transform-origin: bottom center;
+    animation: smokeDrift 7.5s infinite ease-in-out;
+  }
+  .smoke.s2 {
+    animation-delay: -3.7s;
+    animation-duration: 9.2s;
+    opacity: 0.7;
+  }
+  @keyframes smokeDrift {
+    0%   { opacity: 0; transform: translate(-45%, 0%) scale(0.7, 0.6) rotate(-6deg); }
+    25%  { opacity: 0.65; transform: translate(-38%, -35%) scale(1.0, 1.1) rotate(5deg); }
+    65%  { opacity: 0.45; transform: translate(-52%, -85%) scale(1.35, 1.5) rotate(-8deg); }
+    100% { opacity: 0; transform: translate(-35%, -135%) scale(1.6, 1.8) rotate(10deg); }
+  }
+
+  /* Draggable personal Yin talisman necklace (tucked naturally UNDERNEATH the ruby pomegranate!) */
+  .talisman {
+    position: absolute;
+    left: 16.8%;
+    top: 80.5%;
+    height: 22%;
+    transform: translate(-50%, -50%) rotate(-52deg);
+    filter: brightness(0.97) drop-shadow(5px 7px 7px rgba(0, 0, 0, 0.72));
+    cursor: grab;
+    user-select: none;
+    -webkit-user-drag: none;
+    transition: filter 0.25s ease;
+    z-index: 4;
+  }
+  .talisman:hover {
+    filter: brightness(1.04) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 12px rgba(214, 182, 124, 0.28));
+  }
+  .talisman.dragging { cursor: grabbing; }
+
+  /* Ruby pomegranate top layer so the silver chain rests realistically UNDERNEATH it */
+  .pomegranate-top {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    filter: drop-shadow(4px 5px 6px rgba(0, 0, 0, 0.55));
+    z-index: 6;
+  }
+
+  /* Minimal floating music bar at bottom center */
+  .hud {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    background: rgba(13, 20, 34, 0.78);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(214, 182, 124, 0.35);
+    border-radius: 999px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .hud button, .hud select {
+    background: rgba(214, 182, 124, 0.14);
+    color: #F4E6C3;
+    border: 1px solid rgba(214, 182, 124, 0.4);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-family: inherit;
+    font-size: 12.5px;
+    cursor: pointer;
+  }
+  .hud button:hover { background: rgba(217, 122, 43, 0.32); }
+  .hud select option { background: #101A2D; color: #F4E6C3; }
+  .hud input[type="range"] { width: 78px; accent-color: #D6B67C; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="vignette"></div>
+    <div class="candle-glow c1-glow"></div>
+    <div class="candle-core c1-core"></div>
+    <div class="candle-glow c2-glow"></div>
+    <div class="candle-core c2-core"></div>
+    <div class="candle-glow c3-glow"></div>
+    <div class="candle-core c3-core"></div>
+    <div class="smoke"></div>
+    <div class="smoke s2"></div>
+
+    <img id="talisman" class="talisman" src="personal_yin_pendant_v1.png" alt="Hasti Personal Yin Pendant" title="Drag me anywhere on the table! Scroll wheel to rotate." />
+    <img class="pomegranate-top" src="pomegranate_overlay.png" alt="" aria-hidden="true" />
+
+    <div class="hud">
+      <span>🕯️ Hasti Tarot Table</span>
+      <select id="trackSel">
+        <option value="../audio/cozy_calm_jazz_60min.mp3">Cozy Calm Jazz (60 min)</option>
+        <option value="../audio/persian_ney_meditation_22min.mp3">Persian Ney Meditation (22 min)</option>
+      </select>
+      <button id="playBtn">▶ Play Music</button>
+      <input id="vol" type="range" min="0" max="1" step="0.02" value="0.35" title="Volume" />
+    </div>
+  </div>
+
+  <audio id="bgm" loop preload="metadata">
+    <source src="../audio/cozy_calm_jazz_60min.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script>
+    const bgm = document.getElementById("bgm");
+    const playBtn = document.getElementById("playBtn");
+    const trackSel = document.getElementById("trackSel");
+    const vol = document.getElementById("vol");
+    bgm.volume = parseFloat(vol.value);
+
+    playBtn.addEventListener("click", async () => {
+      if (bgm.paused) {
+        await bgm.play();
+        playBtn.textContent = "❚❚ Pause";
+      } else {
+        bgm.pause();
+        playBtn.textContent = "▶ Play Music";
+      }
+    });
+
+    trackSel.addEventListener("change", async () => {
+      const wasPlaying = !bgm.paused;
+      bgm.src = trackSel.value;
+      bgm.load();
+      if (wasPlaying) {
+        await bgm.play();
+        playBtn.textContent = "❚❚ Pause";
+      }
+    });
+
+    vol.addEventListener("input", () => {
+      bgm.volume = parseFloat(vol.value);
+    });
+
+    // Make Hasti's personal Yin pendant smoothly draggable & rotatable on the table!
+    const stage = document.querySelector(".stage");
+    const tal = document.getElementById("talisman");
+    let dragging = false, angle = -52;
+    tal.addEventListener("pointerdown", (e) => {
+      dragging = true;
+      tal.classList.add("dragging");
+      tal.setPointerCapture(e.pointerId);
+    });
+    window.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      const r = stage.getBoundingClientRect();
+      const x = Math.max(4, Math.min(96, ((e.clientX - r.left) / r.width) * 100));
+      const y = Math.max(6, Math.min(94, ((e.clientY - r.top) / r.height) * 100));
+      tal.style.left = x.toFixed(2) + "%";
+      tal.style.top = y.toFixed(2) + "%";
+    });
+    window.addEventListener("pointerup", () => {
+      dragging = false;
+      tal.classList.remove("dragging");
+    });
+    tal.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      angle += e.deltaY > 0 ? 5 : -5;
+      tal.style.transform = `translate(-50%, -50%) rotate(${angle}deg)`;
+    }, { passive: false });
+  </script>
+</body>
+</html>

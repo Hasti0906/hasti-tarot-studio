@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0.0",
+  "elements": {
+    "Fire": { "fa": "آتش (آذر)", "suit": "wands", "color": "#D94E28" },
+    "Water": { "fa": "آب (آناهیتا)", "suit": "cups", "color": "#467F81" },
+    "Air": { "fa": "هوا (مهر و خرد)", "suit": "swords", "color": "#8EA8C3" },
+    "Earth": { "fa": "خاک (سپندارمذ)", "suit": "pentacles", "color": "#B28E54" }
+  },
+  "pair_dignities": {
+    "Fire+Fire": {
+      "relation": "reinforcing",
+      "label_en": "Blazing Synergy",
+      "label_fa": "هم‌افزاییِ آذرین",
+      "summary_en": "Double Fire magnifies willpower, passion, and swift momentum — channel this bright flame purposefully so it inspires rather than burns out.",
+      "summary_fa": "هم‌نشینی دو عنصر آتش، شوق، اراده و شتاب را دوچندان می‌کند؛ این شعله‌ی پرانرژی را آگاهانه هدایت کن تا روشنایی ببخشد و به خستگی نرسد."
+    },
+    "Water+Water": {
+      "relation": "reinforcing",
+      "label_en": "Deep Emotional Current",
+      "label_fa": "جریانِ ژرفِ احساس و شهود",
+      "summary_en": "Double Water deepens empathy, dreams, and heart-centered intuition — honor your feelings while keeping gentle boundaries.",
+      "summary_fa": "هم‌نشینی دو عنصر آب، حسِ درونی، همدلی و عمقِ عاطفی را پررنگ می‌کند؛ به ندای دل گوش بده و هم‌زمان مرزهای آرامِ خودت را نگه دار."
+    },
+    "Air+Air": {
+      "relation": "reinforcing",
+      "label_en": "Razor Clarity",
+      "label_fa": "شفافیتِ تیزِ اندیشه",
+      "summary_en": "Double Air sharpens insight, honesty, and strategy — watch that crisp analysis doesn't tip into overthinking.",
+      "summary_fa": "هم‌نشینی دو عنصر هوا، هوشمندی، صراحت و دیدِ تحلیلی را تقویت می‌کند؛ مراقب باش شفافیتِ ذهن به نشخوارِ فکری تبدیل نشود."
+    },
+    "Earth+Earth": {
+      "relation": "reinforcing",
+      "label_en": "Enduring Foundation",
+      "label_fa": "بنیانِ استوار و ماندگار",
+      "summary_en": "Double Earth anchors patience, craftsmanship, and tangible security — steady steps here build something that truly lasts.",
+      "summary_fa": "هم‌نشینی دو عنصر خاک، صبر، پشتکار و ثباتِ ملموس می‌آفریند؛ قدم‌های آرام و پیوسته اینجا دستاوردی ماندگار می‌سازند."
+    },
+    "Air+Fire": {
+      "relation": "friendly",
+      "label_en": "Wind Feeding the Flame",
+      "label_fa": "نسیمی که آذر را شعله‌ور می‌کند",
+      "summary_en": "Air fans Fire into brilliance: clear ideas, words, and vision directly fuel bold creative action.",
+      "summary_fa": "هوا آتش را زنده و پرنور می‌کند: اندیشه‌های روشن و گفت‌وگوی شفاف مستقیماً به اقدامِ شجاعانه جان می‌دهند."
+    },
+    "Earth+Water": {
+      "relation": "friendly",
+      "label_en": "Water Nourishing the Garden",
+      "label_fa": "آبی که باغِ خاک را بارور می‌کند",
+      "summary_en": "Water softens and enriches Earth: heartfelt care supports real-world stability, and practical grounding gives emotions a safe home.",
+      "summary_fa": "آب به خاک جان و باروری می‌بخشد: مهربانی و احساسِ صادقانه پشتوانه‌ی ثباتِ عملی است و آرامشِ زمینی به دل پناه می‌دهد."
+    },
+    "Fire+Water": {
+      "relation": "challenging",
+      "label_en": "Steam & Alchemical Tension",
+      "label_fa": "برخوردِ آتش و آب (تنشِ دگرگون‌ساز)",
+      "summary_en": "Fire and Water pull in opposite directions — impulsive drive meets tender vulnerability. Pause to let the steam clear so passion respects the heart.",
+      "summary_fa": "آتش و آب دو جهتِ متفاوت می‌کشند: شتابِ اراده در برابرِ لطافتِ احساس. اندکی مکث کن تا بخارِ تنش بنشیند و شوق با مهربانی همراه شود."
+    },
+    "Air+Earth": {
+      "relation": "challenging",
+      "label_en": "Idea Seeking Form",
+      "label_fa": "اندیشه‌ای در جست‌وجوی شکلِ عملی",
+      "summary_en": "Air moves swiftly while Earth prefers slow certainty — bridge abstract plans with one small, concrete step today.",
+      "summary_fa": "هوا شتابان است و خاک آرام و محتاط؛ برای عبور از این اصطکاک، ایده‌های ذهنی را به یک قدمِ کوچک و واقعی تبدیل کن."
+    },
+    "Earth+Fire": {
+      "relation": "neutral",
+      "label_en": "Kiln & Tempered Effort",
+      "label_fa": "کوره و پختِ اراده در عمل",
+      "summary_en": "Fire wants speed while Earth asks for endurance — tempered patiently, ambition turns raw clay into lasting gold.",
+      "summary_fa": "آتش دنبال سرعت است و خاک خواهانِ دوام؛ اگر شتاب را مهار کنی، همین گرما کارِ عملی تو را پخته و ماندگار می‌کند."
+    },
+    "Air+Water": {
+      "relation": "neutral",
+      "label_en": "Head Meeting Heart",
+      "label_fa": "گفت‌وگوی عقل و دل",
+      "summary_en": "Logic and emotion look at the same scene through different lenses — name your feelings calmly so mind and heart become allies.",
+      "summary_fa": "منطق و احساس از دو دریچه‌ی متفاوت نگاه می‌کنند؛ اگر احساساتت را با کلماتِ آرام بیان کنی، ذهن و دل هم‌پیمان می‌شوند."
+    }
+  },
+  "suit_dominance": {
+    "major": {
+      "en": "Strong Major Arcana presence: this reading touches a meaningful life chapter, deeper growth, or turning point beyond everyday routine.",
+      "fa": "حضورِ پررنگِ آرکانای بزرگ: این فال به فصلِ مهمی از زندگی، رشدِ عمیق یا نقطه‌ی عطفی فراتر از روزمرگی اشاره دارد."
+    },
+    "wands": {
+      "en": "Wands (Fire) lead this spread: passion, initiative, creative spark, and decisive momentum are front and center.",
+      "fa": "عصاها (عنصر آتش) نبضِ این چیدمان را در دست دارند: شوق، ابتکار، خلاقیت و حرکتِ مصمم در کانونِ توجه است."
+    },
+    "cups": {
+      "en": "Cups (Water) lead this spread: matters of the heart, intuition, emotional truth, and human connection guide the story.",
+      "fa": "جام‌ها (عنصر آب) رنگِ غالبِ این فال هستند: مسائلِ دل، شهود، پیوندهای عاطفی و صمیمیت محورِ داستانند."
+    },
+    "swords": {
+      "en": "Swords (Air) lead this spread: clear thinking, honest communication, boundaries, and cutting through doubt take priority.",
+      "fa": "شمشیرها (عنصر هوا) نقشِ اصلی را دارند: شفافیتِ اندیشه، گفت‌وگوی صادقانه، مرزبندی و بریدنِ تردیدها اولویت دارد."
+    },
+    "pentacles": {
+      "en": "Pentacles (Earth) lead this spread: practical security, work, craft, health, and tangible long-term building are highlighted.",
+      "fa": "سکه‌ها (عنصر خاک) سنگینیِ اصلیِ فال را دارند: امنیتِ ملموس، کار، مهارت، تندرستی و ساختنِ آینده‌ای پایدار پررنگ است."
+    }
+  },
+  "missing_element": {
+    "Fire": {
+      "en": "Missing Fire: inspiration or initiative may feel quiet — invite one small spark of bold action.",
+      "fa": "غیبتِ عنصر آتش: شاید شوقِ آغاز یا جسارتِ حرکت کمی خاموش باشد؛ یک جرقه‌ی کوچکِ اقدام بیافروز."
+    },
+    "Water": {
+      "en": "Missing Water: emotions may be kept at arm's length — check in tenderly with how you truly feel.",
+      "fa": "غیبتِ عنصر آب: شاید احساسات کمی کنار گذاشته شده‌اند؛ لحظه‌ای با مهربانی از دلِ خودت حالش را بپرس."
+    },
+    "Air": {
+      "en": "Missing Air: stepping back for a calm, objective perspective or clear conversation will bring relief.",
+      "fa": "غیبتِ عنصر هوا: کمی فاصله گرفتن برای نگاهِ بی‌طرفانه یا یک گفت‌وگوی شفاف، گره را بازتر می‌کند."
+    },
+    "Earth": {
+      "en": "Missing Earth: lots of energy is moving in mind or heart — anchor it with practical grounding and simple routine.",
+      "fa": "غیبتِ عنصر خاک: انرژی زیادی در ذهن یا احساس در جریان است؛ آن را با یک کارِ ساده و واقعی به زمین متصل کن."
+    }
+  },
+  "repeating_numbers": {
+    "1": { "en": "Multiple Aces: powerful doorway of fresh beginnings across more than one area of life.", "fa": "تکرارِ آس‌ها: دروازه‌ای نیرومند از آغازهای تازه در بیش از یک بُعدِ زندگی گشوده شده است." },
+    "2": { "en": "Multiple Twos: partnership, duality, and a meaningful choice seeking balance.", "fa": "تکرارِ دوها: پیوند، دوگانگی و انتخابی مهم که در پیِ تعادل است." },
+    "3": { "en": "Multiple Threes: collaboration, creative growth, and early blossoms taking shape.", "fa": "تکرارِ سه‌ها: همراهی، رشدِ خلاقانه و نخستین جوانه‌های نتیجه." },
+    "4": { "en": "Multiple Fours: strong call for structure, rest, and steady boundaries (watch against feeling boxed in).", "fa": "تکرارِ چهارها: دعوت به نظم، استراحت و پایه‌های محکم (با هوشیاری نسبت به سکون)." },
+    "5": { "en": "Multiple Fives: a dynamic turning point or stretch of friction clearing the way for growth.", "fa": "تکرارِ پنج‌ها: نقطه‌ی تغییر و اصطکاکِ پویا که راه را برای رشدِ تازه باز می‌کند." },
+    "6": { "en": "Multiple Sixes: harmony returning, generosity, healing transitions, and mutual support.", "fa": "تکرارِ شش‌ها: بازگشتِ هماهنگی، بخشندگی، گذارِ التیام‌بخش و پشتیبانی." },
+    "7": { "en": "Multiple Sevens: inner reflection, testing conviction, and choosing strategy over rush.", "fa": "تکرارِ هفت‌ها: درنگِ درونی، آزمونِ باور و ترجیحِ هوشمندی بر شتاب." },
+    "8": { "en": "Multiple Eights: focused mastery, swift movement, and breaking free of old limits.", "fa": "تکرارِ هشت‌ها: تمرکزِ استادانه، شتابِ سازنده و عبور از محدودیت‌های کهنه." },
+    "9": { "en": "Multiple Nines: nearing fulfillment, personal resilience, and harvesting hard-won wisdom.", "fa": "تکرارِ نُه‌ها: نزدیکی به کمال، تاب‌آوریِ فردی و چیدنِ میوه‌ی تجربه." },
+    "10": { "en": "Multiple Tens: a major cycle completing — honor the finish line and release what is done.", "fa": "تکرارِ ده‌ها: پایانِ یک چرخه‌ی بزرگ؛ به خطِ پایان احترام بگذار و فصلِ تمام‌شده را رها کن." },
+    "court": { "en": "Multiple Court Cards: real people, social dynamics, or distinct sides of your own personality play a key role.", "fa": "تکرارِ کارت‌های دربار: افرادِ واقعی، روابطِ پیرامون یا وجوهِ گوناگونِ شخصیتِ خودت نقشِ کلیدی دارند." }
+  }
+}

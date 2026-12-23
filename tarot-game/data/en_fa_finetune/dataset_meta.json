@@ -1,0 +1,8 @@
+{
+  "total": 400,
+  "train": 360,
+  "val": 40,
+  "cards_covered": 78,
+  "tone": "صمیمیِ ادبی (Warm Literary 'تو' · Phase 4 Persian TTS Ready)",
+  "qa_passed": true
+}

@@ -1,0 +1,39 @@
+{
+  "reading_text": "The Farnbag card indicates that you are in a period of harmony and harmony, and that you have the ability to create the life you desire. The Gushnasp card encourages you to use your inner strength and courage to overcome any obstacles that come your way. Finally, the Sun card indicates a new beginning, and you should trust in yourself and your intuition to make the right decisions.",
+  "reading_words": 68,
+  "flan_t5_cpu": {
+    "cold_total_sec": 18.83,
+    "warm_sec": 6.73,
+    "boot_est_sec": 12.1
+  },
+  "iris_1_0_cpu": {
+    "boot_sec": 0.55,
+    "cold_total_sec": 1.38,
+    "warm_sec": 1.06,
+    "sample_fa": "کارت Farnbag نشان می‌دهد که شما در یک دوره هماهنگی و هماهنگی هستید و این توانایی را دارید که زندگی دلخواه خود را ایجاد کنید. کارت Gushnasp شما را تشویق می‌کند تا از قدرت و شجاعت درونی خود برای غلبه بر موانعی که بر سر راه شما قرار می‌گیرد، استفاده کنید. در نهایت، کارت خورشید نشان دهنده یک شروع جدید است و شما باید به خود و شهود خود اعتماد کنید تا تصمیمات درست را بگیرید."
+  },
+  "nllb_600m_cpu": {
+    "boot_sec": 2.05,
+    "cold_total_sec": 8.41,
+    "warm_sec": 5.18,
+    "sample_fa": "کارت فارنباگ نشان می‌دهد که شما در دوره ای از هماهنگی و هماهنگی هستید و توانایی ایجاد زندگی ای دارید که می‌خواهید. کارت Gushnasp شما را تشویق می‌کند تا از قدرت و شجاعت درون خود برای غلبه بر هر موانع پیش روی شما استفاده کنید. بالاخره، کارت خورشیدی شروع جدیدی را نشان می‌دهد، و شما باید به خودتان و هوش خود اعتماد کنید تا تصمیمات درست را بگیرید."
+  },
+  "translategemma_4b_cpu": {
+    "boot_sec": 6.69,
+    "cold_total_sec": 27.18,
+    "warm_sec": 14.94,
+    "sample_fa": "کارت فارن‌بگ نشان می‌دهد که شما در دوره‌ای از صلح و آرامش هستید، و اینکه شما توانایی ایجاد زندگی‌ای را دارید که می‌خواهید. کارت گوش‌ناسپ شما را تشویق می‌کند تا از قدرت و شجاعت درونی خود برای غلبه بر هر مانعی که در مسیرتان قرار می‌گیرد، استفاده کنید. در نهایت، کارت خورشید نشان دهنده یک آغاز جدید است، و شما باید به خود و شهود خود اعتماد کنید تا تصمیمات درست را بگیرید."
+  },
+  "translategemma_4b_gpu": {
+    "boot_sec": 2.32,
+    "cold_total_sec": 4.0,
+    "warm_sec": 1.63,
+    "sample_fa": "کارت فارن‌بگ نشان می‌دهد که شما در دوره‌ای از صلح و آرامش هستید، و اینکه شما توانایی ایجاد زندگی‌ای را دارید که می‌خواهید. کارت گوش‌ناسپ شما را تشویق می‌کند تا از قدرت و شجاعت درونی خود برای غلبه بر هر مانعی که در مسیرتان قرار می‌گیرد، استفاده کنید. در نهایت، کارت خورشید نشان دهنده یک شروع جدید است، و شما باید به خود و شهود خود اعتماد کنید تا تصمیمات درست را بگیرید."
+  },
+  "kokoro_tts_cpu": {
+    "cold_total_sec": 19.78,
+    "warm_sec": 9.33,
+    "audio_duration_sec": 27.49,
+    "beats": 3
+  }
+}
